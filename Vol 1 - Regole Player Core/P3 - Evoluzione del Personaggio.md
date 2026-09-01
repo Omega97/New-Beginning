@@ -73,9 +73,13 @@ Ecco come funziona:
 Il Narratore ha il compito di guidare questo processo con saggezza:
 
 - **Specificità**: Evita tratti troppo generici (“Forte”, “Intelligente”). Preferisci tratti focalizzati (“Forte nella lotta con l’ascia”, “Perspicace nei sotterfugi di corte”).
+    
 - **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta.
+    
 - **Equilibrio**: Se il tratto è molto potente in certi contesti, può avere una piccola limitazione narrativa o una debolezza occasionale (es. “potente ma arrogante”).
-- **Frequenza**: Non concedere troppi nuovi tratti in poco tempo. Una buona cadenza è 1 nuovo tratto ogni 3-5 Prove Cruciali o ogni pochi Time-skip.
+    
+- **Frequenza**: Non concedere troppi nuovi tratti in poco tempo. Una buona cadenza è 1 nuovo tratto ogni certo numero di Prove Cruciali o Time-skip.
+    
 - **Crescita organica**: Incoraggia i giocatori a collegare il nuovo tratto al loro Archetipo o alle Lezioni già acquisite.
 
 ---

@@ -40,15 +40,6 @@ date: 2026-08-18
 
 ---
 
-### L'Accademia delle Quattro Stagioni
-- campagna asincrona in un collegio (magico, militare, o di arti liberali)
-- i giocatori sono studenti, docenti o personale; si sa chi è al collegio, non chi è un PC
-- ogni **Time-skip** è un trimestre: lezioni, rivalità, esami come **prove condensate**
-- **Slot Tempo** tipici: studio, un circolo, una relazione; **Slot Asset**: uno strumento, una stanza, un maestro
-- obiettivo del mondo: diplomarsi (o far chiudere l'Accademia); obiettivi personali: cattedra, amore, un segreto rubato
-
----
-
 ### Dopo il Diluvio
 - una città è stata sommersa / bruciata / abbandonata; i PC sono i primi a tornare
 - cooperate per ricostruire quartieri, mercati, un tempio — ma ciascuno ha un **obiettivo personale** nascosto (un debito, una tomba, un colpevole)
@@ -68,7 +59,7 @@ date: 2026-08-18
 ---
 
 ### Il Carnevale che non Finisce
-- una città in maschera da tre mesi; nessuno toglie il volto, per decreto o per paura
+- una città in maschera da tre mesi; nessuno mostra il volto, per decreto o per paura
 - campagna asincrona sociale: duelli di etichetta, favori, furti, amori sotto mentite spoglie
 - il fatto che i PC non si conoscano *è* la premessa, non un trucco del Narratore
 - il Carnevale finisce a una data nota; chi ha più influenza (o chi smaschera il Doge) vince
@@ -78,6 +69,20 @@ date: 2026-08-18
 
 ## Delitto sull'Orient Express
 
-#todo ?
+#todo slot tempo e slot asset applicati in modo molto interessante
+
+---
+
+## Pirati Spaziali
+
+#todo nave di pirati in un mondo fantascientifico (la crew decide)
+#todo tesori = racimolare roba
+#todo consumabili randomici??
+
+---
+
+# Spie...
+
+#todo 
 
 ---

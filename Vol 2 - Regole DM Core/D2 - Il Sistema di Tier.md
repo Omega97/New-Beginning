@@ -12,6 +12,10 @@ Come vedrai in seguito, questo metodo ti permetterà di quantificare il progress
 
 ...
 
+#todo scaling esponenziale? decidere lo scaling dei tier e i limiti: da piccolo mercante a grande imprenditore 
+#todo esempio: *da Tizio Caio a Beff Jasos*
+
+
 ---
 
 

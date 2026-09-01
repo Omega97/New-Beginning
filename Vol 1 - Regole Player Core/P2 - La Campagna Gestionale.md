@@ -53,6 +53,19 @@ Per ogni **Tratto** significativo del tuo personaggio (Archetipo, Qualità o Abi
 
 ---
 
+## Punti Tesoro 
+
+#todo costo della vita non serve
+#todo quando ha senso splittare il Tesoro in "crediti"? (moltiplicatore per gestire spese minori)
+#todo quando sali di tier?
+
+#todo passaggio di epoche
+#todo passaggio di epoche moltiplica (incrementa) il valore
+
+
+
+---
+
 ## Slot Tempo ⏳
 
 Hai a disposizione **3 Slot Tempo**. Questi rappresentano le aree principali su cui il tuo personaggio investe la propria vita quotidiana tra una sessione e l’altra.

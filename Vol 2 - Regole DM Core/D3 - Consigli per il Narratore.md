@@ -31,6 +31,7 @@ Il Rischio (1–6) decide quanti **⚫** entrano di base nel sacchetto: ostilit�
 È il massimo di **⚫ estratti** che tolleri **senza** uscire di scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.
 
 ---
+
 ### Lezioni
 
 Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo adusabili. 
@@ -54,16 +55,19 @@ Come giocatore puoi proporre qualsiasi tratto, ma sta al narratore bilanciare la
 
 *Vedi esempi in [[eD3 - Consigli per il Narratore]]*
 
+#todo ricordare che i tratti negativi si possono migliorare?
+
 ---
 
 ### Premiare i Tratti
 
 Abbiamo parlato di come punire tratti troppo generici. Vale anche il contrario; un giocatore potrebbe desiderare un tratto, che però è molto situazionale. Come narratore, puoi rendere questa scelta più appetibile aggiungendo un bonus. Per esempio, concorda con il giocatore che comincerà la campagna con un ⚪ su quel tratto, in modo da dargli un piccolo vantaggio la prossima volta che lo userà.
 
+#todo quando entrano in gioco la difficoltà è ridotta (già scritto?) bianco i secondo luogo
+
 ---
 
-
-## Il Sistema di Evetni
+## Il Sistema di Eventi
 
 - **Non sovraccaricare**: 2-3 Eventi a giocatore per sessione sono sufficienti per dare ritmo senza appesantire.
 - **Legali agli Slot Tempo**: Ogni Evento dovrebbe toccare un'area della vita del personaggio, rendendo le scelte significative.
@@ -88,4 +92,8 @@ Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti de
 #todo una prova per Tornare in scena?
 
 #todo tornare in scena con un personaggio diverso?
+
+#todo specializzarsi prima e generalizzare dopo? incentivare uscire dalla comfort zone. Il DM ha il controllo sul generale tema delle prove
+
+#todo incentivare azioni ruolistiche che non hanno un impatto economico importante (tanto ti si possono anche ritorcere contro)
 

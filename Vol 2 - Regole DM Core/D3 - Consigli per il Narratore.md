@@ -2,7 +2,6 @@
 tags: [core]
 date: 2026-08-18
 ---
-
 ## Consigli per il Narratore
 
 > _Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente._

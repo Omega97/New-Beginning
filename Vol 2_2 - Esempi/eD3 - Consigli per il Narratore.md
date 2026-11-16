@@ -1,3 +1,7 @@
+---
+tags: [esempi]
+date: 2026-11-15
+---
 
 # Consigli per il Narratore
 

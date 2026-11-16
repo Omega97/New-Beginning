@@ -2,7 +2,6 @@
 tags: [core, regole]
 date: 2026-08-18
 ---
-
 # Sistema di Eventi
 
 > *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il Narratore dà respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*

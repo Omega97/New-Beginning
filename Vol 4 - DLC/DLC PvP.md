@@ -2,7 +2,6 @@
 tags: [DLC]
 date: 2026-08-06
 ---
-
 # DLC PvP
 
 > *Se nella tua avventura prevedi scontri aperti e conflitti diretti.*

@@ -2,7 +2,6 @@
 tags: [esempi]
 date: 2026-08-06
 ---
-
 # Esempi
 
 > Esempi allineati a **Regole · Vol 3 — Evoluzione del Personaggio**. Stesso ordine dei capitoli del volume.

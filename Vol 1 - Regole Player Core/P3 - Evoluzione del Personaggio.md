@@ -2,7 +2,6 @@
 tags: [core, regole]
 date: 2026-08-06
 ---
-
 # Evoluzione del Personaggio
 
 > _Hai superato le prime prove. Il tuo personaggio ha un volto, una storia, un carattere. Ma la vera domanda è: che tipo di persona diventerà? In **New Beginning**, l'evoluzione non è una tabella di numeri che salgono. È il **riflesso delle tue scelte**, delle cicatrici che hai collezionato, delle lezioni che hai imparato sulla tua pelle._

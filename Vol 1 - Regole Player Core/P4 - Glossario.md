@@ -2,7 +2,6 @@
 tags: [glossario]
 date: 2026-08-06
 ---
-
 # Glossario
 
 > *Un elenco di termini chiave per orientarti nel cuore di **New Beginning**. Questi concetti sono le fondamenta della tua storia: comprendile, e il tuo viaggio sarà più chiaro.*

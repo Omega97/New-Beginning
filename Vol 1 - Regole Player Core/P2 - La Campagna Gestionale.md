@@ -85,7 +85,7 @@ Hai a disposizione **3 Slot Tempo**. Questi rappresentano le aree principali su 
 
 #todo spiegazione sessioni one-on-one & time-skip
 
-In questo sistema di gioco è consigliato svolgere sessioni *asincrone*. Invece di avere una sessione con tutti i giocatori assieme, solo i personaggi che si conoscono potranno partecipare a una sessione. 
+Questo sistema di gioco si abbina bene alle sessioni *asincrone* -- invece di avere  sessioni con tutti i giocatori, in *Narratore* sceglie alcuni personaggi che si conoscono, e svolge una sessione solo con loro. 
 
 ...
 

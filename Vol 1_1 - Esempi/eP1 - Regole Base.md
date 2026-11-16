@@ -2,14 +2,13 @@
 tags: [esempi]
 date: 2026-08-06
 ---
-
 # Esempi
 
-*In questo capitolo troverai una lista di esempi di archetipi, qualità, e abilità, che ti daranno uno spunto per il tuo personaggio.*
+*In questo capitolo troverai una lista di esempi di archetipi, qualità, e abilità, che ti daranno uno spunto per costruire il tuo personaggio.*
 
 ---
 
-## Archetipi
+## Archetipi 👑
 
 *Il Guerriero Errante*
     Un combattente senza patria, alla ricerca di un nuovo scopo o di redenzione. Porta con sé le cicatrici di battaglie passate.
@@ -20,12 +19,18 @@ date: 2026-08-06
 *Il Mercante Astuto*
     Un commerciante che sa sempre trovare un vantaggio, anche nelle situazioni più disperate. Conosce ogni prezzo e ogni persona. 
 
-_L'informatore Misterioso_ 🎲  
+_L'informatore Misterioso_  
 	Un informatore che si muove tra le ombre dei tavoli da gioco, dove le parole valgono più del denaro e ogni partita è una transazione. Sa leggere le persone come carte. Il rischio è il suo mestiere, e il bluff è la sua arma più affilata.
+
+_L'Artigiano Visionario_ 
+	Un creatore di meraviglie o congegni che vede il mondo come un'immensa officina. Per lui ogni problema ha una soluzione, purché si abbiano gli strumenti giusti.
+
+*Il Medico Errante*
+	Un guaritore senza fissa dimora che porta rimedi e parole di conforto di villaggio in villaggio. Porta sulle spalle il peso delle vite che non è riuscito a salvare.
 
 ---
 
-## Qualità
+## Qualità 💡
 
 *Coraggioso*  
      Non hai paura di affrontare il pericolo, anche quando tutti gli altri fuggono. Il tuo cuore batte forte, ma non si ferma.  
@@ -52,12 +57,32 @@ _L'informatore Misterioso_ 🎲
 *Perspicace*
     Noti ciò che gli altri trascurano: un dettaglio fuori posto, un'espressione che tradisce un'emozione, una crepa in una facciata perfetta. La tua capacità di osservazione è affilata come una lama.
 
+_Cinico_ 
+	Hai visto troppe volte come vanno a finire le cose per credere alle favole o alle belle parole. Questo scudo emotivo ti protegge dalle manipolazioni, ma ti rende difficile fidarti degli altri.
+
 *Pragmatico*
     Non ti perdi in teorie o sogni: guardi la realtà per com'è e trovi soluzioni che funzionano. Se qualcosa non serve, lo lasci perdere. Se funziona, lo usi. La tua praticità è un'àncora in mezzo al caos.
 
+_Pacificatore_ 
+	Detesti il conflitto aperto e cerchi sempre una via d'uscita diplomatica. La tua calma tende a disinnescare la tensione, anche nelle situazioni più esplosive.
+
+_Impulsivo_ 
+	Agisci di pancia, senza esitazione. Quando c'è da prendere una decisione drastica, sei il primo a muoverti, spiazzando i nemici... ma qualche volta anche gli amici. (Qualche volta conterà come ⚫)
+
+*Dogmatico*
+	Riponi una fiducia cieca nella ragione e nella possibilità di raggiungere una verità oggettiva, ma ogni tanto risulti chiuso alle opinioni altrui. (Qualche volta conterà come ⚫)
+
+*Ingenuo*
+	Sei facile da abbindolare. La cosa è talmente palese che la gente prova tenerezza e simpatia nei tuoi confronti. I tuoi amici non ti imbroglierebbero mai. (Qualche volta conterà come ⚫)
+
+*Persuasivo*
+    Sai parlare con eloquenza, convincere, ingannare o ispirare. Le parole sono il tuo strumento più potente.
+    Questo è un tratto estremamente versatile... ma occhio! Potreste concordare con il *Narratore* che usare troppo questo tratto potrebbe farti sembrare *Manipolatore*. La prova diventa cruciale (magari con un ⚫ extra), e se fallisci, riceverai il tratto negativo.
+    #todo chiedere a Nic e Peter
+
 ---
 
-## Abilità
+## Abilità 🏹
 
 *Furtivo*
     Sai muoverti nell'ombra, evitare guardie e rubare senza farti notare. Il tuo corpo è un'arma silenziosa.  
@@ -68,25 +93,31 @@ _L'informatore Misterioso_ 🎲
 *Spadaccino*
     Hai affinato la tua tecnica con la spada fino a renderla un'estensione del tuo braccio, imparando a parare, colpire e sfuggire.
 
-*Persuasivo*
-    Sai parlare con eloquenza, convincere, ingannare o ispirare. Le parole sono il tuo strumento più potente, ma occhio! Usare troppo questo tratto potrebbe farti sembrare *Manipolatore*. #todo meccanica prova cruciale?
-
 *Mani Leste*
     Hai dita veloci e precise, perfette per rubare, scassinare serrature o maneggiare oggetti delicati.
 
 *Erudito*
     Hai studiato antichi testi, mappe e storie. Conosci segreti, linguaggi perduti e leggende.
 
+_Cartografo_ 
+	Sai leggere le stelle, interpretare il profilo di una costa o ricostruire la topografia di un edificio dimenticato. Per te è impossibile perderti davvero.
+
+_Contraffattore_ 
+	Mani ferme e occhio clinico: puoi riprodurre una firma, falsificare un lasciapassare o far sembrare autentico un gioiello.
+
+_Addestratore_ 
+	Hai un'affinità speciale con gli animali (o con le creature del mondo). Sai calmare una bestia furiosa, interpretarne i movimenti o usarla per farti aiutare.
+
 ---
 
-## Successo e Fallimento
+## Successo e Fallimento ⚪⚫
 
-| TOKEN nel sacchetto | TOKEN ESTRATTI | Lettura                          | Esito                      |
-| ------------------- | -------------- | -------------------------------- | -------------------------- |
-| ⚪⚪⚪⚫                | ⚪⚪             | 2⚪ ≥ Diff. 1; solo ⚪             | **SUCCESSO TOTALE** ⭐️     |
-| ⚪⚪⚫⚫                | ⚪⚫             | 1⚪ ≥ Diff. 1; c’è 1⚫             | **SUCCESSO PARZIALE** ✅    |
-| ⚪⚪⚫⚫                | ⚪⚫             | Difficoltà **2**; 1⚪ non basta   | **FALLIMENTO PARZIALE** 🔻 |
-| ⚪⚫⚫⚫                | ⚫⚫             | 0⚪                               | **FALLIMENTO TOTALE** ❌    |
+| TOKEN nel sacchetto | TOKEN ESTRATTI | Lettura                        | Esito                      |
+| ------------------- | -------------- | ------------------------------ | -------------------------- |
+| ⚪⚪⚪⚫                | ⚪⚪             | 2⚪ ≥ Diff. 1; solo ⚪           | **SUCCESSO TOTALE** ⭐️     |
+| ⚪⚪⚫⚫                | ⚪⚫             | 1⚪ ≥ Diff. 1; c’è 1⚫           | **SUCCESSO PARZIALE** ✅    |
+| ⚪⚪⚫⚫                | ⚪⚫             | Difficoltà **2**; 1⚪ non basta | **FALLIMENTO PARZIALE** 🔻 |
+| ⚪⚫⚫⚫                | ⚫⚫             | 0⚪                             | **FALLIMENTO TOTALE** ❌    |
 
 ---
 

@@ -3,13 +3,15 @@
 
 # New Beginning
 
-**Un sistema di gioco di ruolo narrativo leggero, elegante e basato sul rischio.**
+**Un sistema di gioco di ruolo narrativo leggero, elegante, e basato sul rischio.**
 
 > _“Quanti token osi estrarre dal sacchetto?”_
 
 **New Beginning** è un gioco di ruolo narrativo minimalista ispirato a *Not the End*, dove il destino si decide estraendo token bianchi ⚪ e neri ⚫ da un sacchetto. Niente tabelle complesse, solo narrazione, emozioni e scelte coraggiose.
 
 #todo Scopo del gioco: dichiarare esplicitamente se il gioco è cooperativo, competitivo o ibrido (allineare anche Vol 1 e Vol 2 intro).
+La particolarità di questo sistema è che ti permette di gestire le risorse...
+Questo manuale ti mostrerà come condurre una campagna...
 
 ---
 
@@ -39,6 +41,8 @@
 #### Esempi
 
 - [[eD1 - Il Sistema di Eventi]]
+- [[eD2 - Il Sistema di Tier]]
+- [[eD3 - Consigli per il Narratore]]
 - [[eE1 - Idee per la Campagna]]
 
 ### Vol 3 - Adventure Path

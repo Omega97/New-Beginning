@@ -1,8 +1,10 @@
-# TODOs
+# TODOs Generali
+
+#todo scegliere le immagini per il libro - devono ispirare la gestione di risorse e l'avventura, un po' di fantasy, medievale, forse futuristico. Gente che sposta casse in un magazzino, navi coloniali, un'isola dall'altro...
 
 #todo usare termini corretti per indicare volume, capitolo, sezione, ...
 
-#todo Non è Monopoly né stock market
+#todo Il gioco non è Monopoly né stock market
 
 #todo Scopo del gioco: cooperativo / competitivo puro / **ibrido**
 
@@ -35,8 +37,8 @@
 
 - l manuale si chiama **New Beginning**. **Shimanami** è un manuale separato, play-testato per la parte gestionale; stiamo integrando parti di Shimanami in New Beginning.
 - Sacchetto = unico motore di risoluzione · DLC opzionali · italiano, story-first
-- Core: **Vol 1** Regole Base · **Vol 2** Gestionale · **Vol 3** Evoluzione · **Vol 4** Consigli per il Narratore
-- DLC attuali: **PvP**, **Campagna Asincrona** (stub), **Sistema di Eventi**
+- Core: **Vol 1** Regole Player Core (Regole Base, Gestionale, Evoluzione, Glossario) · **Vol 2** Regole DM Core (Eventi, Tier, Consigli Narratore) · **Vol 3** Adventure Path · **Vol 4** DLC
+- DLC attuali: **PvP** (Campagna Asincrona e Sistema di Eventi sono ora core)
 - **Single source of truth per i todo:** questo file. Non lasciare `#todo` / `#idea` nei manuali (Status Tematici: ok, effetti compilati)
 - **Tag nei manuali:** YAML frontmatter in cima al file (`tags: […]`, `date: YYYY-MM-DD` = ultima modifica). Vocabolario: `core`, `regole`, `esempi`, `DLC`, `glossario`, `storia`. Non usare hashtag in fondo al file.
 - Appunti grezzi: `ai-feed.md` → poi migrare qui

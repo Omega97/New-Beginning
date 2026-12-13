@@ -1,10 +1,12 @@
 # TODOs Generali
 
+#todo serve davvero Consigli + Esempi Consigli??
+
 #todo scegliere le immagini per il libro - devono ispirare la gestione di risorse e l'avventura, un po' di fantasy, medievale, forse futuristico. Gente che sposta casse in un magazzino, navi coloniali, un'isola dall'altro...
 
 #todo usare termini corretti per indicare volume, capitolo, sezione, ...
 
-#todo Il gioco non è Monopoly né stock market
+#todo Il gioco non è Monopoly, né stock market
 
 #todo Scopo del gioco: cooperativo / competitivo puro / **ibrido**
 

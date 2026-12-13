@@ -2,15 +2,11 @@
 tags: [esempi]
 date: 2026-08-18
 ---
-
-#todo rifare esempi
-
-## Esempi di Eventi
-
+# Esempi di Eventi
 
 ---
 
-### 🎉 Evento — Lo Tsunami del '38
+### 🎉 Evento — Lo Tsunami
 
 Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portarli assieme, o di ribaltare le sorti della partita.
 
@@ -18,7 +14,7 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 **Come si risolve:**
 
-1. **Il Narratore descrive l'Evento**: "L'acqua si ritira, poi si alza. È uno tsunami. Cosa fai?"
+1. **Il Narratore descrive l'Evento**: "L'acqua si ritira, poi si alza velocemente. È uno tsunami. Cosa fai?"
     
 2. **I giocatori reagiscono**: Ogni giocatore decide come proteggere se stesso, i propri beni o i propri cari.
     
@@ -32,15 +28,39 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 ---
 
-### ℹ️Informazione 
+### ℹ️ Informazione — L'Incendio non è Stato un Caso
 
-...
+> *Le voci viaggiano più veloci del vento tra i vicoli di Kanemura. Un vecchio pescatore che conosci ti prende da parte al mercato e ti sussurra che l'incendio al magazzino di Hana non è stato un incidente: qualcuno ha versato olio sulle travi prima dell'alba, e in taverna si fa il nome del rivale **Takeda Renzo**.* 
+
+**Come si risolve:** 
+
+1. **Il Narratore descrive l'Informazione**: "Il pescatore ti avverte che ci sono ancora prove tra le rovine o nei registri di Takeda, ma mettersi contro di lui è pericoloso." 
+    
+2. **Il giocatore decide**: Kaelen decide di indagare di nascosto per incastrarlo davanti al Consiglio dei Mercanti. 
+    
+3. **Prova**: Difficoltà 2 (Le prove più evidenti sono state nascoste); Rischio 2 (Muoversi tra i suoi uomini attira attenzioni). 
+    
+4. **Esito**: Kaelen ottiene un successo parziale: trova una ricevuta compromettente, ma un ⚫ speso crea una complicazione — uno degli uomini di Takeda lo ha visto uscire dal magazzino. 
+    
+5. **Conseguenza narrativa**: Kaelen ha un'arma per aiutare Hana, ma ora Takeda sa che qualcuno gli sta dando la caccia.
 
 ---
 
-### 📦 Opportunità
+### 📦 Opportunità — L'Asta di Kanemura
 
-...
+> *Una volta l'anno, nella piazza centrale di Kanemura, si tiene la **Grande Asta d'Autunno**. Mercanti e nobili giungono da tutto l'arcipelago per contendersi oggetti rari e occasioni irripetibili — come una **pergamena sigillata** che si vocifera indichi un tesoro sommerso al largo di Ventsia.* 
+
+**Come si risolve:**
+
+1. **Il Narratore descrive l'Opportunità**: "Il banditore apre le offerte per la pergamena; tra la folla noti anche Saori, un'erudita del tempio di Takamura, pronta a rilanciare."
+    
+2. **Il giocatore decide**: Kaelen usa i suoi contatti per stimare l'autenticità del sigillo e decide di fare un'offerta.
+    
+3. **Prova**: Difficoltà 2 (La concorrenza è agguerrita); Rischio 2 (Rischio di strapagare un falso o attirare rivali).
+    
+4. **Esito**: Kaelen ha successo usando i ⚪ avanzati per superare le offerte avversarie, ma un ⚫ speso crea una complicazione: Saori non prende bene la sconfitta e inizia a indagare sui suoi affari.
+    
+5. **Ricompensa**: Kaelen ottiene la pergamena e sblocca una nuova pista per una futura spedizione.
 
 ---
 
@@ -58,13 +78,13 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 1. **Il Narratore descrive la Missione**: "L'anziano ti dà una mappa e una descrizione dell'ingrediente: un fiore che cresce solo sulla cima del monte Shirakumo."
     
-2. **Il giocatore decide**: Kaelen accetta e organizza una spedizione.
+2. **Il giocatore decide**: Tanaka accetta e organizza una spedizione.
     
-3. **Prova**: Difficoltà 3 (La scalata è ardua); Rischio 4 (Il monte è pericoloso e infestato da spiriti).
+3. **Prova**: La scalata è ardua. Il monte è pericoloso al buio... Rischio 4, Difficoltà 3 (ci sono 4⚫ nel sacchetto, e devi estrarre almeno 3⚪ per superare la prova).
     
-4. **Esito**: Kaelen ha successo parziale: trova il fiore, ma un ⚫ speso crea una complicazione. Durante la scalata, perde una delle sue mappe preziose.
+4. **Esito**: Tanaka ha successo parziale: trova il fiore, ma un ⚫ speso crea una complicazione. Durante la scalata, perde una delle sue mappe preziose.
     
-5. **Ricompensa**: Kaelen ottiene accesso ai testi spirituali, che gli rivelano un segreto sulla storia dell'isola.
+5. **Ricompensa**: Tanaka ottiene accesso ai testi spirituali, che gli rivelano un segreto sulla storia dell'isola.
 
 ---
 
@@ -117,3 +137,7 @@ Il **Sistema di Eventi** è particolarmente utile in campagne gestionali (Vol 2)
 > - *🫂 Incontro: Incontri un vecchio amico che ti rivela un segreto sul commercio del tè.*
 >
 > *Kaelen affronta gli Eventi in ordine, con prove separate. L'esito determina come sono andati i sei mesi: forse ha guadagnato soldi, ma ha perso un carico prezioso. La sua storia avanza, e la prossima sessione inizia con nuove sfide.*
+
+---
+
+#todo rifare esempi?

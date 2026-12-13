@@ -41,3 +41,5 @@ date: 2026-08-06
 - **Uscita di Scena**: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i **⚫ estratti** superano la **Soglia Critica** (es. cattura, svenimento). L’eroe rientra nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo.
 
 ---
+
+Prossimo capitolo: Vol 2 - [[D1 - Il Sistema di Eventi]]

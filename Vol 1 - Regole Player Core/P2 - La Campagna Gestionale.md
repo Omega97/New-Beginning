@@ -2,33 +2,13 @@
 tags: [core, regole]
 date: 2026-08-06
 ---
-#todo sistema di Nic con i tier [[D2 - Il Sistema di Tier]]
-
 # La Campagna Gestionale
 
 > *Per campagne orientate alla crescita del business e alla gestione di risorse.*
 
-Questo capitolo spiega come funziona una campagna **gestionale asincrona**, ovvero dove le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti. La peculiarità di questo sistema è che **nessun giocatore sa l'identità degli altri**, però, tramite le loro azioni, si influenzano comunque a vicenda.
+Questo capitolo spiega come funziona una campagna **gestionale asincrona** — uno stile di gioco che prevede che le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in gen genere **i giocatori non sanno non sanno quali personaggi appartengono agli altri giocatori**. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.
 
-Questo sistema di gioco ricco di narrazione ti permette di dare concretezza al concetto di **"lasciare un’impronta sul mondo"**. Vedremo come gestire le attività che i personaggi vorrebbero svolgere, e i possedimenti che vorrebbero accumulare. Troverai anche dei consigli su come impiegare il tempo *in-game* trascorso tra le sessioni della tua campagna.
-
----
-
-## Time-skip tra Sessioni 🌅
-
-Una delle meccaniche più influenti di questo volume. Tra una sessione e l’altra, il Narratore può dichiarare un **Time-skip** (da poche settimane a diversi mesi) per permettere ai personaggi di far crescere i propri progetti.
-
-**Durante il Time-skip:**
-
-1. Ogni giocatore descrive brevemente come sta usando i propri **Slot Asset** e **Slot Tempo**.
-2. Il Narratore può porre **sfide o decisioni chiave** sotto forma di **flashback** o **prove condensate**.
-3. Per ogni Slot gestito con successo, il giocatore può proporre un beneficio (nuovo contatto, miglioramento dell’Asset, guadagno narrativo, tratto aggiuntivo o migliorato, ecc.).
-4. Fallimenti o trascuratezze possono generare **Sventure** o complicazioni che si manifestano nella sessione successiva.
-
-**Questo sistema è particolarmente indicato per campagne “asincrone”**, in cui i giocatori non viaggiano sempre insieme ma vivono le proprie vite parallele, incontrandosi occasionalmente per eventi comuni.
-
-**Suggerimento per il Narratore:**  
-Usa i time-skip non solo per avanzare il tempo, ma per far emergere drammi personali e far evolvere il mondo indipendentemente dalle azioni dirette dei giocatori.
+In questo capitolo vedremo come gestire le attività che i personaggi vogliono svolgere e i possedimenti che vogliono accumulare. Troverai anche dei consigli su come controllare il tempo *in-game* trascorso tra le sessioni della tua campagna.
 
 ---
 
@@ -40,7 +20,7 @@ Per ogni **Tratto** significativo del tuo personaggio (Archetipo, Qualità o Abi
 - Una casa o bottega in città
 - Un terreno coltivato o un vigneto
 - Una barca da pesca o un carro da mercanti
-- Un contatto influente (non frequentato quotidianamente) #todo che sfrutti
+- Un contatto influente che sfrutti frequentemente
 - Una biblioteca privata o un laboratorio artigianale
 - Un favore presso una gilda o una famiglia nobile
 
@@ -50,19 +30,6 @@ Per ogni **Tratto** significativo del tuo personaggio (Archetipo, Qualità o Abi
 - Se l’Asset viene messo in gioco e la prova fallisce gravemente, il Narratore può infliggere una **Sventura** legata a esso (es. “Bottega Danneggiata”, “Contatto Scomparso”).
 
 **Nota:** Non tutti i tratti devono avere uno Slot Asset. Quelli più importanti e sviluppati avranno la priorità.
-
----
-
-## Punti Tesoro 
-
-#todo costo della vita non serve
-#todo quando ha senso splittare il Tesoro in "crediti"? (moltiplicatore per gestire spese minori)
-#todo quando sali di tier?
-
-#todo passaggio di epoche
-#todo passaggio di epoche moltiplica (incrementa) il valore
-
-
 
 ---
 
@@ -81,17 +48,53 @@ Hai a disposizione **3 Slot Tempo**. Questi rappresentano le aree principali su 
 
 ---
 
-## Cosa vuol dire "Campagna Asincrona"?
+## Punti Tesoro 💎
 
-#todo spiegazione sessioni one-on-one & time-skip
+#todo vedi [[Punti Tesoro secondo Nic e Peter]]
 
-Questo sistema di gioco si abbina bene alle sessioni *asincrone* -- invece di avere  sessioni con tutti i giocatori, in *Narratore* sceglie alcuni personaggi che si conoscono, e svolge una sessione solo con loro. 
+I **Punti Tesoro** (PT, 🔹) sono l'unità con cui il gioco misura la ricchezza del tuo personaggio. Ogni PT corrisponde a un'aprossimativa **quantità prestabilita di crediti** della campagna (dollari, monete d'oro, ecc.), scelta dal Narratore all'inizio del gioco. Servono a una cosa sola: **semplificare i numeri**. Il Narratore e i giocatori hanno un'idea del costo delle cose, poi lo traducono in PT e smettono di tenere conti dettagliati.
 
-...
+I PT si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non servono invece per ciò che richiede la presenza del personaggio, come partecipare a una gara, parlare di persona con un governatore o assistere a una mostra: quelle sono scene da giocare, non da comprare. Non si tiene conto delle spese *infime*, perché appesantirebbero il tuo lavoro. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
+
+A fine di ogni sessione, in quanto Narratore, dovrai tenere traccia dei profitti e dei costi di ogni personaggio. In questa versione semplificata della realtà, ti basta scorrere su ogni asset/impiego del personaggio, e sommare e sottrarre i relativi costi/guadagni.
 
 ---
 
-## Obiettivi Personali e Obiettivo del Mondo
+## Cosa vuol dire "Campagna Asincrona"? 🔃
+
+In una campagna tradizionale, tutti i giocatori siedono attorno allo stesso tavolo, vivono le stesse avventure, affrontano gli stessi nemici. Ma la vita non è così. Le persone si muovono, si incontrano, si sfiorano senza mai incrociarsi davvero. Una **campagna asincrona** è questo: un mondo vivo dove ogni personaggio ha la sua storia, i suoi ritmi, i suoi segreti — e dove le vostre strade si incrociano solo quando il destino (o il Narratore) lo decide.
+
+In una **campagna asincrona**, il **NARRATORE** non riunisce tutti i giocatori in un'unica sessione. Invece, sceglie **gruppi di personaggi che si conoscono** (o che hanno interessi comuni) e conduce sessioni **one-on-one** o in piccoli gruppi. Ogni giocatore vive la propria storia, gestisce i propri **Slot Tempo** e **Slot Asset**, e affronta le proprie sfide — ma **non è mai davvero solo**.
+
+Il Mondo Reagisce - Il bello di questo sistema è che **le azioni di un personaggio hanno conseguenze sugli altri**, anche quando non sono presenti. Quello che fai durante la tua sessione può influenzare la vita di un altro giocatore in modi imprevisti, creando una rete di storie intrecciate che emergono naturalmente.
+
+---
+
+## Time-skip tra Sessioni 🌅
+
+Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un battito di cuore. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un *time-skip* è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa._
+
+In una campagna gestionale, la crescita economica e personale richiede **tempo**. Ma giocare ogni singolo giorno di attesa sarebbe noioso e dispersivo. Il **time-skip** è lo strumento che permette al Narratore di saltare direttamente da un **evento significativo** all'altro, evitando le parti di "attesa" e mantenendo il ritmo della storia.
+
+Durante il Time-skip, ogni giocatore descrive brevemente come sta usando i propri **Slot Tempo**. Sta al Narratore aggiornare gli asset dei personaggi di conseguenza (un orto è pronto alla raccolta, un negozio ha portato a dei profitti) e a sincronizzare le timeline, in modo che tutti i giocatori stiano giocando alla stessa campagna.
+
+Anche durante una sessione, il Narratore può dichiarare un **time-skip** per saltare il tempo morto tra un evento e l'altro. Una volta concluso un evento, si può passare direttamente a quello successivo.
+
+Il concetto più importante è questo: Alla fine del giro di sessioni, **tutti i giocatori si trovano nello stesso momento in-game**, anche se giocano in sessioni separate. Questo è il cuore della campagna asincrona.
+
+Come Narratore, usa i *time-skip* non solo per avanzare il tempo, ma anche per far emergere drammi personali e far evolvere il mondo indipendentemente dalle azioni dirette dei giocatori.
+
+| Fase                               | Cosa succede                                                                                                                                                                                                                    |
+| ---------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Dichiarazione e Recap**       | Il Narratore fissa l'arco temporale del **Time-skip** e riassume le novità rilevanti del mondo per il gruppo o il personaggio.                                                                                                  |
+| **2. Allocazione Slot e Tesoro**   | Ogni giocatore dichiara a grandi linee come impiega i propri **3 Slot Tempo**, gli **Slot Asset** e gli eventuali **Punti Tesoro**.                                                                                             |
+| **3. Eventi e Prove**              | Il Narratore propone **Eventi** (informazioni, scoperte, ...) Però, sta a te (giocatore) decidere cosa fare, e quali prove affrontare.                                                                                          |
+| **4. Rendita, Crescita e Rischio** | L'esito delle prove determina rendite, nuovi contatti, nuovi tratti, upgrade di Tier, Complicazioni e Sventure.                                                                                                                 |
+| **5. Sincronizzazione Timeline**   | A fine giro di sessioni, tutti i giocatori riallineano le proprie *timeline* allo stesso momento *in-game*. Sta al Narratore assicurarsi che, durante il prossimo giro, ogni giocatore riceva tutte le informazioni necessarie. |
+
+---
+
+## Obiettivi Personali e Obiettivo del Mondo 🎯
 
 Cosa muove i personaggi? Qual è lo scopo del gioco? Sono domande che il Narratore deve porsi prima di iniziare una campagna, perché le risposte definiscono il tono, il ritmo e il significato di tutto ciò che accade al tavolo. In *New Beginning*, i personaggi non sono pedine su una scacchiera: sono persone con sogni, ambizioni, paure e desideri. Ed è proprio questo a rendere la storia avvincente.
 
@@ -102,3 +105,6 @@ L'obiettivo del mondo, invece, è la ragione per cui i personaggi esistono insie
 Il Narratore dovrebbe considerare che gli obiettivi possono evolvere. Lasciare che cambino è un segno di crescita, e *New Beginning* celebra la trasformazione. Gli obiettivi non sono una gabbia, ma una mappa: danno ai giocatori una direzione senza togliere loro la libertà di esplorare, e al Narratore gli strumenti per tessere una storia personale, coinvolgente e piena di significato.
 
 ---
+
+Esempi: [[eP2 - La Campagna Gestionale]]
+Prossimo capitolo: [[P3 - Evoluzione del Personaggio]]

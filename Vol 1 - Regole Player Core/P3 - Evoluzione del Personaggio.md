@@ -110,3 +110,6 @@ Trasforma o specializzi il tratto in qualcosa di più profondo e personale — n
 - *Fiducioso* → *Cauto con gli Stranieri* (dopo un tradimento)
 
 ---
+
+Esempi: [[eP3 - Evoluzione del Personaggio]]
+Prossimo capitolo: [[P4 - Glossario]]

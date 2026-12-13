@@ -2,6 +2,8 @@
 tags: [core, regole]
 date: 2026-08-18
 ---
+#nota nel Vol 2 parliamo al Narratore in seconda persona (diamo del *tu*)
+
 # Sistema di Eventi
 
 > *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il Narratore dà respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
@@ -76,4 +78,15 @@ Quando un Evento viene proposto, il giocatore decide come reagire. Il **NARRATOR
 - **Fallimento**: L'Evento si risolve in modo negativo (es. l'incendio si estende, la missione fallisce, il contrabbandiere ti ruba il carico).
 - **Complicazioni o Sventure**: Anche in caso di successo, i ⚫ spesi possono creare conseguenze durature (es. il monaco ti dà l'incenso, ma ti chiede un favore futuro).
 
+| Fase                            | Cosa succede                                                                                                                                                                                                                            |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Innesco e Descrizione**    | Il Narratore descrive la scena.                                                                                                                                                                                                         |
+| **2. Impostazione della Prova** | Il Narratore dichiara il **Rischio** (quanti ⚫ ci sono nel sacchetto). Se serve, dichiara anche **Difficoltà** (quanti ⚪ devi estrarre per superare la prova) e **Soglia Critica** (quanti ⚫ puoi estrarre senza uscire di scena).      |
+| **2. Decisione**                | Descrivi come vuoi affrontare la prova.                                                                                                                                                                                                 |
+| **4. Estrazione e Spesa**       | Si costruisce il sacchetto (max 6⚪ / 6⚫). Decidi quanti token estrarre (estraili tutti assieme).                                                                                                                                        |
+| **5. Esito e Aggiornamento**    | Verifica l'esito della prova; spendi i ⚪ necessari per superare la prova. Scegli in che modo spendere gli altri token (collocare su un tratto, complicazione, sventura...), e fatti raccontare dal Narratore come si conclude la prova. |
+
 ---
+
+Esempi: [[eD1 - Il Sistema di Eventi]]
+Prossimo capitolo: [[D2 - Il Sistema di Tier]]

@@ -2,7 +2,6 @@
 tags: [esempi]
 date: 2026-11-15
 ---
-
 # Consigli per il Narratore
 
 > *Hai capito le regole del gioco, e forse hai anche già cominciato la tua prima sessione. In questo capitolo troverai delle dritte su degli errori che potresti commettere nella tua prima campagna come Narratore.*

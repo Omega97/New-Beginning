@@ -26,7 +26,7 @@ date: 2026-08-06
 	  
 	- Le **QUALITÀ**: descrivono le caratteristiche personali, emotive o morali del personaggio — di solito sono i tratti di partenza. Comincia con 3-5 **qualità**, a seconda di quanto principiante o esperto è il tuo personaggio.
 	  
-	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio possono essercene poche o nessuna; arrivano soprattutto con l’esperienza e, se usi il le **Prove Cruciali** (vedi [[P3 - Evoluzione del Personaggio]]).
+	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio possono essercene poche o nessuna; arrivano soprattutto con l’esperienza e, se usi il le **Prove Cruciali** (vedi `P3 - Evoluzione del Personaggio`).
 
 > **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi vol. 3 - Evoluzione del personaggio.
 
@@ -48,6 +48,13 @@ I tratti si dividono in tre tipi:
 - **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’**Abilità**.
 
 **Nota**: occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
+
+| Fase                            | Cosa fanno Giocatore e Narratore                                                                                                              |
+| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Concetto e Archetipo**     | Definisci nome, descrizione e un **Archetipo** (una parola o sintesi che dica chi è il personaggio nel mondo).                                |
+| **2. Tratti iniziali**          | Scegli **3–5 Qualità** di partenza (ed eventuali **Abilità** iniziali se coerenti), chiarendo in quali contesti entrano in gioco.             |
+| **3. Bilanciamento e Sventure** | Il Narratore verifica che i tratti non siano troppo generici; si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
+| **4. Punto di Partenza**        | Decidete i **Punti Tesoro** di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                      |
 
 ---
 
@@ -341,3 +348,6 @@ Ora prendete i vostri personaggi, il sacchetto, il coraggio, e iniziate. La vost
 > _“Non è la fine. È solo un nuovo inizio.”_
 
 ---
+
+Esempi: [[eP1 - Regole Base]]
+Prossimo capitolo: [[P2 - La Campagna Gestionale]]

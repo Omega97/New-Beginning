@@ -13,11 +13,16 @@
 La particolarità di questo sistema è che ti permette di gestire le risorse...
 Questo manuale ti mostrerà come condurre una campagna...
 
+
+- [[Le regole base a colpo d'occhio]]
+    
+- Inizia a leggere il manuale: Vol 1 - [[P1 - Regole Base]] 
+
 ---
 
 ## 📚 File del Repository
 
-#todo sistemare link
+```
 
 ### Vol 1 - Regole Player Core
 
@@ -52,6 +57,7 @@ Questo manuale ti mostrerà come condurre una campagna...
 ### Vol 4 - DLC
 
 - [[DLC PvP]]
+```
 
 ---
 

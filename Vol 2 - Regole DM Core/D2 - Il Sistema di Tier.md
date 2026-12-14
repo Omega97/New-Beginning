@@ -16,14 +16,15 @@ Come vedrai in seguito, questo metodo ti permetterà di quantificare il progress
 
 ## Salire di Livello dell'Asset ⬆️
 
-Gli asset che possiedi possono essere di varia qualità. A discrezione del Narratore e dell'epoca (vedi *Le Epoche*), puoi salire di Livello spendendo un certo numero di Punti Tesoro. Questo meccanismo lascia ai giocatori la libertà di fare un po' quel che vogliono, ma impedisce loro di spendere l'intera campagna su un singolo aspetto del personaggio. 
+Gli asset che possiedi possono essere di varia qualità. A discrezione del Narratore e dell'epoca (vedi *Le Epoche*), puoi salire di Livello spendendo un certo numero di Punti Tesoro (🔹). Questo meccanismo lascia ai giocatori la libertà di fare un po' quel che vogliono, ma impedisce loro di concentrarsi su un singolo aspetto del personaggio per l'intera campagna. 
 
-Per esempio, hai deciso di acquistare un carro per trasportare merci tra due città. 
-Questa rotta commerciale può salire di livello migliorando le infrastrutture legate alla rotta, oppure incrementando il valore della merce scambiata. Tuttavia, una volta raggiunti il livello dell'epoca, sarà il momento di porgere l'attenzione verso qualcos'altro; stringi amicizie, crea qualcosa, o esplora il mondo!
+Per esempio, hai deciso di acquistare un carro per trasportare merci tra due città, O magari hai deciso di investire nel tuo campo di grano. Chiedi al Narratore di sottoporti ad una prova. Spendi i 🔹 richiesti, e affronta la prova. Il tuo A seconda del grado di successo, avrai vari possibili esiti:
+- Successo Totale: l'asset sale di livello, è diventa molto più produttivo!
+- Successo Parziale: l'asset sale di livello, è diventa un po' più produttivo!
 
 ---
 
-## Le Epoche 
+## Le Epoche 🌇 
 
 Un'epoca rappresenta il livello di espansione dell'economia, o dell'influenza dei giocatori. Quando il Narratore ritiene opportuno, i giocatori possono passare all'epoca successiva. A discrezione del Narratore, questo passaggio di epoca può avere anche una ripercussione sul mondo stesso.
 

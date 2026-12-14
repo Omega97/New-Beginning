@@ -13,9 +13,9 @@ const ROOT = path.resolve(__dirname, '..');
 const MANIFEST = [
   {
     id: 'vol-intro',
-    title: 'Introduzione',
+    title: 'Vol 0 — Introduzione',
     chapters: [
-      { file: "Le regole base a colpo d'occhio.md", title: "Le regole base a colpo d'occhio" },
+      { file: "Vol 0 - Introduzione/Le regole base a colpo d'occhio.md", title: "Le regole base a colpo d'occhio" },
     ],
   },
   {

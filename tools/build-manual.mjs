@@ -211,11 +211,35 @@ function buildLinkMap() {
 }
 
 // ---------------------------------------------------------------------------
+// Immagini di sfondo indicizzate per capitolo: l'indice i (0 = introduzione,
+// 1 = P1, 2 = P2, ...) corrisponde al file "assets/i.<ext>". I buchi (es. un
+// "2.jpg" mancante) restano null -> quel capitolo non mostra immagine.
+// ---------------------------------------------------------------------------
+const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif', '.bmp']);
+
+function listAssets() {
+  const dir = path.join(ROOT, 'assets');
+  const result = [];
+  if (!fs.existsSync(dir)) return result;
+  for (const f of fs.readdirSync(dir)) {
+    const ext = path.extname(f).toLowerCase();
+    if (!IMAGE_EXT.has(ext)) continue;
+    const idx = parseInt(path.basename(f, ext), 10);
+    if (Number.isNaN(idx) || idx < 0) continue;
+    result[idx] = 'assets/' + f;
+  }
+  return result; // array sparso: result[i] = "assets/i.ext" oppure undefined
+}
+
+// ---------------------------------------------------------------------------
 // Build
 // ---------------------------------------------------------------------------
 function build() {
   const marked = loadMarked();
   const linkMap = buildLinkMap();
+  const sparseAssets = listAssets();      // sparseAssets[i] = "assets/i.ext" | undefined
+  const available = sparseAssets.filter(Boolean); // immagini effettivamente presenti, in ordine
+  const bgMap = [];                       // bgMap[i] = file risolto per il capitolo i (mai undefined se available non è vuoto)
 
   const resolveLink = (name) => linkMap.get(name.trim().toLowerCase()) || null;
 
@@ -258,8 +282,11 @@ function build() {
       html = rewriteMdLinks(html, linkMap);
 
       chapterIndex += 1;
+      const bgIdx = chapterIndex - 1; // 0 = introduzione, 1 = P1, 2 = P2, ...
+      // Usa il file esatto se esiste, altrimenti ricade ciclicamente sulle immagini disponibili.
+      bgMap[bgIdx] = sparseAssets[bgIdx] || (available.length ? available[bgIdx % available.length] : null);
       chapterParts.push(`
-        <section class="chapter" id="${id}" data-index="${chapterIndex}">
+        <section class="chapter" id="${id}" data-index="${chapterIndex}" data-bg="${bgIdx}">
           <span class="chap-tag">${escapeHtml(vol.title)}</span>
           ${html}
         </section>`);
@@ -269,10 +296,18 @@ function build() {
   const template = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8');
   const out = template
     .replace('__MENU__', menuParts.join('\n'))
-    .replace('__CHAPTERS__', chapterParts.join('\n'));
+    .replace('__CHAPTERS__', chapterParts.join('\n'))
+    .replace('__ASSETS__', JSON.stringify(bgMap));
 
   fs.writeFileSync(path.join(ROOT, 'index.html'), out, 'utf8');
-  console.log(`OK -> index.html (${chapterIndex} capitoli, ${MANIFEST.length} volumi)`);
+  const missing = [];
+  for (let i = 0; i < chapterIndex; i++) if (!sparseAssets[i]) missing.push(i);
+  console.log(`OK -> index.html (${chapterIndex} capitoli, ${MANIFEST.length} volumi, ${available.length} immagini di sfondo)`);
+  if (missing.length) {
+    console.log(`  Fallback su immagini esistenti per gli indici mancanti: ${missing.map((i) => i + '.jpg').join(', ')}`);
+  } else {
+    console.log('  Tutti gli indici hanno il proprio file: nessun fallback necessario.');
+  }
 }
 
 build();

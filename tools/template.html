@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Beginning — Manuale</title>
+<style>
+:root{
+  --bg:#0f1218;
+  --bg-panel:#151a22;
+  --bg-elev:#1b222d;
+  --text:#e6e1d5;
+  --muted:#9aa3ad;
+  --accent:#e8b84b;
+  --accent-soft:#3a2f16;
+  --border:#262e3a;
+  --link:#7fb6ff;
+  --code:#141821;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+#app{display:flex;height:100vh}
+
+/* ---------- Sidebar ---------- */
+#sidebar{
+  width:320px;
+  min-width:320px;
+  height:100vh;
+  overflow-y:auto;
+  background:var(--bg-panel);
+  border-right:1px solid var(--border);
+  padding:20px 16px 48px;
+}
+#sidebar .brand{
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  margin:0 0 2px;
+}
+#sidebar .brand small{display:block;color:var(--muted);font-weight:400;font-size:.78rem;margin-top:2px}
+.vol{margin-top:16px}
+.vol > button{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  background:transparent;
+  border:0;
+  color:var(--text);
+  font-size:.92rem;
+  font-weight:600;
+  text-align:left;
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.vol > button:hover{background:var(--bg-elev)}
+.vol > button .caret{transition:transform .18s ease;color:var(--muted);font-size:.7rem}
+.vol.open > button .caret{transform:rotate(90deg)}
+.vol-list{list-style:none;margin:0;padding:0 0 0 6px;display:none}
+.vol.open .vol-list{display:block}
+.vol-list li{margin:0}
+.vol-list a{
+  display:block;
+  color:var(--muted);
+  text-decoration:none;
+  padding:6px 10px 6px 16px;
+  border-left:2px solid transparent;
+  border-radius:0 8px 8px 0;
+  font-size:.88rem;
+}
+.vol-list a:hover{color:var(--text);background:var(--bg-elev)}
+.vol-list a.active{
+  color:var(--accent);
+  border-left-color:var(--accent);
+  background:var(--accent-soft);
+}
+
+/* ---------- Content ---------- */
+#content{flex:1;height:100vh;overflow-y:auto;scroll-behavior:smooth}
+.doc{
+  max-width:840px;
+  margin:0 auto;
+  padding:48px 48px 40vh;
+}
+.doc h1{font-size:2rem;line-height:1.2;margin:0 0 .35em;letter-spacing:.01em}
+.doc h1:first-child{margin-top:0}
+.doc h2{
+  font-size:1.45rem;
+  margin:1.9em 0 .5em;
+  padding-bottom:.3em;
+  border-bottom:1px solid var(--border);
+}
+.doc h3{font-size:1.15rem;margin:1.5em 0 .35em}
+.doc h4{font-size:1.02rem;margin:1.2em 0 .3em}
+.doc p{margin:.8em 0}
+.doc a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent}
+.doc a:hover{border-bottom-color:var(--link)}
+.doc strong{color:#fff;font-weight:600}
+.doc em{color:#cfc8b8}
+.doc blockquote{
+  margin:1em 0;
+  padding:.55em 1.1em;
+  border-left:3px solid var(--accent);
+  background:var(--bg-elev);
+  border-radius:0 10px 10px 0;
+  color:#d6cfbe;
+}
+.doc blockquote p{margin:.3em 0}
+.doc ul,.doc ol{padding-left:1.6em;margin:.7em 0}
+.doc li{margin:.25em 0}
+.doc code{
+  background:var(--code);
+  padding:.1em .4em;
+  border-radius:5px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9em;
+  color:#ffd7a0;
+}
+.doc pre{
+  background:var(--code);
+  padding:14px 16px;
+  border-radius:10px;
+  overflow-x:auto;
+  border:1px solid var(--border);
+}
+.doc pre code{background:transparent;padding:0;color:var(--text)}
+.doc table{
+  border-collapse:collapse;
+  width:100%;
+  margin:1.1em 0;
+  font-size:.92rem;
+}
+.doc th,.doc td{
+  border:1px solid var(--border);
+  padding:8px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+.doc th{background:var(--bg-elev);color:#fff;font-weight:600}
+.doc tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.doc hr{border:0;border-top:1px solid var(--border);margin:2.4em 0}
+.doc img{max-width:100%;border-radius:10px}
+
+/* ---------- Chapters / volume dividers ---------- */
+.chapter{border-top:2px solid var(--border);padding-top:2.2em;margin-top:2.2em}
+.chapter:first-child{border-top:0;padding-top:0;margin-top:0}
+.chapter .chap-tag{
+  display:inline-block;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--accent);
+  background:var(--accent-soft);
+  padding:3px 10px;
+  border-radius:999px;
+  margin-bottom:.9em;
+}
+.vol-divider{
+  margin:3.5em 0 0;
+  text-align:center;
+}
+.vol-divider .vol-title{
+  display:inline-block;
+  font-size:1.35rem;
+  font-weight:700;
+  color:#fff;
+  background:var(--bg-elev);
+  border:1px solid var(--border);
+  padding:.4em 1.2em;
+  border-radius:12px;
+  letter-spacing:.02em;
+}
+.vol-divider .vol-count{
+  color:var(--muted);
+  font-size:.8rem;
+  margin-top:.5em;
+}
+
+/* ---------- Callouts (#todo / #nota) ---------- */
+.callout{
+  margin:1em 0;
+  padding:.65em 1.1em;
+  border-radius:10px;
+  border:1px solid var(--border);
+  font-size:.92rem;
+}
+.callout .callout-label{
+  font-weight:700;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  display:block;
+  margin-bottom:.25em;
+}
+.callout-todo{background:rgba(232,184,75,.08);border-color:rgba(232,184,75,.35)}
+.callout-todo .callout-label{color:var(--accent)}
+.callout-nota{background:rgba(127,182,255,.07);border-color:rgba(127,182,255,.3)}
+.callout-nota .callout-label{color:var(--link)}
+
+/* ---------- Mobile ---------- */
+#toggle-menu{
+  display:none;
+  position:fixed;
+  left:12px;top:12px;
+  z-index:50;
+  background:var(--bg-elev);
+  border:1px solid var(--border);
+  color:var(--text);
+  border-radius:8px;
+  padding:8px 12px;
+  font-size:.85rem;
+  cursor:pointer;
+}
+@media (max-width:860px){
+  #sidebar{
+    position:fixed;left:0;top:0;bottom:0;z-index:40;
+    transform:translateX(-100%);
+    transition:transform .22s ease;
+    box-shadow:0 0 40px rgba(0,0,0,.5);
+  }
+  #sidebar.open{transform:translateX(0)}
+  #toggle-menu{display:block}
+  .doc{padding:56px 20px 30vh}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <button id="toggle-menu" aria-label="Apri menu">☰ Menu</button>
+  <nav id="sidebar">
+    <div class="brand">
+      New Beginning
+      <small>Manuale di gioco di ruolo narrativo</small>
+    </div>
+    <div id="menu">
+__MENU__
+    </div>
+  </nav>
+  <main id="content">
+    <article class="doc" id="manual">
+__CHAPTERS__
+    </article>
+  </main>
+</div>
+
+<script>
+(function(){
+  var sidebar = document.getElementById('sidebar');
+  var toggle = document.getElementById('toggle-menu');
+  var content = document.getElementById('content');
+
+  function setActive(id){
+    var links = sidebar.querySelectorAll('.vol-list a');
+    for(var i=0;i<links.length;i++){
+      if(links[i].getAttribute('href') === '#'+id){
+        links[i].classList.add('active');
+        var vol = links[i].closest('.vol');
+        if(vol) vol.classList.add('open');
+      } else {
+        links[i].classList.remove('active');
+      }
+    }
+  }
+
+  function onHash(){
+    var id = (location.hash||'').slice(1);
+    if(!id) return;
+    var el = document.getElementById(id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    setActive(id);
+  }
+
+  // Sidebar: collapse/expand volumes
+  sidebar.addEventListener('click', function(e){
+    var btn = e.target.closest('.vol > button');
+    if(btn){ btn.parentElement.classList.toggle('open'); return; }
+    var link = e.target.closest('.vol-list a');
+    if(link){
+      // close the mobile drawer after choosing a chapter
+      sidebar.classList.remove('open');
+    }
+  });
+
+  // Clicking a chapter link -> smooth scroll (default anchor jump is overridden)
+  sidebar.addEventListener('click', function(e){
+    var link = e.target.closest('.vol-list a');
+    if(!link) return;
+    e.preventDefault();
+    var id = link.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    history.replaceState(null,'','#'+id);
+    setActive(id);
+  });
+
+  toggle.addEventListener('click', function(){
+    sidebar.classList.toggle('open');
+  });
+
+  // Track active chapter while scrolling
+  var chapters = content.querySelectorAll('.chapter');
+  function chapterId(el){ return el.id; }
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.id;
+        history.replaceState(null,'','#'+id);
+        setActive(id);
+      }
+    });
+  }, {root: content, rootMargin:'0px 0px -75% 0px', threshold:0});
+
+  chapters.forEach(function(c){ observer.observe(c); });
+
+  // wiki/scroll anchors inside content
+  content.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(!el) return;
+    e.preventDefault();
+    el.scrollIntoView({behavior:'smooth', block:'start'});
+    history.replaceState(null,'','#'+id);
+    setActive(id);
+  });
+
+  if(location.hash) onHash();
+
+  // open the first volume by default
+  var firstVol = sidebar.querySelector('.vol');
+  if(firstVol) firstVol.classList.add('open');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,2882 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Beginning — Manuale</title>
+<style>
+:root{
+  --bg:#0f1218;
+  --bg-panel:#151a22;
+  --bg-elev:#1b222d;
+  --text:#e6e1d5;
+  --muted:#9aa3ad;
+  --accent:#e8b84b;
+  --accent-soft:#3a2f16;
+  --border:#262e3a;
+  --link:#7fb6ff;
+  --code:#141821;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%}
+body{
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.65;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+#app{display:flex;height:100vh}
+
+/* ---------- Sidebar ---------- */
+#sidebar{
+  width:320px;
+  min-width:320px;
+  height:100vh;
+  overflow-y:auto;
+  background:var(--bg-panel);
+  border-right:1px solid var(--border);
+  padding:20px 16px 48px;
+}
+#sidebar .brand{
+  font-size:1.05rem;
+  font-weight:700;
+  letter-spacing:.02em;
+  margin:0 0 2px;
+}
+#sidebar .brand small{display:block;color:var(--muted);font-weight:400;font-size:.78rem;margin-top:2px}
+.vol{margin-top:16px}
+.vol > button{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  background:transparent;
+  border:0;
+  color:var(--text);
+  font-size:.92rem;
+  font-weight:600;
+  text-align:left;
+  padding:8px 10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.vol > button:hover{background:var(--bg-elev)}
+.vol > button .caret{transition:transform .18s ease;color:var(--muted);font-size:.7rem}
+.vol.open > button .caret{transform:rotate(90deg)}
+.vol-list{list-style:none;margin:0;padding:0 0 0 6px;display:none}
+.vol.open .vol-list{display:block}
+.vol-list li{margin:0}
+.vol-list a{
+  display:block;
+  color:var(--muted);
+  text-decoration:none;
+  padding:6px 10px 6px 16px;
+  border-left:2px solid transparent;
+  border-radius:0 8px 8px 0;
+  font-size:.88rem;
+}
+.vol-list a:hover{color:var(--text);background:var(--bg-elev)}
+.vol-list a.active{
+  color:var(--accent);
+  border-left-color:var(--accent);
+  background:var(--accent-soft);
+}
+
+/* ---------- Content ---------- */
+#content{flex:1;height:100vh;overflow-y:auto;scroll-behavior:smooth}
+.doc{
+  max-width:840px;
+  margin:0 auto;
+  padding:48px 48px 40vh;
+}
+.doc h1{font-size:2rem;line-height:1.2;margin:0 0 .35em;letter-spacing:.01em}
+.doc h1:first-child{margin-top:0}
+.doc h2{
+  font-size:1.45rem;
+  margin:1.9em 0 .5em;
+  padding-bottom:.3em;
+  border-bottom:1px solid var(--border);
+}
+.doc h3{font-size:1.15rem;margin:1.5em 0 .35em}
+.doc h4{font-size:1.02rem;margin:1.2em 0 .3em}
+.doc p{margin:.8em 0}
+.doc a{color:var(--link);text-decoration:none;border-bottom:1px solid transparent}
+.doc a:hover{border-bottom-color:var(--link)}
+.doc strong{color:#fff;font-weight:600}
+.doc em{color:#cfc8b8}
+.doc blockquote{
+  margin:1em 0;
+  padding:.55em 1.1em;
+  border-left:3px solid var(--accent);
+  background:var(--bg-elev);
+  border-radius:0 10px 10px 0;
+  color:#d6cfbe;
+}
+.doc blockquote p{margin:.3em 0}
+.doc ul,.doc ol{padding-left:1.6em;margin:.7em 0}
+.doc li{margin:.25em 0}
+.doc code{
+  background:var(--code);
+  padding:.1em .4em;
+  border-radius:5px;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.9em;
+  color:#ffd7a0;
+}
+.doc pre{
+  background:var(--code);
+  padding:14px 16px;
+  border-radius:10px;
+  overflow-x:auto;
+  border:1px solid var(--border);
+}
+.doc pre code{background:transparent;padding:0;color:var(--text)}
+.doc table{
+  border-collapse:collapse;
+  width:100%;
+  margin:1.1em 0;
+  font-size:.92rem;
+}
+.doc th,.doc td{
+  border:1px solid var(--border);
+  padding:8px 12px;
+  text-align:left;
+  vertical-align:top;
+}
+.doc th{background:var(--bg-elev);color:#fff;font-weight:600}
+.doc tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+.doc hr{border:0;border-top:1px solid var(--border);margin:2.4em 0}
+.doc img{max-width:100%;border-radius:10px}
+
+/* ---------- Chapters / volume dividers ---------- */
+.chapter{border-top:2px solid var(--border);padding-top:2.2em;margin-top:2.2em}
+.chapter:first-child{border-top:0;padding-top:0;margin-top:0}
+.chapter .chap-tag{
+  display:inline-block;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--accent);
+  background:var(--accent-soft);
+  padding:3px 10px;
+  border-radius:999px;
+  margin-bottom:.9em;
+}
+.vol-divider{
+  margin:3.5em 0 0;
+  text-align:center;
+}
+.vol-divider .vol-title{
+  display:inline-block;
+  font-size:1.35rem;
+  font-weight:700;
+  color:#fff;
+  background:var(--bg-elev);
+  border:1px solid var(--border);
+  padding:.4em 1.2em;
+  border-radius:12px;
+  letter-spacing:.02em;
+}
+.vol-divider .vol-count{
+  color:var(--muted);
+  font-size:.8rem;
+  margin-top:.5em;
+}
+
+/* ---------- Callouts (#todo / #nota) ---------- */
+.callout{
+  margin:1em 0;
+  padding:.65em 1.1em;
+  border-radius:10px;
+  border:1px solid var(--border);
+  font-size:.92rem;
+}
+.callout .callout-label{
+  font-weight:700;
+  font-size:.72rem;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  display:block;
+  margin-bottom:.25em;
+}
+.callout-todo{background:rgba(232,184,75,.08);border-color:rgba(232,184,75,.35)}
+.callout-todo .callout-label{color:var(--accent)}
+.callout-nota{background:rgba(127,182,255,.07);border-color:rgba(127,182,255,.3)}
+.callout-nota .callout-label{color:var(--link)}
+
+/* ---------- Mobile ---------- */
+#toggle-menu{
+  display:none;
+  position:fixed;
+  left:12px;top:12px;
+  z-index:50;
+  background:var(--bg-elev);
+  border:1px solid var(--border);
+  color:var(--text);
+  border-radius:8px;
+  padding:8px 12px;
+  font-size:.85rem;
+  cursor:pointer;
+}
+@media (max-width:860px){
+  #sidebar{
+    position:fixed;left:0;top:0;bottom:0;z-index:40;
+    transform:translateX(-100%);
+    transition:transform .22s ease;
+    box-shadow:0 0 40px rgba(0,0,0,.5);
+  }
+  #sidebar.open{transform:translateX(0)}
+  #toggle-menu{display:block}
+  .doc{padding:56px 20px 30vh}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <button id="toggle-menu" aria-label="Apri menu">☰ Menu</button>
+  <nav id="sidebar">
+    <div class="brand">
+      New Beginning
+      <small>Manuale di gioco di ruolo narrativo</small>
+    </div>
+    <div id="menu">
+
+      <div class="vol" data-vol="vol-intro">
+        <button type="button">
+          <span>Introduzione</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-le-regole-base-a-colpo-d-occhio">Le regole base a colpo d&#39;occhio</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-1">
+        <button type="button">
+          <span>Vol 1 — Regole Player Core</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-p1-regole-base">P1 — Regole Base</a></li>
+<li><a href="#cap-p2-la-campagna-gestionale">P2 — La Campagna Gestionale</a></li>
+<li><a href="#cap-p3-evoluzione-del-personaggio">P3 — Evoluzione del Personaggio</a></li>
+<li><a href="#cap-p4-glossario">P4 — Glossario</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-1-esempi">
+        <button type="button">
+          <span>Vol 1.1 — Esempi (Player Core)</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-ep1-regole-base">eP1 — Regole Base</a></li>
+<li><a href="#cap-ep2-la-campagna-gestionale">eP2 — La Campagna Gestionale</a></li>
+<li><a href="#cap-ep3-evoluzione-del-personaggio">eP3 — Evoluzione del Personaggio</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-2">
+        <button type="button">
+          <span>Vol 2 — Regole DM Core</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-d1-il-sistema-di-eventi">D1 — Il Sistema di Eventi</a></li>
+<li><a href="#cap-d2-il-sistema-di-tier">D2 — Il Sistema di Tier</a></li>
+<li><a href="#cap-d3-consigli-per-il-narratore">D3 — Consigli per il Narratore</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-2-esempi">
+        <button type="button">
+          <span>Vol 2.2 — Esempi (DM Core)</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-ed1-il-sistema-di-eventi">eD1 — Il Sistema di Eventi</a></li>
+<li><a href="#cap-ed2-il-sistema-di-tier">eD2 — Il Sistema di Tier</a></li>
+<li><a href="#cap-ed3-consigli-per-il-narratore">eD3 — Consigli per il Narratore</a></li>
+<li><a href="#cap-ee1-idee-per-la-campagna">eE1 — Idee per la Campagna</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-3">
+        <button type="button">
+          <span>Vol 3 — Adventure Path</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-shimanami-un-avventura-nel-giappone-feudale">Shimanami — Un&#39;Avventura nel Giappone Feudale</a></li></ul>
+      </div>
+
+      <div class="vol" data-vol="vol-4">
+        <button type="button">
+          <span>Vol 4 — DLC</span>
+          <span class="caret">▶</span>
+        </button>
+        <ul class="vol-list"><li><a href="#cap-elenco-dlc">Indice DLC</a></li>
+<li><a href="#cap-adattare-new-beginning-per-altri-giochi">Adattare New Beginning per Altri Giochi</a></li>
+<li><a href="#cap-dlc-pvp">DLC PvP</a></li></ul>
+      </div>
+    </div>
+  </nav>
+  <main id="content">
+    <article class="doc" id="manual">
+
+      <div class="vol-divider" id="vol-divider-vol-intro">
+        <span class="vol-title">Introduzione</span>
+        <div class="vol-count">1 capitolo</div>
+      </div>
+
+        <section class="chapter" id="cap-le-regole-base-a-colpo-d-occhio" data-index="1">
+          <span class="chap-tag">Introduzione</span>
+          <h2>NEW BEGINNING — REGOLE BASE</h2>
+<p><strong>I TRATTI</strong> definiscono il personaggio. Ogni tratto rilevante aggiunge <strong>1⚪</strong> al sacchetto. Alcuni tratti, in certe situazioni, aggiungono <strong>1⚫</strong>.</p>
+<p><strong>AFFRONTARE UNA PROVA</strong> — Il Narratore fissa <strong>Difficoltà</strong> (⚪ minimi per superarla, di base 1) e <strong>Rischio</strong> (⚫ che entrano nel sacchetto, da 1 a 6). Poi:</p>
+<ol>
+<li>Aggiungi <strong>1⚪</strong> per ogni tratto favorevole.</li>
+<li>Aggiungi i <strong>⚫</strong> del Rischio, più eventuali ⚫ da tratti sfavorevoli o Sventure.</li>
+<li><strong>Scegli quanti token estrarre</strong>, poi estrai.</li>
+</ol>
+<p><strong>ESITO</strong> — Dopo l&#39;estrazione:</p>
+<ul>
+<li>Se i <strong>⚪ estratti</strong> ≥ <strong>Difficoltà</strong> → <strong>Successo</strong> (Totale se solo ⚪, Parziale se c&#39;è almeno 1⚫).</li>
+<li>Altrimenti → <strong>Fallimento</strong> (Parziale se c&#39;è almeno 1⚪, Totale se solo ⚫).</li>
+</ul>
+<p><strong>Soglia Critica</strong> (opzionale) — Se i <strong>⚫ estratti</strong> superano la Soglia, il personaggio subisce un&#39;<strong>Uscita di Scena</strong> e la prova si interrompe.</p>
+<p><strong>SPENDERE I TOKEN</strong> — Se hai successo, spendi ⚪ pari alla Difficoltà per superare la prova. I ⚪ avanzati puoi:</p>
+<ul>
+<li><strong>Migliorare la Scena</strong> (1⚪ = un risvolto positivo inaspettato).</li>
+<li><strong>Collocare</strong> su un tratto (1⚪ = un futuro ⚪ in più in una prova che usa quel tratto).</li>
+</ul>
+<p>I <strong>⚫ estratti</strong> (anche in caso di fallimento) vanno spesi in:</p>
+<ul>
+<li><strong>Complicazioni</strong> (1⚫ = un intoppo o imprevisto).</li>
+<li><strong>Sventure</strong> (1+⚫ = una penalità duratura sulla scheda).</li>
+</ul>
+<p><strong>LE SVENTURE</strong> aggiungono ⚫ extra al sacchetto nelle prove inerenti. Si risolvono con azioni narrative o prove specifiche.</p>
+<p><strong>STATUS</strong> — Il Narratore può applicare status (Ottimismo, Paura, Confusione, Distrazione, Fatica) per modificare le regole di estrazione e riflettere lo stato mentale o ambientale del personaggio.</p>
+<p><strong>IL SACCHETTO</strong> contiene al massimo 6⚪ e 6⚫.</p>
+<hr>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-1">
+        <span class="vol-title">Vol 1 — Regole Player Core</span>
+        <div class="vol-count">4 capitoloi</div>
+      </div>
+
+        <section class="chapter" id="cap-p1-regole-base" data-index="2">
+          <span class="chap-tag">Vol 1 — Regole Player Core</span>
+          <h1>New Beginning</h1>
+<blockquote>
+<p><em>New</em> <em>Beginning</em> è un semplice <strong>sistema di gioco</strong>, leggero ed elegante, pensato per giochi di ruolo narrativi gestionali; niente tabelle, niente calcoli, solo la tua storia e il coraggio di rischiare – letteralmente. Ispirato a <em>Not the End</em>, il sistema ruota attorno a un unico dilemma:</p>
+</blockquote>
+<p><strong><em>Quanti token osi estrarre dal sacchetto?</em></strong></p>
+<blockquote>
+<p>Con soli due colori – ⚪ bianchi e ⚫ neri – ogni estrazione decide il destino dei personaggi: crescita, rovina o trasformazione. Non esistono vittorie o sconfitte definitive; c’è soltanto l’esito delle tue azioni, accettato e condiviso da tutti al tavolo. Questo rende le <strong>emozioni e le relazioni</strong> il vero motore della storia.</p>
+</blockquote>
+<div class="callout callout-nota"><span class="callout-label">Nota</span><em>a piè pagina su Not the End</em></div>
+<hr>
+<h2>Materiali 🎒</h2>
+<ol>
+<li><p><strong>TOKEN</strong>: 6 bianchi (⚪) e 6 neri (⚫).</p>
+</li>
+<li><p>Un sacchetto per <strong>ESTRARRE</strong> i <strong>TOKEN</strong>.</p>
+</li>
+<li><p>Scheda personaggio, con il nome del personaggio, descrizione, possedimenti, <strong>SVENTURE</strong> e alcuni <strong>TRATTI</strong> iniziali, tra cui: </p>
+<ul>
+<li><p>Un <strong>ARCHETIPO</strong>: definisce chi è il tuo eroe, e il suo ruolo nel mondo.  </p>
+</li>
+<li><p>Le <strong>QUALITÀ</strong>: descrivono le caratteristiche personali, emotive o morali del personaggio — di solito sono i tratti di partenza. Comincia con 3-5 <strong>qualità</strong>, a seconda di quanto principiante o esperto è il tuo personaggio.</p>
+</li>
+<li><p>Le <strong>ABILITÀ</strong>: rappresentano ciò che il personaggio ha <em>imparato</em> nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio possono essercene poche o nessuna; arrivano soprattutto con l’esperienza e, se usi il le <strong>Prove Cruciali</strong> (vedi <code>P3 - Evoluzione del Personaggio</code>).</p>
+</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>📌 NOTA:</strong> Le Lezioni sono dei tratti con abilità speciali. Vedi vol. 3 - Evoluzione del personaggio.</p>
+</blockquote>
+<hr>
+<h2>La Scheda Personaggio 🧙‍♂️</h2>
+<blockquote>
+<p>La scheda personaggio è composta da una breve <strong>descrizione del personaggio</strong>, e da una lista di <strong>tratti</strong>, che daranno personalità, abilità, e carattere al tuo personaggio.</p>
+</blockquote>
+<p>Userai i <strong>TRATTI</strong> del tuo personaggio per superare le prove. Assicurati di descrivere in dettaglio in quali contesti questi entrano in gioco, perché ciascun tratto <em>favorevole</em> aggiungerà 1⚪️ nel sacchetto, che ti darà una migliore probabilità di superare la prova!</p>
+<p>I tratti si dividono in quattro tipi:</p>
+<ul>
+<li><p><strong>Archetipo</strong>: questo tratto unico rappresenta la tua identità; ti descrive in una sola parola.</p>
+</li>
+<li><p><strong>Qualità</strong>: come ti descriverebbero gli altri? Di solito sono i tratti con cui inizi l&#39;avventura.</p>
+</li>
+<li><p><strong>Abilità</strong>: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’<strong>Abilità</strong>.</p>
+</li>
+<li><p><strong>Lezione</strong>: uno speciale tipo di tratto, che ottieni a seguito di prove cruciali. Oltre al solito 1⚪️, una <strong>Lezione</strong> ti da anche un effetto unico che puoi usare una volta per sessione (vedi <em><strong>P3 - Evoluzione del Personaggio</strong></em>).</p>
+</li>
+</ul>
+<p><strong>Nota</strong>: occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere <em>orgoglioso</em> può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.</p>
+<p><strong>Nota</strong>: i tratti possono anche cambiare, e salire di livello (vedi P3 - Evoluzione del Personaggio). Il numero di tratti che hai (archetipo e lezioni incluse), pesati per il loro livello, va a definire il tuo <strong>Livello del Personaggio</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Cosa fanno Giocatore e Narratore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Concetto e Archetipo</strong></td>
+<td>Definisci nome, descrizione e un <strong>Archetipo</strong> (una parola o sintesi che dica chi è il personaggio nel mondo).</td>
+</tr>
+<tr>
+<td><strong>2. Tratti iniziali</strong></td>
+<td>Scegli <strong>3–5 Qualità</strong> di partenza (ed eventuali <strong>Abilità</strong> iniziali se coerenti), chiarendo in quali contesti entrano in gioco.</td>
+</tr>
+<tr>
+<td><strong>3. Bilanciamento e Sventure</strong></td>
+<td>Il Narratore verifica che i tratti non siano troppo generici; si annotano eventuali <strong>Sventure</strong> iniziali o possibili svantaggi situazionali.</td>
+</tr>
+<tr>
+<td><strong>4. Punto di Partenza</strong></td>
+<td>Decidete i <strong>Punti Tesoro</strong> di partenza e cosa contengono gli <strong>Slot Asset</strong> all&#39;inizio.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Affrontare una Prova 🎯</h2>
+<blockquote>
+<p><em>Affronti una prova quando il tuo personaggio tenta un’azione significativa, il cui esito potrebbe comportare rischi, complicazioni o svolte inaspettate.</em></p>
+</blockquote>
+<ol>
+<li><p><strong>Descrivi</strong> ciò che vuoi fare.</p>
+</li>
+<li><p>Il <strong>NARRATORE</strong> decide:</p>
+<ul>
+<li>la <strong>DIFFICOLTÀ</strong> della prova: il numero <strong>minimo di ⚪</strong> da estrarre per avere successo (<strong>di base 1</strong>);</li>
+<li>il <strong>RISCHIO</strong> della scena (da 1 a 6): determina quanti <strong>⚫</strong> finiscono di base nel sacchetto;</li>
+</ul>
+</li>
+<li><p><strong>Costruisci il sacchetto</strong> (parte vuoto):</p>
+<ul>
+<li>aggiungi <strong>1⚪</strong> per ogni <strong>TRATTO</strong> favorevole che metti in gioco;</li>
+<li>aggiungi i <strong>⚫</strong> pari al <strong>RISCHIO</strong> stabilito dal <strong>NARRATORE</strong>;</li>
+<li>eventualmente, aggiungi <strong>1⚫</strong> per ogni <strong>TRATTO</strong> che influisce negativamente, e i ⚫ delle <strong>SVENTURE</strong> rilevanti.</li>
+<li><strong>rispetta sempre il limite di 6⚪ e 6⚫</strong> (vedi nota sotto): se i bonus o i malus spingerebbero oltre, non aggiungere oltre il massimo.</li>
+</ul>
+</li>
+<li><p><strong>Decidi</strong> quanti <strong>TOKEN</strong> estrarre (tutti insieme, alla cieca).</p>
+</li>
+<li><p><strong>Estrai</strong> e determina l’<strong>esito</strong> (vedi sotto); poi <strong>spendili</strong> per raccontare la scena.</p>
+</li>
+<li><p><strong>Mostra i token non estratti</strong> rimasti nel sacchetto: servono solo a <strong>controllare i conti</strong> (che i colori e i numeri tornino e che non manchi nessun token). <strong>Non contano</strong> per l’esito della prova né per le spese.</p>
+</li>
+</ol>
+<h3>Difficoltà ⚪</h3>
+<p>La <strong>DIFFICOLTÀ</strong> è il numero di ⚪ che ti servono per superare la <strong>PROVA</strong>. Di base, la <strong>DIFFICOLTÀ</strong> della prova è pari a <strong>1</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>DIFFICOLTÀ</th>
+<th>⚪ minimi da estrarre</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Facile</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Impegnativa</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Ardua</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Eccezionale</td>
+<td>4+</td>
+</tr>
+</tbody></table>
+<h3>Rischio ⚫</h3>
+<p>Il <strong>RISCHIO</strong> è il numero da <strong>1 a 6</strong> che il Narratore assegna alla scena per rappresentare quanto sia pericolosa, caotica o ostile. Determina quanti <strong>⚫</strong> entrano di base nel sacchetto.</p>
+<table>
+<thead>
+<tr>
+<th align="left">RISCHIO</th>
+<th align="left">⚫ nel sacchetto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><strong>Basso</strong></td>
+<td align="left">1</td>
+</tr>
+<tr>
+<td align="left"><strong>Medio</strong></td>
+<td align="left">2</td>
+</tr>
+<tr>
+<td align="left"><strong>Alto</strong></td>
+<td align="left">3</td>
+</tr>
+<tr>
+<td align="left"><strong>Molto Alto</strong></td>
+<td align="left">4+</td>
+</tr>
+</tbody></table>
+<p><strong>📌 NOTA:</strong> Se il rischio è 1, assicurati che la prova sia davvero necessaria (spesso basta la narrazione).</p>
+<p><strong>📌 NOTA — Limite 6⚪ / 6⚫:</strong> Il sacchetto può contenere <strong>al massimo 6⚪ e 6⚫</strong> (totale 12 token). Il limite vale <strong>sempre</strong>, anche quando entrano in gioco bonus o malus multipli (collaboratori, sventure, lezioni, token collocati, tratti sfavorevoli, ecc.). Se la costruzione del sacchetto supererebbe il massimo di un colore, <strong>non si aggiungono token oltre 6</strong> per quel colore: il Narratore e i giocatori scelgono insieme quali contributi restano dentro (in genere si tengono i più rilevanti narrativamente).</p>
+<table>
+<thead>
+<tr>
+<th>Fasi della Prova</th>
+<th>Azioni possibili</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Descrizione</td>
+<td>Descrivi la PROVA che stai cercando di affrontare.</td>
+</tr>
+<tr>
+<td>Impostazione</td>
+<td>Il NARRATORE fissa <strong>DIFFICOLTÀ</strong> (di base 1), <strong>RISCHIO</strong>, e <strong>Soglia Critica</strong> (opzionale)</td>
+</tr>
+<tr>
+<td>Costruire <br>il Sacchetto</td>
+<td>Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del <strong>RISCHIO</strong>, dei tratti sfavorevoli e delle Sventure. Rispetta il <strong>limite 6⚪ / 6⚫</strong>.</td>
+</tr>
+<tr>
+<td>Estrazione</td>
+<td>Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.</td>
+</tr>
+<tr>
+<td>Spendere i Token</td>
+<td>Il giocatore decide come spendere i TOKEN <strong>estratti</strong>. I token <strong>non estratti non contano</strong>.</td>
+</tr>
+<tr>
+<td>Controllo del sacchetto</td>
+<td>Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.</td>
+</tr>
+<tr>
+<td>Descrizione dell&#39;Esito</td>
+<td>Il NARRATORE descrive l&#39;esito della scena, e collabora su complicazioni e sventure.</td>
+</tr>
+</tbody></table>
+<p><strong>📌 NOTA BENE: La Storia è di Tutti</strong><br>In certi tipi di campagna, puoi sperimentare lasciando ai giocatori la libertà di <em>proporre</em> le complicazioni e le sventure che vogliono subire, entro i limiti e il buon senso stabilito dal narratore. Questo approccio aumenta l’investimento emotivo e rende le conseguenze ancora più personali e significative.</p>
+<p>📌 <strong>NOTA BENE: Il Successo Non è Garantito</strong><br>Estrarre è un azzardo: devi raggiungere la <strong>Difficoltà</strong> in ⚪, ma ogni ⚫ che peschi complica la scena. Estrarre poco è rischioso, ma estrarre tanto aumenta le chance di pescare tutti i ⚫ e fallire comunque.</p>
+<hr>
+<h3>Soglia Critica ⚫</h3>
+<blockquote>
+<p><em>Ogni azione audace porta con sé un’ombra di rischio. Quando il narratore fissa una Soglia Critica bassa, il destino del tuo eroe è appeso a un filo: troppi ⚫ estratti e scatta un’<strong>uscita di scena</strong> che cambia il corso della storia.</em></p>
+</blockquote>
+<p>La <strong>Soglia Critica</strong> è il numero <strong>massimo di ⚫</strong> che puoi estrarre <strong>senza</strong> subire un’<strong>Uscita di Scena</strong>. Una soglia critica bassa rappresenta un <strong>alto livello di pericolo</strong>. Superare questa soglia significa che il personaggio è fuori gioco, almeno temporaneamente.</p>
+<p><strong>Come funziona la Soglia Critica?</strong></p>
+<ol>
+<li><p>Dopo aver annunciato <strong>Difficoltà</strong> e <strong>Rischio</strong>, il <strong>NARRATORE</strong> dichiara anche la <strong>Soglia Critica</strong>; </p>
+</li>
+<li><p>Affronti la <strong>PROVA</strong> normalmente: costruisci il sacchetto ed estrai.</p>
+</li>
+<li><p>Se il numero di <strong>⚫ estratti</strong> è <strong>strettamente superiore</strong> alla <strong>Soglia Critica</strong> → scatta l’<strong>USCITA DI SCENA</strong>!. <strong>Non si valuta il successo</strong> della prova.</p>
+</li>
+<li><p>Se sei ancora in scena, valuta l&#39;esito della prova normalmente (<em>vedi Vol. 1 - § Successo e Fallimento</em>)</p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Soglia Critica</th>
+<th>Sensazione al tavolo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0</td>
+<td>Qualsiasi ⚫ ti fa uscire di scena (situazione estrema)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Tolleri al più un ⚫</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Margine stretto, tolleri a più due ⚫</td>
+</tr>
+<tr>
+<td>...</td>
+<td>...</td>
+</tr>
+</tbody></table>
+<p><strong>📌 NOTA:</strong> La <strong>Soglia Critica</strong> è indipendente dalla <strong>Difficoltà</strong> (soglia di ⚪) e dal <strong>Rischio</strong> (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortale da “restare in piedi” (Difficoltà 1, Rischio Alto, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 6).</p>
+<p><strong>📌 NOTA BENE:</strong> La <strong>Soglia Critica</strong> non è un obiettivo da raggiungere, ma un <strong>limite da non superare</strong>. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.</p>
+<hr>
+<h3>Successo e Fallimento 🎭</h3>
+<blockquote>
+<p><em>I token che hai estratto determinano l’esito. Il Narratore interpreta poi come continua la scena.</em></p>
+</blockquote>
+<p>Dopo l’estrazione, leggi i risultati <strong>in quest’ordine</strong>:</p>
+<ol>
+<li><p>Se i <strong>⚪ estratti</strong> sono <strong>≥ alla DIFFICOLTÀ</strong>:</p>
+<ul>
+<li><p><strong>SUCCESSO TOTALE ⭐️</strong> — hai estratto <strong>solo ⚪</strong>. Nessun risvolto negativo dall’estrazione; premio massimo per l’eroe.</p>
+</li>
+<li><p><strong>SUCCESSO PARZIALE ✅</strong> — hai i ⚪ sufficienti <strong>e</strong> almeno un ⚫. L’azione riesce, con più o meno risvolti in base a quanti ⚪ e ⚫ hai in mano.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Altrimenti, fallimento</strong>:</p>
+<ul>
+<li><p><strong>FALLIMENTO PARZIALE 🔻</strong> — fallisci, ma la scena può lasciare un appiglio (non puoi spendere i ⚪ che hai estratto, ma raccontano comunque un fallimento un po&#39; più positivo e “interessante”).</p>
+</li>
+<li><p><strong>FALLIMENTO TOTALE ❌</strong> — non hai estratto <strong>alcun ⚪</strong> (solo ⚫). Fallimento netto. Devi accettarlo e andare aventi...</p>
+</li>
+</ul>
+</li>
+</ol>
+<p>La sezione successiva ti spiegherà cosa puoi fare con i <strong>TOKEN</strong> che ti sono rimasti.</p>
+<p>📌 <strong>NOTA:</strong> Puoi scegliere di pescare tutti i token del sacchetto. Ha senso se ti serve ogni ⚪ possibile, o se un’abilità speciale lo rende interessante.</p>
+<hr>
+<h2>Spendere i Token 💸</h2>
+<blockquote>
+<p><em>Una volta estratti i token, il modo in cui decidi di spenderli contribuisce a definire come si sviluppa l’esito della prova e arricchisce la narrazione condivisa.</em></p>
+</blockquote>
+<ul>
+<li><p>Se hai avuto <strong>SUCCESSO</strong>, spendi:</p>
+<ul>
+<li><p>un numero di ⚪ <strong>pari alla DIFFICOLTÀ</strong> della prova per <strong>superarla</strong>;</p>
+</li>
+<li><p>gli eventuali ⚪ restanti per <strong>MIGLIORARE LA SCENA</strong>, oppure per <strong>COLLOCARLI</strong> su un <strong>TRATTO</strong> messo in gioco durante la <strong>PROVA</strong>, per usarli in un secondo momento.</p>
+</li>
+</ul>
+</li>
+<li><p><strong>Spendi tutti i ⚫ che hai estratto</strong> (anche in caso di fallimento), scegliendo tra:</p>
+<ul>
+<li><p>1 ⚫ per ciascuna <strong>COMPLICAZIONE</strong> che vuoi farti raccontare dal <strong>NARRATORE</strong>. Un esito imprevisto, con impatto immediato sull&#39;<strong>EROE</strong> o sulla <strong>SCENA</strong> nel suo complesso.</p>
+</li>
+<li><p>1 o più ⚫ per farti infliggere una <strong>SVENTURA</strong> dal <strong>NARRATORE</strong>. L&#39;impatto è diretto sull&#39;<strong>EROE</strong>, a lungo termine, ed ha effetto sulle <strong>PROVE</strong> che affronti finché non vi poni rimedio, o gli effetti si esauriscono.</p>
+</li>
+</ul>
+</li>
+<li><p>In caso di <strong>FALLIMENTO</strong>, non spendi ⚪ per superare la prova (non l’hai superata). I ⚫ si spendono comunque in complicazioni e sventure; eventuali ⚪ estratti restano “narrativi” o si collocano solo se una regola speciale lo consente.</p>
+</li>
+</ul>
+<p><strong>📌 NOTA — Token non estratti:</strong> Contano <strong>solo</strong> i token che hai <strong>estratto</strong>. Quelli rimasti nel sacchetto <strong>non</strong> influenzano esito, spese, miglioramenti, complicazioni o sventure. Alla fine della prova (dopo l’estrazione e le spese), <strong>svuota e mostra</strong> il resto del sacchetto: è un controllo pratico per assicurarsi che i numeri tornino e che non manchino token sul tavolo.</p>
+<hr>
+<h3>Migliorare la Scena ⚪</h3>
+<blockquote>
+<p><em>Hai più ⚪ di quanti te ne servissero per superare la prova. Non è solo un successo: è un&#39;opportunità. Quei token in più rappresentano un colpo di fortuna, un&#39;intuizione brillante, un dettaglio che avevi notato ma che gli altri avevano trascurato. Non sprecarli: trasformali in qualcosa che arricchisce la storia.</em></p>
+</blockquote>
+<p>Quando hai un <strong>SUCCESSO</strong> e ti avanzano uno o più ⚪ dopo aver pagato la <strong>DIFFICOLTÀ</strong>, puoi spenderli per <strong>MIGLIORARE LA SCENA</strong>. Ogni ⚪ che spendi in questo modo è un invito al <strong>NARRATORE</strong> a raccontare un risvolto <strong>positivo e inaspettato</strong> che avviene durante o subito dopo la tua azione.</p>
+<p>Un ⚪ speso per migliorare la scena può essere usato per:</p>
+<ul>
+<li><strong>Creare un&#39;opportunità</strong>: trovi un passaggio segreto, noti un punto debole nel nemico, scopri un&#39;informazione utile che prima ti era sfuggita.</li>
+<li><strong>Ottenere un vantaggio temporaneo</strong>: guadagni una posizione favorevole, metti il nemico in difficoltà, ottieni un momento di tregua.</li>
+<li><strong>Ispirare o aiutare un alleato</strong>: il tuo successo solleva il morale di un compagno, o crea le condizioni per la sua prossima azione (il Narratore potrebbe concedergli un ⚪ extra nella sua prossima prova).</li>
+<li><strong>Trasformare un fallimento altrui</strong>: se un altro personaggio sta fallendo, puoi usare il tuo ⚪ per offrirgli un appiglio narrativo (es. &quot;Grazie al mio diversivo, tu hai un momento per riprovare&quot;).</li>
+<li><strong>Aggiungere un dettaglio duraturo</strong>: lasci un segno nella scena che potrà essere riutilizzato in futuro (es. un passaggio che hai aperto, una fiducia che hai guadagnato, un oggetto che hai trovato).</li>
+</ul>
+<p><strong>Come funziona:</strong></p>
+<ol>
+<li>Dichiari al <strong>NARRATORE</strong> che vuoi spendere uno o più ⚪ per migliorare la scena.</li>
+<li>Descrivi brevemente <strong>cosa speri che accada</strong> (es. &quot;Voglio che il mio successo nella scalata mi faccia notare un passaggio nascosto&quot;).</li>
+<li>Il <strong>NARRATORE</strong> interpreta il tuo desiderio e racconta un risvolto positivo <em>inaspettato</em>, che si innesta nella scena in modo coerente.</li>
+<li>Il miglioramento è <strong>immediato</strong> e ha effetto sulla scena corrente o su quelle immediatamente successive.</li>
+</ol>
+<p><strong>📌 NOTA:</strong> Più ⚪ spendi, più significativo o duraturo può essere il miglioramento. Spenderne 2 o 3 può trasformare un piccolo vantaggio in una svolta decisiva. Collabora con il Narratore per trovare un equilibrio che renda la storia più interessante per tutti.</p>
+<hr>
+<h3>Complicare la Scena ⚫️</h3>
+<blockquote>
+<p><em>I ⚫ che hai estratto sono il prezzo del rischio. Non sono una punizione, ma un&#39;opportunità per rendere la storia più viva, più imprevedibile, più umana. Ogni ⚫ che estrai è una scintilla che il Narratore può trasformare in un intoppo, un colpo di scena o una nuova sfida. Accettare le complicazioni significa accettare che la storia non è mai lineare.</em></p>
+</blockquote>
+<p>Quando hai <strong>SUCCESSO</strong> o <strong>FALLIMENTO</strong>, <strong>devi spendere tutti i ⚫ che hai estratto</strong>. Ogni ⚫ speso per complicare la scena può essere usato per:</p>
+<ul>
+<li><p><strong>Creare un ostacolo</strong>: il ponte crolla dietro di te, il nemico chiama rinforzi, il tuo equipaggiamento si inceppa.</p>
+</li>
+<li><p><strong>Svelare una conseguenza imprevista</strong>: la tua azione ha un effetto collaterale che non avevi previsto (es. il tuo inganno funziona, ma qualcuno ti ha visto).</p>
+</li>
+<li><p><strong>Mettere in difficoltà un alleato</strong>: un compagno viene ferito o messo in difficoltà a causa della tua azione.</p>
+</li>
+<li><p><strong>Aggiungere una scadenza o una pressione</strong>: il tempo stringe, il nemico si sta riorganizzando, la tua copertura sta per saltare.</p>
+</li>
+<li><p><strong>Rivelare un dettaglio scomodo</strong>: scopri che la situazione è più complicata di quanto pensassi (es. il nobile che stai aiutando ha un debito con il tuo nemico).</p>
+</li>
+</ul>
+<p><strong>Come funziona:</strong></p>
+<ol>
+<li><p>Ogni ⚫ che hai estratto deve essere speso in una complicazione. Puoi scegliere come distribuirli (es. 1 complicazione da 2⚫, o 2 complicazioni da 1⚫ ciascuna).</p>
+</li>
+<li><p>Se hai avuto <strong>SUCCESSO</strong>, le complicazioni non annullano il successo: l&#39;azione riesce, ma con un prezzo. Se hai avuto <strong>FALLIMENTO</strong>, le complicazioni si aggiungono al fallimento, rendendo la situazione ancora più critica.</p>
+</li>
+<li><p>Il <strong>NARRATORE</strong> può proporre una complicazione, ma il <strong>GIOCATORE</strong> è invitato a collaborare: &quot;Cosa potrebbe andare storto in modo interessante?&quot;.</p>
+</li>
+<li><p>La complicazione è <strong>immediata</strong> e ha effetto sulla scena corrente. Se la complicazione è particolarmente grave, può trasformarsi in una <strong>SVENTURA</strong> (vedi sezione Sventure) a lungo termine.</p>
+</li>
+</ol>
+<p><strong>📌 NOTA:</strong> Più ⚫ spendi, più la complicazione è significativa. Spenderne 1 può essere un piccolo intoppo; spenderne 3 può capovolgere l&#39;intera situazione. Usa i ⚫ per creare dramma, non per punire: una complicazione ben raccontata è spesso più memorabile di un successo perfetto.</p>
+<hr>
+<h3>Collocare i Token su un Tratto ⚪</h3>
+<blockquote>
+<p>Quando superi una <strong>PROVA</strong> con <strong>successo</strong>, hai la possibilità di <strong>COLLOCARE</strong> uno o più ⚪ appena estratti sui <strong>TRATTI</strong> che hai messo in gioco durante quella <strong>PROVA</strong>. Questo gesto rappresenta un investimento nel tuo personaggio: stai “fissando” una parte del tuo successo in quel <strong>TRATTO</strong>, per poterlo richiamare in futuro.</p>
+</blockquote>
+<p>Collocare un ⚪ è una risorsa preziosa, ma limitata. Richiede un successo, un tratto rilevante e una scelta consapevole. Usala con saggezza: quei token “risparmiati” possono fare la differenza quando tutto sembra perduto.</p>
+<p>Quando svolgi una <strong>PROVA</strong> che coinvolge almeno un tratto con un <strong>TOKEN</strong> collocato, <strong>devi spendere</strong> uno dei <strong>TOKEN</strong> aggiungendolo al sacchetto prima dell’estrazione, come se fosse un ⚪ normale.</p>
+<p>Regole:</p>
+<ul>
+<li>Puoi <strong>COLLOCARE</strong> <strong>al massimo un solo</strong> <strong>⚪ e un</strong> ⚫ <strong>per TRATTO</strong>.</li>
+<li>In una qualsiasi <strong>PROVA</strong> futura, puoi <strong>usare al più uno dei TOKEN collocati</strong>.</li>
+<li>Una volta estratto, il <strong>TOKEN</strong> collocato <strong>non ritorna automaticamente</strong> sul Tratto: se vuoi ricollocarlo, devi farlo nuovamente spendendo un ⚪ dopo un successo.</li>
+</ul>
+<hr>
+<h3>Sventure ⚫️</h3>
+<p>Hai deciso di spendere uno o più ⚫ estratti durante una <strong>PROVA</strong> per farti infliggere una <strong>SVENTURA</strong> dal <strong>NARRATORE</strong>. Le sventure funzionano un po&#39; come delle abilità negative; entrano in gioco quando una <strong>PROVA</strong> le riguarda, ma non sono dei veri e propri tratti.</p>
+<p>Segui i seguenti passaggi:</p>
+<ol>
+<li><p><strong>Annotala sulla Scheda</strong>: Segna il <strong>livello</strong> della <strong>SVENTURA</strong>, ovvero il numero di ⚫ spesi per crearla. (Puoi avere più <strong>SVENTURE</strong> attive)</p>
+</li>
+<li><p><strong>Personalizzala</strong>: Collabora con il <strong>NARRATORE</strong> per darle un nome e una descrizione legati alla <strong>PROVA</strong>.</p>
+</li>
+<li><p><strong>Effetto</strong>: La <strong>SVENTURA</strong> aggiunge nel sacchetto ⚫ extra pari al suo <strong>livello</strong> nelle <strong>PROVE</strong> inerenti.</p>
+</li>
+<li><p><strong>Risoluzione</strong>: Elimina la <strong>SVENTURA</strong> con un’azione narrativa o una <strong>PROVA</strong> specifica. Alcune sventure svaniscono col tempo, a discrezione del <strong>NARRATORE</strong>. Stabilisci assieme al <strong>NARRATORE</strong> delle linee guida generali per decidere quando risolvere la <strong>SVENTURA</strong>.</p>
+</li>
+</ol>
+<hr>
+<h2>Uscire di Scena 🚪</h2>
+<p>Un’<strong>USCITA DI SCENA</strong> è un momento drammatico in cui il tuo eroe viene temporaneamente messo fuori gioco durante una <strong>PROVA</strong>, perché hai estratto un numero di <strong>⚫ superiore alla Soglia Critica</strong> fissata dal <strong>NARRATORE</strong>. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è una sconfitta definitiva: rientri nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo. Collabora con il <strong>NARRATORE</strong> per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.</p>
+<p><strong>📌 NOTA BENE: Calibrare la Soglia Critica</strong><br>Il NARRATORE dovrebbe abbassare la Soglia Critica con parsimonia, riservando le soglie basse (0–2) a momenti cruciali o ad alta tensione. Evita esiti letali a meno che non siano concordati con i giocatori. Una soglia bassa non è una punizione, ma un invito a rendere la storia più intensa.</p>
+<hr>
+<h2>Tornare in scena 🔙</h2>
+<blockquote>
+<p>*Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al <strong>NARRATORE</strong> decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L&#39;unico principio guida è che <strong>rientrare in scena dovrebbe avere un costo</strong>, per mantenere il peso delle scelte fatte.</p>
+</blockquote>
+<p>Tornare in scena è un&#39;opportunità drammatica per aggiungere colore alla storia. Il giocatore è invitato a collaborare con il Narratore, proponendo idee su come il suo eroe si rialza e cosa ha imparato dalla sconfitta. Forse si risveglia in una cella e deve scappare, o forse il momento di debolezza lo ha reso più determinato. L&#39;importante è che il rientro sia <strong>significativo, non frustrante</strong>: un&#39;uscita di scena ben gestita può trasformare un momento di debolezza in un momento eroico, e il ritorno è il primo passo di quella trasformazione.</p>
+<hr>
+<h2>Modificatori delle Prove - gli Status Tematici ⚗️</h2>
+<blockquote>
+<p><em>Per modulare la difficoltà delle prove, e aggiungere un ulteriore livello di personalizzazione e contesto alle prove, il narratore può applicare uno status tematico al personaggio prima che vengano estratti i token.</em></p>
+</blockquote>
+<p>Prima di affrontare una <strong>PROVA</strong>, il <strong>NARRATORE</strong> può scegliere di applicare uno <strong>STATUS</strong> al tuo personaggio. Puoi fare suggerimenti, ma sarà il <strong>NARRATORE</strong> a decidere se e cosa applicare. </p>
+<p>Il <strong>NARRATORE</strong> si può sbizzarrire con gli status, ma ecco alcuni esempi:</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Effetto</th>
+<th>Flavour</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>OTTIMISMO</strong> 😃</td>
+<td>Se scegli di estrarre un solo <strong>TOKEN</strong> e hai estratto un ⚫, rimettilo nel sacchetto ed estrai di nuovo.</td>
+<td><em>La prova è poco rischiosa, e sei molto <strong>sicuro di te</strong>.</em></td>
+</tr>
+<tr>
+<td><strong>PAURA</strong> 😨</td>
+<td>Estrai un <strong>TOKEN</strong> alla volta finché non peschi un ⚫ (Non scegli tu quanti <strong>TOKEN</strong> estrarre).</td>
+<td><em>Sei <strong>spaventato</strong>! Estrai i token con estrema cautela.</em><br></td>
+</tr>
+<tr>
+<td><strong>CONFUSIONE</strong> 😵‍💫</td>
+<td><strong>ESTRAI</strong> tutti i <strong>TOKEN</strong> tranne uno.</td>
+<td>Le tue decisioni sono offuscate.* <em>In un momento concitato, non hai il tempo di pensare...</em></td>
+</tr>
+<tr>
+<td><strong>DISTRAZIONE</strong> 👀</td>
+<td>Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato</td>
+<td><em>Hai la <strong>testa tra le nuvole</strong>... Alcuni inconvenienti sfuggono al tuo controllo.</em></td>
+</tr>
+<tr>
+<td><strong>FATICA</strong> 😮‍💨</td>
+<td>In questa prova puoi usare al più 2 <strong>TRATTI</strong> .</td>
+<td><em>Qualcosa ti sta <strong>provando</strong> fisicamente, rendendo difficile sfruttare tutte le tue capacità.</em></td>
+</tr>
+</tbody></table>
+<p><em>Nota: Questa lista non è restrittiva. In quanto Narratore, puoi aggiungere nuovi status tematici, se lo ritieni opportuno.</em></p>
+<hr>
+<h2><strong>Ora Tocca a Te ✨</strong></h2>
+<p>Hai letto le regole. Hai capito il cuore del gioco: il rischio, la scelta, la narrazione condivisa. Hai tra le mani uno strumento elegante, fatto di token bianchi e neri, di tratti, e di lezioni apprese. Tuttavia, queste pagine non sono un manuale d’istruzioni da seguire alla lettera. Sono una mappa, un invito. Un invito a creare qualcosa di vivo, di imprevedibile, di vostro.</p>
+<p><strong>Non cercare la perfezione. Cercate l’emozione.</strong> 
+Lasciate che le complicazioni vi sorprendano. 
+Lasciate che i successi vi esaltino. 
+Lasciate che le sventure vi formino. 
+New Beginning non è un sistema che ti dice cosa fare. È un sistema che ti chiede: <em>“Quanto osi rischiare?”</em> Ogni ⚪ che metti nel sacchetto è una parte di te, del tuo personaggio, della tua storia. Ogni ⚫ che peschi è un’opportunità per trasformare il fallimento in dramma, la sconfitta in un nuovo inizio.</p>
+<p>Il Narratore ha la sua parte, i giocatori la loro. Ma la storia? La storia nasce <em>tra</em> di voi, nel momento in cui decidete quanti token estrarre, nel momento in cui accettate una sventura perché “sì, ha senso per il mio personaggio”, nel momento in cui qualcuno dice: “E se invece…?”</p>
+<p>Ora prendete i vostri personaggi, il sacchetto, il coraggio, e iniziate. La vostra storia non aspetta altro!</p>
+<blockquote>
+<p><em>“Non è la fine. È solo un nuovo inizio.”</em></p>
+</blockquote>
+<hr>
+<p>Esempi: <a href="#cap-ep1-regole-base">eP1 - Regole Base</a>
+Prossimo capitolo: <a href="#cap-p2-la-campagna-gestionale">P2 - La Campagna Gestionale</a></p>
+
+        </section>
+
+        <section class="chapter" id="cap-p2-la-campagna-gestionale" data-index="3">
+          <span class="chap-tag">Vol 1 — Regole Player Core</span>
+          <h1>La Campagna Gestionale</h1>
+<blockquote>
+<p><em>Per campagne orientate alla crescita del business e alla gestione di risorse.</em></p>
+</blockquote>
+<p>Questo capitolo spiega come funziona una campagna <strong>gestionale asincrona</strong> — uno stile di gioco che prevede che le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in gen genere <strong>i giocatori non sanno non sanno quali personaggi appartengono agli altri giocatori</strong>. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.</p>
+<p>In questo capitolo vedremo come gestire le attività che i personaggi vogliono svolgere e i possedimenti che vogliono accumulare. Troverai anche dei consigli su come controllare il tempo <em>in-game</em> trascorso tra le sessioni della tua campagna.</p>
+<hr>
+<h2>Slot Asset 🏛️</h2>
+<p>Per ogni <strong>Tratto</strong> significativo del tuo personaggio (Archetipo, Qualità o Abilità, Lezione), puoi associare uno <strong>Slot Asset</strong>: un possedimento importante o una risorsa rilevante che rappresenta il tuo legame concreto con il mondo.</p>
+<p><strong>Esempi di Asset:</strong></p>
+<ul>
+<li>Una casa o bottega in città</li>
+<li>Un terreno coltivato o un vigneto</li>
+<li>Una barca da pesca o un carro da mercanti</li>
+<li>Un contatto influente che sfrutti frequentemente</li>
+<li>Una biblioteca privata o un laboratorio artigianale</li>
+<li>Un favore presso una gilda o una famiglia nobile</li>
+</ul>
+<p><strong>Regole:</strong></p>
+<ul>
+<li>Gli Asset devono essere coerenti con il Tratto a cui sono collegati (ma non necessariamente identici).</li>
+<li>Un Asset ben gestito può aggiungere 1⚪ nelle prove in cui è rilevante. </li>
+<li>Se l’Asset viene messo in gioco e la prova fallisce gravemente, il Narratore può infliggere una <strong>Sventura</strong> legata a esso (es. “Bottega Danneggiata”, “Contatto Scomparso”).</li>
+</ul>
+<p><strong>Nota:</strong> Non tutti i tratti devono avere uno Slot Asset. Quelli più importanti e sviluppati avranno la priorità.</p>
+<hr>
+<h2>Slot Tempo ⏳</h2>
+<p>Hai a disposizione <strong>3 Slot Tempo</strong>. Questi rappresentano le aree principali su cui il tuo personaggio investe la propria vita quotidiana tra una sessione e l’altra.</p>
+<p><strong>Cosa occupa uno Slot Tempo?</strong></p>
+<ul>
+<li>Un lavoro o attività commerciale</li>
+<li>Un hobby o studio approfondito</li>
+<li>Una relazione significativa (famiglia, amicizia, amore)</li>
+<li>La cura di un luogo (casa, tempio, fattoria)</li>
+<li>L’appartenenza a un circolo, gilda o comunità</li>
+</ul>
+<p><strong>Importante:</strong> Le attività minori o puramente decorative <strong>non</strong> richiedono uno Slot Tempo. Puoi avere più attività nello stesso ambito, ma solo le più rilevanti occupano uno slot. Se dedichi tempo a troppe cose minori, il Narratore può richiedere di consolidare o scegliere cosa è davvero prioritario.</p>
+<hr>
+<h2>Punti Tesoro 💎</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>vedi <span class="missing-link" title="Fuori dal manuale">Punti Tesoro secondo Nic e Peter</span></div>
+<p>I <strong>Punti Tesoro</strong> (PT, 🔹) sono l&#39;unità con cui il gioco misura la ricchezza del tuo personaggio. Ogni PT corrisponde a un&#39;aprossimativa <strong>quantità prestabilita di crediti</strong> della campagna (dollari, monete d&#39;oro, ecc.), scelta dal Narratore all&#39;inizio del gioco. Servono a una cosa sola: <strong>semplificare i numeri</strong>. Il Narratore e i giocatori hanno un&#39;idea del costo delle cose, poi lo traducono in PT e smettono di tenere conti dettagliati.</p>
+<p>I PT si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi <em>Il Sistema di Tier</em>). Non servono invece per ciò che richiede la presenza del personaggio, come partecipare a una gara, parlare di persona con un governatore o assistere a una mostra: quelle sono scene da giocare, non da comprare. Non si tiene conto delle spese <em>infime</em>, perché appesantirebbero il tuo lavoro. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.</p>
+<p>A fine di ogni sessione, in quanto Narratore, dovrai tenere traccia dei profitti e dei costi di ogni personaggio. In questa versione semplificata della realtà, ti basta scorrere su ogni asset/impiego del personaggio, e sommare e sottrarre i relativi costi/guadagni.</p>
+<hr>
+<h2>Cosa vuol dire &quot;Campagna Asincrona&quot;? 🔃</h2>
+<p>In una campagna tradizionale, tutti i giocatori siedono attorno allo stesso tavolo, vivono le stesse avventure, affrontano gli stessi nemici. Ma la vita non è così. Le persone si muovono, si incontrano, si sfiorano senza mai incrociarsi davvero. Una <strong>campagna asincrona</strong> è questo: un mondo vivo dove ogni personaggio ha la sua storia, i suoi ritmi, i suoi segreti — e dove le vostre strade si incrociano solo quando il destino (o il Narratore) lo decide.</p>
+<p>In una <strong>campagna asincrona</strong>, il <strong>NARRATORE</strong> non riunisce tutti i giocatori in un&#39;unica sessione. Invece, sceglie <strong>gruppi di personaggi che si conoscono</strong> (o che hanno interessi comuni) e conduce sessioni <strong>one-on-one</strong> o in piccoli gruppi. Ogni giocatore vive la propria storia, gestisce i propri <strong>Slot Tempo</strong> e <strong>Slot Asset</strong>, e affronta le proprie sfide — ma <strong>non è mai davvero solo</strong>.</p>
+<p>Il Mondo Reagisce - Il bello di questo sistema è che <strong>le azioni di un personaggio hanno conseguenze sugli altri</strong>, anche quando non sono presenti. Quello che fai durante la tua sessione può influenzare la vita di un altro giocatore in modi imprevisti, creando una rete di storie intrecciate che emergono naturalmente.</p>
+<hr>
+<h2>Time-skip tra Sessioni 🌅</h2>
+<p>Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un battito di cuore. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un <em>time-skip</em> è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa._</p>
+<p>In una campagna gestionale, la crescita economica e personale richiede <strong>tempo</strong>. Ma giocare ogni singolo giorno di attesa sarebbe noioso e dispersivo. Il <strong>time-skip</strong> è lo strumento che permette al Narratore di saltare direttamente da un <strong>evento significativo</strong> all&#39;altro, evitando le parti di &quot;attesa&quot; e mantenendo il ritmo della storia.</p>
+<p>Durante il Time-skip, ogni giocatore descrive brevemente come sta usando i propri <strong>Slot Tempo</strong>. Sta al Narratore aggiornare gli asset dei personaggi di conseguenza (un orto è pronto alla raccolta, un negozio ha portato a dei profitti) e a sincronizzare le timeline, in modo che tutti i giocatori stiano giocando alla stessa campagna.</p>
+<p>Anche durante una sessione, il Narratore può dichiarare un <strong>time-skip</strong> per saltare il tempo morto tra un evento e l&#39;altro. Una volta concluso un evento, si può passare direttamente a quello successivo.</p>
+<p>Il concetto più importante è questo: Alla fine del giro di sessioni, <strong>tutti i giocatori si trovano nello stesso momento in-game</strong>, anche se giocano in sessioni separate. Questo è il cuore della campagna asincrona.</p>
+<p>Come Narratore, usa i <em>time-skip</em> non solo per avanzare il tempo, ma anche per far emergere drammi personali e far evolvere il mondo indipendentemente dalle azioni dirette dei giocatori.</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Cosa succede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Dichiarazione e Recap</strong></td>
+<td>Il Narratore fissa l&#39;arco temporale del <strong>Time-skip</strong> e riassume le novità rilevanti del mondo per il gruppo o il personaggio.</td>
+</tr>
+<tr>
+<td><strong>2. Allocazione Slot e Tesoro</strong></td>
+<td>Ogni giocatore dichiara a grandi linee come impiega i propri <strong>3 Slot Tempo</strong>, gli <strong>Slot Asset</strong> e gli eventuali <strong>Punti Tesoro</strong>.</td>
+</tr>
+<tr>
+<td><strong>3. Eventi e Prove</strong></td>
+<td>Il Narratore propone <strong>Eventi</strong> (informazioni, scoperte, ...) Però, sta a te (giocatore) decidere cosa fare, e quali prove affrontare.</td>
+</tr>
+<tr>
+<td><strong>4. Rendita, Crescita e Rischio</strong></td>
+<td>L&#39;esito delle prove determina rendite, nuovi contatti, nuovi tratti, upgrade di Tier, Complicazioni e Sventure.</td>
+</tr>
+<tr>
+<td><strong>5. Sincronizzazione Timeline</strong></td>
+<td>A fine giro di sessioni, tutti i giocatori riallineano le proprie <em>timeline</em> allo stesso momento <em>in-game</em>. Sta al Narratore assicurarsi che, durante il prossimo giro, ogni giocatore riceva tutte le informazioni necessarie.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Obiettivi Personali e Obiettivo del Mondo 🎯</h2>
+<p>Cosa muove i personaggi? Qual è lo scopo del gioco? Sono domande che il Narratore deve porsi prima di iniziare una campagna, perché le risposte definiscono il tono, il ritmo e il significato di tutto ciò che accade al tavolo. In <em>New Beginning</em>, i personaggi non sono pedine su una scacchiera: sono persone con sogni, ambizioni, paure e desideri. Ed è proprio questo a rendere la storia avvincente.</p>
+<p>Come Narratore, sta a te decidere l&#39;orizzonte della campagna, ma devi farlo ascoltando i tuoi giocatori. Cosa li entusiasma? Alcuni vogliono vedere il proprio personaggio crescere in potere, altri sognano ricchezze, altri ancora cercano risposte a domande profonde. Per questo è utile distinguere tra obiettivo personale e obiettivo del mondo. L&#39;obiettivo personale è ciò che il singolo personaggio desidera: diventare campione di tiro con l&#39;arco, collezionare spade leggendarie, acquistare una villa, ritrovare un fratello scomparso. È una meta intima che dà senso alle sue azioni.</p>
+<p>L&#39;obiettivo del mondo, invece, è la ragione per cui i personaggi esistono insieme: diventare la famiglia più influente dell&#39;arcipelago, fondare una gilda, proteggere un villaggio. Dà alla campagna una direzione condivisa. I due livelli si intrecciano continuamente: un personaggio che vuole una villa dovrà guadagnare denaro, e forse il modo più rapido è aiutare la gilda a espandersi.</p>
+<p>Il Narratore dovrebbe considerare che gli obiettivi possono evolvere. Lasciare che cambino è un segno di crescita, e <em>New Beginning</em> celebra la trasformazione. Gli obiettivi non sono una gabbia, ma una mappa: danno ai giocatori una direzione senza togliere loro la libertà di esplorare, e al Narratore gli strumenti per tessere una storia personale, coinvolgente e piena di significato.</p>
+<hr>
+<p>Esempi: <a href="#cap-ep2-la-campagna-gestionale">eP2 - La Campagna Gestionale</a>
+Prossimo capitolo: <a href="#cap-p3-evoluzione-del-personaggio">P3 - Evoluzione del Personaggio</a></p>
+
+        </section>
+
+        <section class="chapter" id="cap-p3-evoluzione-del-personaggio" data-index="4">
+          <span class="chap-tag">Vol 1 — Regole Player Core</span>
+          <h1>Evoluzione del Personaggio</h1>
+<blockquote>
+<p><em>Hai superato le prime prove. Il tuo personaggio ha un volto, una storia, un carattere. Ma la vera domanda è: che tipo di persona diventerà? In <strong>New Beginning</strong>, l&#39;evoluzione non è una tabella di numeri che salgono. È il <strong>riflesso delle tue scelte</strong>, delle cicatrici che hai collezionato, delle lezioni che hai imparato sulla tua pelle.</em></p>
+</blockquote>
+<p>Questo volume è dedicato alla <strong>crescita autentica</strong> del tuo eroe. Non una crescita astratta, ma un cambiamento che si sente, che si vede, che si racconta. Ogni <strong>Prova Cruciale</strong> che affronti lascia un segno: un tratto che si affina, una nuova abilità che scopri, una <strong>Lezione</strong> che porti con te come un frammento di saggezza conquistata.</p>
+<hr>
+<h2>Prova Cruciale 🏆</h2>
+<blockquote>
+<p><em>La prova cruciale è un evento speciale che causa una crescita interiore del personaggio. In questo capitolo vedremo come arricchire il personaggio con abilità speciali e nuovi tratti.</em></p>
+</blockquote>
+<p>Dichiari di star affrontando una <strong>PROVA CRUCIALE</strong> quando la consideri determinante per lo sviluppo dell’<strong>EROE</strong> (in qualsiasi momento <strong>prima di ESTRARRE</strong>). Poi affronti la <strong>PROVA</strong> con le regole normali (Vol 1).</p>
+<h3>Se hai <strong>SUCCESSO</strong></h3>
+<p>Scegli <strong>una</strong> delle seguenti opzioni (in collaborazione con il <strong>NARRATORE</strong>):</p>
+<ul>
+<li><strong>MIGLIORARE UN TRATTO</strong> usato nella prova (es. da “Persuasivo” a “Persuasivo II” → quel tratto dà <strong>+2⚪</strong> invece di 1; vedi sotto);</li>
+<li><strong>AGGIUNGERE UN NUOVO TRATTO</strong> coerente con l’esperienza (spesso un’<strong>Abilità</strong>: “cosa ho imparato”);</li>
+<li>imparare una <strong>LEZIONE</strong> legata al contesto della prova.</li>
+</ul>
+<h3>Se hai <strong>FALLITO</strong></h3>
+<p>A <strong>discrezione del Narratore</strong>, la sconfitta può segnarti in uno o più di questi modi:</p>
+<ul>
+<li><strong>cambiare</strong> un tratto (evolverlo, piegarlo all’esperienza — es. <em>Fiducioso</em> → <em>Cauto con gli Stranieri</em>);</li>
+<li>aggiungere una <strong>SVENTURA</strong> significativa (spesso spendendo almeno 1⚫ estratto, se ne hai);</li>
+<li><strong>qualche volta</strong> aggiungere comunque un <strong>nuovo tratto</strong> nato dal fallimento (es. diffidenza, cicatrice, lezione amara).</li>
+</ul>
+<p>📌 <strong>NOTA:</strong> Il narratore decide se una prova è davvero cruciale anche in base alla lunghezza della campagna; mirate a un numero approssimativo di prove di questo tipo. Puoi usare ciascuna <strong>Lezione</strong> al più una volta per sessione.</p>
+<hr>
+<h2>Abilità Speciali - Le Lezioni 📚</h2>
+<blockquote>
+<p><em>Ogni Prova Cruciale è un crocevia, un momento che segna il tuo eroe per sempre. Che tu trionfi o cada, ciò che apprendi ti rende diverso, più saggio, più forte… o più segnato. Una <strong>Lezione</strong> è il frutto di queste esperienze, un dono narrativo che arricchisce il tuo cammino.</em></p>
+</blockquote>
+<p>Quando affronti una <strong>Prova Cruciale</strong>, il tuo personaggio ha l’opportunità di imparare una <strong>Lezione</strong>, una competenza o un’intuizione che riflette l’esperienza vissuta. Le Lezioni non sono semplici abilità: sono frammenti della tua storia, momenti che definiscono chi sei e come affronti il mondo. Ogni Lezione è unica e si applica in contesti specifici, dando un vantaggio narrativo o meccanico.</p>
+<p><strong>Come funziona una Lezione?</strong></p>
+<ol>
+<li>Dopo una <strong>PROVA CRUCIALE</strong>, scegli una <strong>Lezione</strong> coerente con l’esito e il contesto della <strong>PROVA</strong>, in collaborazione con il <strong>NARRATORE</strong>.</li>
+<li>Annota la <strong>Lezione</strong> sulla tua scheda, con un nome evocativo e un effetto specifico. Puoi usarla una volta per sessione in una <strong>PROVA</strong>, legata al suo contesto.</li>
+<li>Se hai fallito la <strong>PROVA</strong>, la <strong>Lezione</strong> dovrebbe riflettere il peso di quel fallimento, offrendo un vantaggio ma con un’ombra di sacrificio o complessità.</li>
+</ol>
+<blockquote>
+<p><strong>📌 NOTA</strong>: Collabora con il narratore per creare lezioni che arricchiscano la narrazione, facendo attenzione di <strong>evitare effetti che garantiscono un successo</strong>. Una Lezione nata da un fallimento potrebbe avere un costo (es. un ⚫ extra), mentre una da un successo dovrebbe esaltare il tuo eroe. Usa le Lezioni per dare profondità al tuo personaggio, non solo per vincere.</p>
+</blockquote>
+<hr>
+<h2>Aggiungere un Tratto 🌱</h2>
+<blockquote>
+<p><em>Non tutti i cambiamenti sono miglioramenti di ciò che già esiste. A volte l’eroe scopre o sviluppa una capacità completamente nuova, frutto di impegno prolungato o di un momento di svolta.</em></p>
+</blockquote>
+<p>Il Narratore può concedere un <strong>nuovo Tratto</strong> in due momenti principali:</p>
+<ul>
+<li>Dopo una <strong>Prova Cruciale</strong> in caso di <strong>successo</strong> (scelta del giocatore); in caso di <strong>fallimento</strong>, solo se il Narratore lo concede come crescita amara</li>
+<li>Dopo un <strong>periodo prolungato di pratica</strong> durante un Time-skip o tra una sessione e l’altra (ideale con il DLC Gestionale)</li>
+</ul>
+<p>Ecco come funziona:</p>
+<ol>
+<li>Il giocatore propone un nuovo Tratto coerente con le esperienze recenti del personaggio.</li>
+<li>Il Narratore valuta e collabora per raffinarlo, assicurandosi che sia <strong>chiaro, specifico e narrativamente significativo</strong>.</li>
+<li>Il nuovo Tratto viene aggiunto alla scheda e funziona come gli altri: aggiunge <strong>1⚪</strong> quando rilevante.</li>
+</ol>
+<h4>Ruolo del Narratore nel Bilanciamento</h4>
+<p>Il Narratore ha il compito di guidare questo processo con saggezza:</p>
+<ul>
+<li><p><strong>Specificità</strong>: Evita tratti troppo generici (“Forte”, “Intelligente”). Preferisci tratti focalizzati (“Forte nella lotta con l’ascia”, “Perspicace nei sotterfugi di corte”).</p>
+</li>
+<li><p><strong>Coerenza</strong>: Il nuovo tratto deve emergere naturalmente dalla storia vissuta.</p>
+</li>
+<li><p><strong>Equilibrio</strong>: Se il tratto è molto potente in certi contesti, può avere una piccola limitazione narrativa o una debolezza occasionale (es. “potente ma arrogante”).</p>
+</li>
+<li><p><strong>Frequenza</strong>: Non concedere troppi nuovi tratti in poco tempo. Una buona cadenza è 1 nuovo tratto ogni certo numero di Prove Cruciali o Time-skip.</p>
+</li>
+<li><p><strong>Crescita organica</strong>: Incoraggia i giocatori a collegare il nuovo tratto al loro Archetipo o alle Lezioni già acquisite.</p>
+</li>
+</ul>
+<hr>
+<h2>Migliorare un Tratto ✨</h2>
+<blockquote>
+<p><em>La vera crescita non sta solo nell’aggiungere nuovi tratti, ma nel far evolvere quelli che già definiscono il tuo personaggio.</em></p>
+</blockquote>
+<p>Il <strong>miglioramento di livello</strong> (più ⚪) si ottiene di norma dopo una <strong>Prova Cruciale</strong> <strong>riuscita</strong>, o dopo un <strong>periodo prolungato di pratica</strong> (Time-skip).<br>L’<strong>evoluzione narrativa</strong> (cambiare il tratto senza per forza potenziarlo) è invece tipica del <strong>fallimento</strong> in Prova Cruciale, o di archi intensi.</p>
+<p>Il Narratore ha l’ultima parola per coerenza e bilanciamento.</p>
+<h4>Miglioramento di Livello (su successo)</h4>
+<p>Aggiungi un <strong>II</strong> (o un aggettivo evocativo) al nome del tratto.<br><strong>Esempi</strong>: <em>Persuasivo</em> → <strong>Persuasivo II</strong>, <em>Furtivo</em> → <strong>Fantasma Urbano II</strong>, <em>Scalatore</em> → <strong>Scalatore Esperto II</strong>.  </p>
+<p>Quando usi il tratto migliorato, aggiungi <strong>+2⚪</strong> al sacchetto <strong>invece di 1</strong> (massimo un tratto migliorato per prova).</p>
+<h4>Evoluzione Narrativa (spesso su fallimento)</h4>
+<p>Trasforma o specializzi il tratto in qualcosa di più profondo e personale — non necessariamente più forte.<br><strong>Esempi</strong>:  </p>
+<ul>
+<li><em>Testardo</em> → <em>Risoluto</em>  </li>
+<li><em>Sfortunato</em> → <em>Fortuna del Disperato</em>  </li>
+<li><em>Fiducioso</em> → <em>Cauto con gli Stranieri</em> (dopo un tradimento)</li>
+</ul>
+<hr>
+<p>Esempi: <a href="#cap-ep3-evoluzione-del-personaggio">eP3 - Evoluzione del Personaggio</a>
+Prossimo capitolo: <a href="#cap-p4-glossario">P4 - Glossario</a></p>
+
+        </section>
+
+        <section class="chapter" id="cap-p4-glossario" data-index="5">
+          <span class="chap-tag">Vol 1 — Regole Player Core</span>
+          <h1>Glossario</h1>
+<blockquote>
+<p><em>Un elenco di termini chiave per orientarti nel cuore di <strong>New Beginning</strong>. Questi concetti sono le fondamenta della tua storia: comprendile, e il tuo viaggio sarà più chiaro.</em></p>
+</blockquote>
+<hr>
+<ul>
+<li><p><strong>Archetipo</strong>: Il nucleo dell’identità del tuo eroe, un tratto fondamentale che definisce chi è (es. “Guerriero Errante” o “Sognatore Mistico”). Aggiunge 1⚪ a una <strong>Prova</strong> quando è rilevante.</p>
+</li>
+<li><p><strong>Complicazione</strong>: Un ostacolo o imprevisto narrativo causato dalla spesa di un ⚫ estratto. Spinge la storia avanti, influenzando l’eroe o la scena senza penalità durature (es. un alleato si rivela inaffidabile).</p>
+</li>
+<li><p><strong>Difficoltà</strong>: Il numero <strong>minimo di ⚪</strong> da estrarre per superare una <strong>Prova</strong> (di base <strong>1</strong>: Facile; poi Impegnativa 2, Ardua 3, Eccezionale 4+). Non confonderla con il <strong>Rischio</strong> (⚫ nel sacchetto) né con la <strong>Soglia Critica</strong>.</p>
+</li>
+<li><p><strong>Eroe</strong>: Il personaggio controllato da un giocatore, il cui destino è plasmato dalle scelte, dai rischi e dalle estrazioni dei <strong>Token</strong>.</p>
+</li>
+<li><p><strong>Lezione</strong>: Una competenza o intuizione acquisita dopo una <strong>Prova Cruciale</strong>, che offre un vantaggio narrativo o meccanico in una <strong>Prova</strong> legata al suo contesto. Usabile una volta per sessione.</p>
+</li>
+<li><p><strong>Narratore</strong>: Il regista della storia, che stabilisce la <strong>Difficoltà</strong>, il <strong>Rischio</strong> e la <strong>Soglia Critica</strong>, applica <strong>Status Tematici</strong>, e interpreta gli esiti delle <strong>Prove</strong>, collaborando con i giocatori per tessere la narrazione.</p>
+</li>
+<li><p><strong>Prova</strong>: Un’azione significativa del tuo eroe con esito incerto, risolta estraendo <strong>Token</strong> dal sacchetto. Può portare a successi, fallimenti, <strong>Complicazioni</strong> o <strong>Sventure</strong>.</p>
+</li>
+<li><p><strong>Prova Cruciale</strong>: Una <strong>Prova</strong> speciale (DLC Evoluzione) che segna una svolta nello sviluppo dell’eroe. In caso di <strong>successo</strong> puoi migliorare un tratto, aggiungerne uno o apprendere una <strong>Lezione</strong>; in caso di <strong>fallimento</strong>, a discrezione del Narratore, puoi cambiare un tratto, ricevere una <strong>Sventura</strong>, e talvolta guadagnare comunque un tratto nuovo.</p>
+</li>
+<li><p><strong>Qualità</strong>: Tratti di partenza che descrivono caratteristiche personali o emotive (es. “Coraggioso”, “Astuto”). Aggiungono 1⚪ a una <strong>Prova</strong> quando rilevanti. Ciò che l’eroe <em>impara</em> in seguito è di solito un’<strong>Abilità</strong>.</p>
+</li>
+<li><p><strong>Rischio</strong>: Valore da <strong>1 a 6</strong> che il Narratore assegna alla scena: determina quanti <strong>⚫</strong> entrano di base nel sacchetto (Basso 1, Medio 2, Alto 3, Estremo 4+). Rappresenta ostilità, caos e pressione della scena — non quanti ⚪ servono per farcela.</p>
+</li>
+<li><p><strong>Soglia Critica</strong>: Numero <strong>massimo di ⚫</strong> che puoi estrarre <strong>senza</strong> subire un’<strong>Uscita di Scena</strong>. Se i ⚫ estratti sono <strong>superiori</strong> alla Soglia, l’eroe esce di scena. Più è alta, più sei al sicuro (non è un obiettivo da raggiungere).</p>
+</li>
+<li><p><strong>Sventura</strong>: Una penalità narrativa causata dalla spesa di uno o più ⚫, che aggiunge ⚫ extra a <strong>Prove</strong> future in contesti specifici. Può essere risolta con un’azione narrativa o una <strong>Prova</strong>.</p>
+</li>
+<li><p><strong>Status Tematico</strong>: Un modificatore applicato dal Narratore prima di una <strong>Prova</strong>, che altera le regole di estrazione per riflettere lo stato mentale o l’ambiente dell’eroe (es. <strong>Ottimismo</strong>, <strong>Adrenalina/Paura</strong>, <strong>Confusione</strong>, <strong>Distrazione/Fatica</strong>).</p>
+</li>
+<li><p><strong>Token</strong>: I gettoni bianchi (⚪) e neri (⚫) estratti dal sacchetto per determinare l’esito di una <strong>Prova</strong>. I ⚪ rappresentano il potenziale dell’eroe, i ⚫ gli ostacoli.</p>
+</li>
+<li><p><strong>Tratto</strong>: Una caratteristica del personaggio (<strong>Archetipo</strong>, <strong>Qualità</strong> o <strong>Abilità</strong>) che aggiunge 1⚪ (e talvolta 1⚫) al sacchetto quando usata in una <strong>Prova</strong>. Può essere migliorata o guadagnata tramite <strong>Prove Cruciali</strong>.</p>
+</li>
+<li><p><strong>Uscita di Scena</strong>: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i <strong>⚫ estratti</strong> superano la <strong>Soglia Critica</strong> (es. cattura, svenimento). L’eroe rientra nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo.</p>
+</li>
+</ul>
+<hr>
+<p>Prossimo capitolo: Vol 2 - <a href="#cap-d1-il-sistema-di-eventi">D1 - Il Sistema di Eventi</a></p>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-1-esempi">
+        <span class="vol-title">Vol 1.1 — Esempi (Player Core)</span>
+        <div class="vol-count">3 capitoloi</div>
+      </div>
+
+        <section class="chapter" id="cap-ep1-regole-base" data-index="6">
+          <span class="chap-tag">Vol 1.1 — Esempi (Player Core)</span>
+          <h1>Esempi</h1>
+<p><em>In questo capitolo troverai una lista di esempi di archetipi, qualità, e abilità, che ti daranno uno spunto per costruire il tuo personaggio.</em></p>
+<hr>
+<h3>Scheda Personaggio</h3>
+<h3>Musashi - L&#39;Avventuriero Solitario</h3>
+<h4>Descrizione del personaggio</h4>
+<blockquote>
+<p><em>Musashi vive isolato tra i boschi di Umihana, in una baita costruita con le proprie mani, ma il suo sguardo è già rivolto al largo: sogna di diventare un &quot;signore dei mari&quot; con una ciurma tutta sua. Nel frattempo si arrangia esplorando i dintorni, rubacchiando ciò che gli fa comodo e alternando la pesca notturna alle vendite del mattino al mercato di Umihana.</em></p>
+</blockquote>
+<p>Può partire con <strong>3 Punti Tesoro (🔹)</strong> a inizio campagna: una scorta contenuta ma concreta, adatta a chi vive di pesca, boschi e piccoli colpi, utile per procurarsi attrezzatura migliore, compensare una notte sfortunata o iniziare a farsi un nome tra chi frequenta la costa.</p>
+<h4>Scheda</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Tratto</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Effetto</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Archetipo</strong>: Aspirante Signore dei Mari</td>
+<td><em>Ha il sale nelle vene e l&#39;ambizione di guidare un giorno una propria ciurma sul mare.</em></td>
+<td>+1⚪ quando affronti prove legate al mare, alle imbarcazioni, all&#39;esplorazione o all&#39;affermarti come capo.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Lupo Solitario dei Boschi</td>
+<td><em>Abituato all&#39;isolamento e all&#39;autosufficienza, non ha paura di cavarsela da solo.</em></td>
+<td>+1⚪ quando agisci in solitaria, ti orienti tra boschi e coste o affronti situazioni ostili senza appoggi.</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Dita Leggere e Fiuto</td>
+<td><em>Sa cogliere l&#39;attimo per sfilare ciò che serve o scovare passaggi e occasioni nascoste.</em></td>
+<td>+1⚪ quando rubacchi, ti muovi senza farti notare o perlustri un luogo in cerca di risorse o vie d&#39;uscita.</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Pescatore Notturno e Mercante del Mattino</td>
+<td><em>Conosce i ritmi della pesca notturna e sa piazzare il pescato fresco al mercato prima che cali l&#39;interesse.</em></td>
+<td>+1⚪ nella pesca, nella gestione del pescato e nelle vendite al mercato di Umihana.</td>
+</tr>
+</tbody></table>
+<h4>Slot Asset</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Asset</strong></th>
+<th><strong>Cosa rappresenta</strong></th>
+<th><strong>Tier</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🪵 <strong>La Baita nei Boschi di Umihana</strong></td>
+<td><em>Il rifugio costruito da lui stesso tra gli alberi, dove ripara l&#39;attrezzatura e tiene al sicuro il bottino.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🎣 <strong>Attrezzatura da Pesca e Piccola Barca</strong></td>
+<td><em>Reti, fiocine, lenze e un&#39;imbarcazione essenziale per uscire di notte lungo la costa.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🐟 <strong>Banco e Giretti al Mercato</strong></td>
+<td><em>La routine mattutina tra le bancarelle di Umihana per vendere il pesce e raccogliere voci di mare.</em></td>
+<td>I</td>
+</tr>
+</tbody></table>
+<h4>Esempi di Slot Tempo</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Tempo</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Beneficio narrativo</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🌊 <strong>Pesca Notturna e Mercato del Mattino</strong></td>
+<td><em>Uscire in acqua col buio e scendere a Umihana alle prime luci per smerciare il pescato.</em></td>
+<td>Conosce correnti notturne, banchi di pesce e acquirenti abituali del mercato.</td>
+</tr>
+<tr>
+<td>🌲 <strong>Esplorazioni e Colpi nei Dintorni</strong></td>
+<td><em>Battere i boschi e i margini della città per esplorare, raccogliere risorse e rubacchiare qua e là.</em></td>
+<td>Individua sentieri nascosti, angoli poco sorvegliati e piccole occasioni da arraffare.</td>
+</tr>
+<tr>
+<td>🐙 <strong>Le Ciurme di Umihana</strong></td>
+<td><em>Socializzare con le ciurme solitarie, che evitano le gilde.</em></td>
+<td>Gli darà una marcia in più se deciderà di unirsi a una di esse.</td>
+</tr>
+</tbody></table>
+<div class="callout callout-nota"><span class="callout-label">Nota</span>Per altri esempi, consulta il volume 3: <a href="#cap-shimanami-un-avventura-nel-giappone-feudale">Shimanami - Un&#39;Avventura nel Giappone Feudale</a></div>
+<hr>
+<h2>Archetipi 👑</h2>
+<p><em>Il Guerriero Errante</em>
+    Un combattente senza patria, alla ricerca di un nuovo scopo o di redenzione. Porta con sé le cicatrici di battaglie passate.</p>
+<p><em>La Sognatrice Mistica</em>
+    Una figura legata ai sogni, agli spiriti o al mondo dell&#39;incubo. Vede ciò che gli altri non vedono. </p>
+<p><em>Il Mercante Astuto</em>
+    Un commerciante che sa sempre trovare un vantaggio, anche nelle situazioni più disperate. Conosce ogni prezzo e ogni persona. </p>
+<p><em>L&#39;informatore Misterioso</em><br>    Un informatore che si muove tra le ombre dei tavoli da gioco, dove le parole valgono più del denaro e ogni partita è una transazione. Sa leggere le persone come carte. Il rischio è il suo mestiere, e il bluff è la sua arma più affilata.</p>
+<p><em>L&#39;Artigiano Visionario</em> 
+    Un creatore di meraviglie o congegni che vede il mondo come un&#39;immensa officina. Per lui ogni problema ha una soluzione, purché si abbiano gli strumenti giusti.</p>
+<p><em>Il Medico Errante</em>
+    Un guaritore senza fissa dimora che porta rimedi e parole di conforto di villaggio in villaggio. Porta sulle spalle il peso delle vite che non è riuscito a salvare.</p>
+<hr>
+<h2>Qualità 💡</h2>
+<p><em>Coraggioso</em><br>     Non hai paura di affrontare il pericolo, anche quando tutti gli altri fuggono. Il tuo cuore batte forte, ma non si ferma.  </p>
+<p><em>Astuto</em><br>    Sei abile a trovare soluzioni indirette, a ingannare o a usare l&#39;ambiente a tuo vantaggio. Non sempre vinci con la forza, ma con la mente.<br>    <em>Effetto Narrativo:</em> In prove di intrigo, furtività o risoluzione di enigmi, la tua intelligenza ti apre strade nascoste. Aggiungi 1⚪ al sacchetto.</p>
+<p><em>Ingegnoso</em> 
+    Sai creare nuovi oggetti per risolvere al volo i problemi che ti si pongono davanti.</p>
+<p><em>Loquace</em>
+    Le parole sono il tuo strumento preferito. Riesci a tenere un discorso, a intrattenere una folla o a convincere chiunque con la tua parlantina. Insomma, la tua lingua taglia meglio della tua lama.</p>
+<p><em>Spericolato</em>
+    Agisci prima di pensare, e spesso le tue azioni sono spettacolari, audaci e... pericolose. Non temi il rischio, lo cerchi. La tua vita è un brivido continuo.</p>
+<p><em>Empatico</em>
+    Senti profondamente le emozioni degli altri e sai come calmarle, incitarle o manipolarle. Le persone si aprono con te. </p>
+<p><em>Testardo</em>
+    Una volta presa una decisione, non ti fermi fino a raggiungere l&#39;obiettivo. Può essere una forza... o una debolezza. (Qualche volta conterà come ⚫)</p>
+<p><em>Perspicace</em>
+    Noti ciò che gli altri trascurano: un dettaglio fuori posto, un&#39;espressione che tradisce un&#39;emozione, una crepa in una facciata perfetta. La tua capacità di osservazione è affilata come una lama.</p>
+<p><em>Cinico</em> 
+    Hai visto troppe volte come vanno a finire le cose per credere alle favole o alle belle parole. Questo scudo emotivo ti protegge dalle manipolazioni, ma ti rende difficile fidarti degli altri.</p>
+<p><em>Pragmatico</em>
+    Non ti perdi in teorie o sogni: guardi la realtà per com&#39;è e trovi soluzioni che funzionano. Se qualcosa non serve, lo lasci perdere. Se funziona, lo usi. La tua praticità è un&#39;àncora in mezzo al caos.</p>
+<p><em>Pacificatore</em> 
+    Detesti il conflitto aperto e cerchi sempre una via d&#39;uscita diplomatica. La tua calma tende a disinnescare la tensione, anche nelle situazioni più esplosive.</p>
+<p><em>Impulsivo</em> 
+    Agisci di pancia, senza esitazione. Quando c&#39;è da prendere una decisione drastica, sei il primo a muoverti, spiazzando i nemici... ma qualche volta anche gli amici. (Qualche volta conterà come ⚫)</p>
+<p><em>Dogmatico</em>
+    Riponi una fiducia cieca nella ragione e nella possibilità di raggiungere una verità oggettiva, ma ogni tanto risulti chiuso alle opinioni altrui. (Qualche volta conterà come ⚫)</p>
+<p><em>Ingenuo</em>
+    Sei facile da abbindolare. La cosa è talmente palese che la gente prova tenerezza e simpatia nei tuoi confronti. I tuoi amici non ti imbroglierebbero mai. (Qualche volta conterà come ⚫)</p>
+<p><em>Persuasivo</em>
+    Sai parlare con eloquenza, convincere, ingannare o ispirare. Le parole sono il tuo strumento più potente.
+    Questo è un tratto estremamente versatile... ma occhio! Potreste concordare con il <em>Narratore</em> che usare troppo questo tratto potrebbe farti sembrare <em>Manipolatore</em>. La prova diventa cruciale (magari con un ⚫ extra), e se fallisci, riceverai il tratto negativo.
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>chiedere a Nic e Peter</div></p>
+<hr>
+<h2>Abilità 🏹</h2>
+<p><em>Furtivo</em>
+    Sai muoverti nell&#39;ombra, evitare guardie e rubare senza farti notare. Il tuo corpo è un&#39;arma silenziosa.  </p>
+<p><em>Scalatore</em>
+    Sai arrampicarti su qualsiasi superficie, dalle pareti di pietra ai tetti delle case. La gravità è solo un suggerimento.</p>
+<p><em>Spadaccino</em>
+    Hai affinato la tua tecnica con la spada fino a renderla un&#39;estensione del tuo braccio, imparando a parare, colpire e sfuggire.</p>
+<p><em>Mani Leste</em>
+    Hai dita veloci e precise, perfette per rubare, scassinare serrature o maneggiare oggetti delicati.</p>
+<p><em>Erudito</em>
+    Hai studiato antichi testi, mappe e storie. Conosci segreti, linguaggi perduti e leggende.</p>
+<p><em>Cartografo</em> 
+    Sai leggere le stelle, interpretare il profilo di una costa o ricostruire la topografia di un edificio dimenticato. Per te è impossibile perderti davvero.</p>
+<p><em>Contraffattore</em> 
+    Mani ferme e occhio clinico: puoi riprodurre una firma, falsificare un lasciapassare o far sembrare autentico un gioiello.</p>
+<p><em>Addestratore</em> 
+    Hai un&#39;affinità speciale con gli animali (o con le creature del mondo). Sai calmare una bestia furiosa, interpretarne i movimenti o usarla per farti aiutare.</p>
+<hr>
+<h2>Successo e Fallimento ⚪⚫</h2>
+<table>
+<thead>
+<tr>
+<th>TOKEN nel sacchetto</th>
+<th>TOKEN ESTRATTI</th>
+<th>Lettura</th>
+<th>Esito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>⚪⚪⚪⚫</td>
+<td>⚪⚪</td>
+<td>2⚪ ≥ Diff. 1; solo ⚪</td>
+<td><strong>SUCCESSO TOTALE</strong> ⭐️</td>
+</tr>
+<tr>
+<td>⚪⚪⚫⚫</td>
+<td>⚪⚫</td>
+<td>1⚪ ≥ Diff. 1; c’è 1⚫</td>
+<td><strong>SUCCESSO PARZIALE</strong> ✅</td>
+</tr>
+<tr>
+<td>⚪⚪⚫⚫</td>
+<td>⚪⚫</td>
+<td>Difficoltà <strong>2</strong>; 1⚪ non basta</td>
+<td><strong>FALLIMENTO PARZIALE</strong> 🔻</td>
+</tr>
+<tr>
+<td>⚪⚫⚫⚫</td>
+<td>⚫⚫</td>
+<td>0⚪</td>
+<td><strong>FALLIMENTO TOTALE</strong> ❌</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Successo Totale – <strong>Il Furto Perfetto</strong></h3>
+<blockquote>
+<p>Narratore: <em>“Vuoi rubare un anello prezioso dal tavolo di un mercante distratto. Difficoltà 1 (Facile). Rischio Medio (2⚫ nel sacchetto).”</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi l’azione</strong>: <em>“Mi avvicino furtivamente, prendo l’anello e lo infilo in tasca senza farmi notare.”</em></li>
+<li><strong>Costruisci il sacchetto</strong>:  <ul>
+<li>2⚫ (Rischio Medio)  </li>
+<li>2⚪ (Tratti: <em>Furtivo</em>, <em>Mani Leste</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚫⚫</li>
+</ul>
+</li>
+<li>Estrai 2 <strong>TOKEN</strong>: ⚪⚪ → <strong>SUCCESSO TOTALE</strong> ⭐️ (2⚪ ≥ Difficoltà 1; solo bianchi)</li>
+<li><strong>Spendi i TOKEN</strong>:  <ul>
+<li>1⚪ → superi la <strong>PROVA</strong> (pari alla Difficoltà).  </li>
+<li>1⚪ → <strong>COLLOCHI</strong> un ⚪ su <em>Furtivo</em>.</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p>Narratore: <em>“Con un movimento fluido, l’anello scivola nella tua tasca. La guardia si volta, ma tu sei già nell’ombra. Un lavoro perfetto.”</em></p>
+</blockquote>
+<hr>
+<h3>Successo Parziale – <strong>La Scalata sotto la Pioggia</strong></h3>
+<blockquote>
+<p><strong>Narratore</strong>: <em>&quot;Scali il muro di un maniero in una notte di tempesta. Difficoltà 1 (Facile). Rischio Alto (3⚫ nel sacchetto).”</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi</strong>: <em>“Mi arrampico velocemente, usando le sporgenze a mio vantaggio.”</em></li>
+<li><strong>Sacchetto</strong>:  <ul>
+<li>3⚫ (Rischio Alto)  </li>
+<li>2⚪ (Tratti: <em>Scalatore</em> e <em>Agile</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚫⚫⚫</li>
+</ul>
+</li>
+<li>Estrai 3 <strong>TOKEN</strong>: ⚪⚫⚫ → <strong>SUCCESSO PARZIALE</strong> ✅ (1⚪ ≥ Difficoltà 1; ci sono ⚫)</li>
+<li><strong>Spendi i TOKEN</strong>:  <ul>
+<li>1⚪ → superi la <strong>PROVA</strong>.  </li>
+<li>1⚫ → <strong>SVENTURA</strong> (<em>Scarpe Bagnate</em>)  </li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong> (una tegola scivola; una sentinella si volta verso il rumore).</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Arrivi sul tetto, ma le scarpe sono fradice e una tegola cade nel cortile. Una guardia alza lo sguardo… la storia si complica, ma sei dentro.”</em></p>
+</blockquote>
+<hr>
+<h3>Fallimento Parziale – <strong>Il Duello d’Onore</strong></h3>
+<blockquote>
+<p><strong>Narratore</strong>: <em>&quot;Sfidi a duello un nobile arrogante. Difficoltà <strong>2</strong> (Impegnativa — devi davvero impressionare). Rischio Alto (3⚫).”</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi</strong>: “Carico con la spada, mirando al braccio per disarmarlo.”  </li>
+<li><strong>Sacchetto</strong>:  <ul>
+<li>3⚫ (Rischio Alto)  </li>
+<li>3⚪ (Tratti: <em>Spadaccino</em>, <em>Coraggioso</em>, <em>Vendicativo</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚪⚫⚫⚫</li>
+</ul>
+</li>
+<li>Estrai 4 <strong>TOKEN</strong>: ⚪⚫⚫⚫ → <strong>FALLIMENTO PARZIALE</strong> 🔻 (1⚪ &lt; Difficoltà 2)</li>
+<li><strong>Spendi i TOKEN</strong>:  <ul>
+<li>1⚫ → <strong>SVENTURA</strong>  </li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong>  </li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong>  </li>
+<li>Il ⚪ non basta a superare la prova: non lo spendi per il successo.</li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“La tua lama sfiora il nobile, ma lui para e ti colpisce di piatto. La folla ride. Il tuo onore è intatto… ma la tua reputazione no.
+Ricevi la sventura Orgoglio Ferito (1⚫ extra nel sacchetto alle prove sociali con nobili finché non ottieni la tua rivincita).
+Subisci una complicazione: ad assistere al duello c&#39;era il nobile sul quale volevi fare una buona impressione...
+Subisci un’altra complicazione: la famiglia sta ripensando se affidarti il business di famiglia.&quot;</em></p>
+</blockquote>
+<hr>
+<h3>Fallimento Totale – <strong>La Fuga Disperata</strong></h3>
+<blockquote>
+<p><strong>Narratore</strong>: <em>&quot;Fuggi dalla prigione con le guardie alle calcagna. Difficoltà 1 (Facile). Rischio Estremo (5⚫ nel sacchetto).”</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi</strong>: “Corro verso la finestra, salto e mi aggrappo al carro in movimento.”  </li>
+<li><strong>Sacchetto</strong>:  <ul>
+<li>5⚫ (Rischio Estremo)  </li>
+<li>1⚪ (Tratto: <em>Atletico</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚫⚫⚫⚫⚫</li>
+</ul>
+</li>
+<li>Estrai 2 <strong>TOKEN</strong>: ⚫⚫ → <strong>FALLIMENTO TOTALE</strong> ❌ (nessun ⚪)</li>
+<li><strong>Spendi i TOKEN</strong>:<ul>
+<li>2⚫ → <strong>SVENTURA</strong></li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Salti… ma atterri male. Un dolore lancinante alla caviglia. Le guardie ti raggiungono. ‘Fine della corsa.’
+Ricevi la sventura Zoppo (2⚫ extra nel sacchetto alle prove di movimento finché non guarisci).”</em></p>
+</blockquote>
+<hr>
+<h3>Migliorare la Scena</h3>
+<p>Lyra ha appena superato una prova di &quot;diplomazia&quot; (Difficoltà 2) con 4⚪ e 1⚫. Spende 2⚪ per superare la prova e le avanzano 2⚪. Dice al Narratore: &quot;Voglio che, grazie al mio fascino, il nobile non solo accetti il mio accordo, ma mi riveli anche un segreto sulla sua famiglia.&quot; Il Narratore annuisce e racconta: &quot;Mentre firmate il contratto, il nobile ti confida che suo cugino, il comandante della guarnigione, sta tramando contro il re. È un&#39;informazione preziosa, che potresti sfruttare.&quot; Lyra ha usato i suoi ⚪ per trasformare una semplice trattativa in un colpo di scena.</p>
+<hr>
+<h3>Complicare la Scena</h3>
+<p>Kael ha fallito una prova di &quot;furtività&quot; (Difficoltà 2) con 1⚪ e 3⚫. Il fallimento è certo, ma ora deve spendere i 3⚫. Dice al Narratore: &quot;Non mi sono fatto scoprire, ma ho lasciato una traccia. E forse ho fatto cadere qualcosa.&quot; Il Narratore annuisce e racconta: &quot;Riesci a svignartela, ma la tua cappa si impiglia in una cassapanca e lasci cadere un pugnale con le tue iniziali. I guardiani lo troveranno e sapranno che sei stato qui. Inoltre, la cassapanca che hai urtato conteneva un allarme magico: tra pochi minuti, tutto il palazzo sarà in stato di massima allerta.&quot; Kael ha trasformato un fallimento in un&#39;avventura più tesa e pericolosa.</p>
+<hr>
+<h3>Sventura</h3>
+<blockquote>
+<p><em>&quot;Pare che il barista non abbia apprezzato il tuo ennesimo commento sulla sua forma tondeggiante... Alimentati dalla lingua tagliente del barista, nel bar, i pettegolezzi sul tuo conto si diffondono a macchia d&#39;olio.&quot;</em></p>
+</blockquote>
+<p><strong>SVENTURA</strong>: <strong>L&#39;Ultima Goccia</strong> ⚫⚫: Aggiungi 2⚫ extra nel sacchetto ogni volta che affronti una <strong>PROVA</strong> nel suddetto bar.
+Renditi amico il barista per eliminare questa <strong>SVENTURA</strong>.</p>
+<blockquote>
+<p><em>&quot;Hai fallito una prova cruciale, in cui ti eri posto di sconfiggere la tua nemesi in un duello. Il tuo orgoglio è ferito.&quot;</em></p>
+</blockquote>
+<p><strong>SVENTURA</strong>: <strong>Orgoglio Ferito</strong> ⚫: Aggiungi 1⚫ extra nel sacchetto ogni volta che affronti una <strong>PROVA</strong> relativa a una conoscenza in comune.
+Sconfiggi la tua nemesi in duello per eliminare questa <strong>SVENTURA</strong>.</p>
+<hr>
+<h3>Soglia Critica e Uscire di Scena – <strong>La Scalata sotto la Pioggia</strong></h3>
+<blockquote>
+<p><strong>Narratore</strong>: &quot;Devi scalare il muro di un maniero in una notte di tempesta per entrare inosservato.<br><strong>Difficoltà 1</strong> (ti basta 1⚪). <strong>Rischio Alto</strong> → <strong>3⚫</strong> nel sacchetto (pioggia, buio, mura scivolose).<br><strong>Soglia Critica = 1</strong> — se estrai <strong>più di 1</strong> ⚫, scatta un’<strong>Uscita di Scena</strong>.”</p>
+</blockquote>
+<ol>
+<li><strong>Descrivi l’azione</strong>: <em>“Mi arrampico con cautela, usando le sporgenze bagnate dalla pioggia.”</em> </li>
+<li><strong>Costruisci il sacchetto</strong>:  <ul>
+<li>3⚫ (Rischio Alto)  </li>
+<li>2⚪ (Tratti: <em>Scalatore</em> e <em>Agile</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚫⚫⚫</li>
+</ul>
+</li>
+<li><strong>Estrai 3 TOKEN</strong>: ⚪⚫⚫  </li>
+<li><strong>Esito</strong>: 2⚫ &gt; Soglia Critica 1 → <strong>USCITA DI SCENA</strong> 🚪. Non resti in scena: non si valuta il successo e non spendi ⚪ per “superare” sul piano della presenza.</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“La grondaia si spezza sotto il tuo peso. Cadi nel cortile con un tonfo. Le guardie ti circondano: ‘Prendetelo!’ Ti svegli in una cella… ma la storia continua nella prossima scena.”</em></p>
+</blockquote>
+<p>Se avessi estratto, ad esempio, ⚪⚪⚫: 1⚫ ≤ Soglia 1 → resti in scena; 2⚪ ≥ Difficoltà 1 e c’è un ⚫ → <strong>SUCCESSO PARZIALE</strong>. Spendi 1⚪ per superare; 1⚫ in complicazione o sventura (<em>Scarpe Fradice</em>).</p>
+<hr>
+<h3>Tornare in Scena</h3>
+<blockquote>
+<p><em>Kael è caduto da un dirupo durante una fuga e ha subito un&#39;Uscita di Scena. La scena successiva lo vede svenuto sulle rive di un fiume, con i suoi inseguitori che si stanno avvicinando.</em></p>
+<p><strong>Narratore</strong>: <em>&quot;Kael, ti svegli con un dolore alla testa e il rumore di voci vicine. Per tornare in scena, devi affrontare una prova: <strong>Difficoltà 2</strong> (impegnativa) per rialzarti e nasconderti prima che ti trovino. <strong>Rischio Alto</strong> (3⚫). Se fallisci, i tuoi inseguitori ti catturano e la situazione si complica ulteriormente.&quot;</em></p>
+<p>Kael affronta la prova. Se ha successo, torna in scena e può continuare la fuga, magari con una Sventura come <em>Caviglia slogata</em>. Se fallisce, la storia prosegue con la cattura, e il suo rientro avverrà più tardi, in un contesto diverso (es. in una prigione, dove dovrà escogitare un&#39;altra fuga).</p>
+</blockquote>
+
+        </section>
+
+        <section class="chapter" id="cap-ep2-la-campagna-gestionale" data-index="7">
+          <span class="chap-tag">Vol 1.1 — Esempi (Player Core)</span>
+          <div class="callout callout-todo"><span class="callout-label">Da fare</span>cambiare esempi in base alle nuove regole</div>
+<h1>Esempi</h1>
+<h2>Slot Asset</h2>
+<p><strong>Tratto</strong>: <em>Mercante Astuto</em><br><strong>Asset</strong>: “La Vecchia Bottega sul Porto”<br><em>Effetto</em>: +1⚪ nelle prove di commercio o negoziazione svolte nella bottega o con clienti del porto.</p>
+<hr>
+<h2>Esempio di Slot Asset, Slot Tempo, e Punti Tesoro  - Tanaka, contadino di Shimanami</h2>
+<blockquote>
+<p><em>Tanaka è un contadino di Shimanami che lavora la terra dall&#39;alba al tramonto, portando avanti i suoi campi di riso e l&#39;orto con costanza, praticità e un legame profondo con il ritmo delle stagioni. Quando non è tra i campi o con la sua famiglia, carica il carro e scende a Takamura per vendere il raccolto e trattare sul mercato, forte di un buon rapporto con il mercante Ōba.</em></p>
+</blockquote>
+<p>Tanaka può cominciare la campagna con <strong>4 Punti Tesoro (🔹)</strong>: una riserva discreta ma concreta per sostenere le colture, far salire di livello il terreno o ingaggiare braccianti nei momenti chiave dell&#39;anno.</p>
+<h4>Scheda Personaggio</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Tratto</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Effetto</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Archetipo</strong>: Contadino Instancabile</td>
+<td><em>Lavora dall&#39;alba al tramonto e non si tira indietro davanti alla fatica.</em></td>
+<td>+1⚪ quando entrano in gioco le tue doti da contadino.</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Parlantina da Mercato</td>
+<td><em>Sa contrattare senza farsi fregare.</em></td>
+<td>+1⚪ quando contratti.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Occhio per il Cielo</td>
+<td><em>Legge il tempo e le stagioni.</em></td>
+<td>+1⚪ per le prove che richiedono saper prevedere la natura.</td>
+</tr>
+<tr>
+<td><strong>Lezione</strong>: &quot;La terra restituisce ciò che le dai&quot;</td>
+<td><em>Ha imparato che ogni raccolto è frutto di cura, non di fortuna.</em></td>
+<td>Una volta per sessione, in una prova legata al tuo orto o ai campi, se estrai 2 o più ⚫ puoi rimetterne 1 nel sacchetto ed estrarre un altro token.</td>
+</tr>
+</tbody></table>
+<h3>Slot Asset</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Asset</strong></th>
+<th><strong>Cosa rappresenta</strong></th>
+<th><strong>Tier</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🌾 <strong>Il Terreno</strong></td>
+<td><em>Un campo di riso con un piccolo orto: è la fonte principale della sua rendita.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🏠 <strong>La Casa</strong></td>
+<td><em>Casa di legno con un magazzino per le scorte.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🐴 <strong>Il Carro e il Cavallo</strong></td>
+<td><em>Il mezzo con cui porta i raccolti a Takamura.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🤝 <strong>Il Favore del Mercante Ōba</strong></td>
+<td><em>Anni fa Tanaka lo aiutò in un momento difficile. Ōba gli riserva un posto buono al mercato e un prezzo onesto.</em></td>
+<td>I</td>
+</tr>
+</tbody></table>
+<h3>Slot Tempo</h3>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Tempo</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Beneficio narrativo</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🌾 <strong>Lavorare nel Campo</strong></td>
+<td><em>Semina, cura, raccolto: il lavoro quotidiano.</em></td>
+<td>Conosce ogni zolla e sa quando la terra è pronta.</td>
+</tr>
+<tr>
+<td>👨‍👩‍👧 <strong>La Famiglia</strong></td>
+<td><em>Le serate, i lavori di casa, i figli.</em></td>
+<td>Un legame che gli dà forza, ma che lo rende vulnerabile.</td>
+</tr>
+<tr>
+<td>🐴 <strong>Il Mercato di Takamura</strong></td>
+<td><em>I viaggi col carro per vendere e comprare, le trattative.</em></td>
+<td>Sente le voci dei mercanti e conosce i prezzi prima degli altri.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Time Skip</h2>
+<p>Facciamo caso che sei il Narratore in una campagna con due gruppi di due giocatori ciascuno. Naturalmente, i personaggi dei giocatori dello stesso gruppo si conoscono, e quelli dell&#39;altro gruppo invece no. </p>
+<p>Un giro di sessioni prevede che ciascuno di questi gruppi svolga una sessione a testa.</p>
+<p>Vediamo il primo gruppo. La sessione comincia con un <em>time-skip</em> da dove la campagna si era interrotta l&#39;ultima volta. Questo è il momento di far scoprire le informazioni rilevanti ai giocatori. Poi, fai svolgere al gruppo vari eventi. C&#39;è un time-skip tra ciascun evento e il prossimo. Per esempio, un giocatore potrebbe <em>per puro caso</em> intrufolarsi nell&#39;abitazione di un giocatore dell&#39;altro gruppo, e sgraffignare i suoi averi in fretta e furia.</p>
+<p>Anche a sessione del secondo gruppo comincia con un <em>time-skip</em> e un <em>recap</em> delle informazioni rilevanti. Poi, tra un evento e l&#39;altro, per far combaciare le <em>timeline</em>, fai notare l&#39;accaduto al giocatore che è stato derubato. Anche qui, tutti gli eventi sono separati da <em>time-skip</em>.</p>
+<p>Alla fine del giro di sessioni, tutti i giocatori si trovano nello stesso momento in-game, e le <em>timeline</em> devono essere sincronizzate.</p>
+<hr>
+
+        </section>
+
+        <section class="chapter" id="cap-ep3-evoluzione-del-personaggio" data-index="8">
+          <span class="chap-tag">Vol 1.1 — Esempi (Player Core)</span>
+          <h1>Esempi</h1>
+<blockquote>
+<p>Esempi allineati a <strong>Regole · Vol 3 — Evoluzione del Personaggio</strong>. Stesso ordine dei capitoli del volume.</p>
+</blockquote>
+<hr>
+<h2>Prova Cruciale 🏆</h2>
+<h3>Successo – <strong>Il Discorso al Consiglio</strong></h3>
+<blockquote>
+<p><strong>Giocatore</strong>: <em>“Questa è una <strong>Prova Cruciale</strong>: se convinci il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.”</em><br><strong>Narratore</strong>: <em>“D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (2⚫). Soglia Critica 6.”</em></p>
+</blockquote>
+<ol>
+<li><p><strong>Descrivi</strong>: <em>“Parlo a cuore aperto: mostro le mappe, cito i morti di inverno, chiedo fiducia.”</em></p>
+</li>
+<li><p><strong>Sacchetto</strong>:  </p>
+<ul>
+<li>2⚫ (Rischio Medio)  </li>
+<li>3⚪ (Tratti: <em>Persuasivo</em>, <em>Empatico</em>, Archetipo <em>Voce del Quartiere</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚪⚫⚫</li>
+</ul>
+</li>
+<li><p>Estrai 3 <strong>TOKEN</strong>: ⚪⚪⚫ → <strong>SUCCESSO PARZIALE</strong> ✅ (2⚪ ≥ Difficoltà 2; c’è 1⚫)</p>
+</li>
+<li><p><strong>Spendi i TOKEN</strong>:  </p>
+<ul>
+<li>2⚪ → superi la <strong>PROVA</strong>  </li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong> (il finanziamento arriva, ma con un ispettore del Consiglio al seguito)</li>
+</ul>
+</li>
+</ol>
+<p><strong>Crescita (scegli una, in collaborazione col Narratore):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Opzione</th>
+<th>Esempio di esito</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Migliorare un tratto</strong> usato</td>
+<td><em>Persuasivo</em> → <strong>Persuasivo II</strong> (+2⚪ al posto di 1 in prove di oratoria/trattativa)</td>
+</tr>
+<tr>
+<td><strong>Aggiungere un nuovo tratto</strong></td>
+<td>Nuova Abilità: <em>Oratoria al Consiglio</em> (specifica, non generica)</td>
+</tr>
+<tr>
+<td><strong>Imparare una Lezione</strong></td>
+<td>Es. <em>Dream Team</em> o <em>Veggente</em> (vedi sotto)</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Il voto passa. Mira non è più solo una faccia nel mercato: ha un nome nella sala del Consiglio — e un ispettore che la osserverà da vicino.”</em></p>
+</blockquote>
+<hr>
+<h3>Fallimento “fecondo” – <strong>Il Tradimento al Molo</strong></h3>
+<blockquote>
+<p><strong>Giocatore</strong>: <em>“Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crollo.”</em><br><strong>Narratore</strong>: <em>“Difficoltà 2. Rischio Alto (3⚫). Soglia Critica 2.”</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi</strong>: <em>“Mi nascondo tra le casse e spio i contatti.”</em></li>
+<li><strong>Sacchetto</strong>:  <ul>
+<li>3⚫ (Rischio Alto)  </li>
+<li>2⚪ (Tratti: <em>Furtivo</em>, <em>Fiducioso</em>)<br>→ <strong>Sacchetto</strong>: ⚪⚪⚫⚫⚫</li>
+</ul>
+</li>
+<li>Estrai 3 <strong>TOKEN</strong>: ⚪⚫⚫ → <strong>FALLIMENTO PARZIALE</strong> 🔻 (1⚪ &lt; Difficoltà 2)</li>
+<li><strong>Spendi i TOKEN</strong>:  <ul>
+<li>1⚫ → <strong>SVENTURA</strong> <em>Tradito al Molo</em> (1⚫ extra nelle prove con quella rete criminale)  </li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong> (i contrabbandieri sanno che c’eri)</li>
+</ul>
+</li>
+</ol>
+<p><strong>Crescita a discrezione del Narratore (uno o più):</strong></p>
+<table>
+<thead>
+<tr>
+<th>Opzione</th>
+<th>Esempio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Cambiare un tratto</strong> (evoluzione narrativa)</td>
+<td><em>Fiducioso</em> → <em>Cauto con gli Stranieri</em></td>
+</tr>
+<tr>
+<td><strong>Sventura significativa</strong></td>
+<td><em>Tradito al Molo</em> ⚫ (già dalla spesa)</td>
+</tr>
+<tr>
+<td><strong>Nuovo tratto “amaro”</strong> (qualche volta)</td>
+<td><em>Ombra del Molo</em> — conosci i segnali del contrabbando, ma ti brucia ancora</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Non salvi il carico. Perdi un amico. Ma da stasera leggi le ombre del porto in un altro modo: meno ingenuità, più cicatrice utile.”</em></p>
+</blockquote>
+<p><strong>📌 Nota (fallimento “fecondo” vs solo sventura):</strong>  </p>
+<ul>
+<li><strong>Solo sventura</strong> — esito duro, niente crescita di tratto (es. <em>Orgoglio Ferito</em> e basta).  </li>
+<li><strong>Fecondo</strong> — il fallimento lascia anche un segno di crescita (tratto piegato, lezione amara, abilità nata dal dolore). Il Narratore sceglie in base a peso narrativo e ritmo di campagna.</li>
+</ul>
+<hr>
+<h2>Abilità Speciali - Le Lezioni 📚</h2>
+<p>La <strong>LEZIONE</strong> è un effetto applicabile in una <strong>PROVA</strong> inerente alla <strong>PROVA CRUCIALE</strong> dalla quale ha avuto origine. Cerca di bilanciare la lezione in modo che non sia applicabile troppo facilmente.</p>
+<h3>Quando si attivano le Lezioni - le Fasi della Prova</h3>
+<ol>
+<li>Descrizione della Prova 🗣️ (descrivi cosa vuoi fare) </li>
+<li>Costruzione del sacchetto 🎒</li>
+<li>Scegli quanti token estrarre 🤔</li>
+<li>Estrai i token ✋</li>
+<li>Verifica dell&#39;esito 🔍</li>
+<li>Spesa 💸 (scegli come spendere i token)</li>
+<li>Descrizione dell&#39;esito 🎭 (il narratore descrive cosa cosa è successo)</li>
+</ol>
+<h3>Termini Chiave</h3>
+<ul>
+<li><p><strong>AGGIUNGERE</strong> / <strong>RIMUOVERE</strong>: dopo aver costruito il sacchetto con i token dati dai tratti e dal rischio, aggiungi/rimuovi token dal sacchetto.</p>
+</li>
+<li><p><strong>BRUCIARE</strong> vuol dire rimuovere i <strong>TOKEN</strong> dalla prova. Altre lezioni ti permettono di <strong>COLLOCARE</strong> i <strong>TOKEN</strong> in modo particolare.</p>
+</li>
+</ul>
+<h3>Lezioni da successo (o neutre)</h3>
+<table>
+<thead>
+<tr>
+<th>LEZIONE</th>
+<th>Flavor</th>
+<th>Effetto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>La Super-luna<br>🎒<br></td>
+<td><em>&quot;Durante una notte di luna piena...&quot;</em></td>
+<td>AGGIUNGI 2⚪️ nel sacchetto.</td>
+</tr>
+<tr>
+<td>Dream Team<br>🎒<br></td>
+<td><em>&quot;Hai imparato che il vero tesoro sono gli amici... o qualcosa del genere.&quot;</em></td>
+<td>AGGIUNGI 1⚪️ nel sacchetto (oltre a quello/i che hai già aggiunto).</td>
+</tr>
+<tr>
+<td>Ordine<br>🎒</td>
+<td><em>&quot;Ti piace la routine, e tenere tutto ben in ordine.&quot;</em></td>
+<td>Prima di estrarre, RIMUOVI 2 ⚪️ e 1 ⚫️ dal sacchetto.</td>
+</tr>
+<tr>
+<td>Dividi et Impera<br>✋</td>
+<td><em>&quot;La tua ambizione è conquistare e controllare.&quot;</em></td>
+<td>Dopo aver estratto, puoi scegliere di scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma dovrai spendere anche i ⚫️ che avevi estratto.</td>
+</tr>
+<tr>
+<td>Ultima chance<br>🔍</td>
+<td><em>&quot;Hai imparato a non arrenderti mai davanti a un fallimento.&quot;</em></td>
+<td>Se stai per fallire, puoi scegliere di estrarre ancora un TOKEN.</td>
+</tr>
+<tr>
+<td>Veggente<br>🗣️💸</td>
+<td><em>&quot;Alcuni la chiamano fortuna, ma tu sai che si sbagliano.&quot;</em></td>
+<td>Chiama il numero di ⚪️ che stai per ESTRARRE. Se indovini, i ⚪️ dopo il primo li puoi spendere 2 volte.</td>
+</tr>
+<tr>
+<td>&quot;Luck in the end&quot;<br>💸</td>
+<td><em>&quot;Quando le cose non vanno secondo i piani c&#39;è una lezione da imparare.&quot;</em></td>
+<td>Se fallisci parzialmente, puoi comunque COLLOCARE 1⚪️ su un TRATTO che hai usato nella prova.</td>
+</tr>
+</tbody></table>
+<h3>Lezioni da fallimento (peso e complessità)</h3>
+<p>Se la <strong>PROVA CRUCIALE</strong> non ha avuto l&#39;effetto desiderato, cerca di far riflettere l&#39;esito negativo sulla nuova <strong>LEZIONE</strong>. Ecco alcuni esempi:</p>
+<table>
+<thead>
+<tr>
+<th>LEZIONE</th>
+<th>Flavor</th>
+<th>Effetto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Parsimonia<br>🎒</td>
+<td><em>&quot;Ogni centesimo conta, e tu li custodisci con cura.&quot;</em></td>
+<td>Prima di estrarre, RIMUOVI un TOKEN dal sacchetto per collocarlo su un TRATTO a tua scelta.</td>
+</tr>
+<tr>
+<td>Perseverante<br>🎒</td>
+<td><em>&quot;Non ti dai mai per vinto... MAI.&quot;</em></td>
+<td>Rimescola nel sacchetto 1⚫️ che hai estratto, poi estrai un altro TOKEN.</td>
+</tr>
+<tr>
+<td>Pensare in fretta<br>🔍</td>
+<td><em>&quot;Non c&#39;è tempo da perdere... prendi una decisione senza pensarci due volte.&quot;</em></td>
+<td>Puoi ritentare l&#39;estrazione, ma a meno di un successo totale, ricevi 1⚫️ in più.</td>
+</tr>
+<tr>
+<td>Esagerato<br>✋🔍</td>
+<td><em>&quot;Strafare non è un difetto, è il tuo marchio di fabbrica.&quot;</em></td>
+<td>Estrai tutti i TOKEN tranne uno. Se fallisci, rimetti 1⚫️ e 1⚪️ nel sacchetto, e pesca ancora un TOKEN.</td>
+</tr>
+<tr>
+<td>Coriaceo<br>💸</td>
+<td><em>&quot;Hai ottenuto saggezza, e una nuova prospettiva sulla vita.&quot;</em></td>
+<td>Se <strong>FALLISCI</strong> una <strong>PROVA</strong>, puoi spendere 1⚫️ per <strong>COLLOCARLO</strong> su un <strong>TRATTO</strong> che hai usato.</td>
+</tr>
+<tr>
+<td>Cauto<br>💸</td>
+<td><em>&quot;Dopo l&#39;ultima volta, non correrai mai più rischi inutili...&quot;</em></td>
+<td>Dopo che hai verificato l&#39;esito, BRUCIA tutti i ⚪️ che hai estratto, e tutti i ⚫️ tranne uno.</td>
+</tr>
+<tr>
+<td>Maniaco del controllo<br>💸</td>
+<td><em>&quot;Adori dare ordini, e gli altri faranno meglio a seguirli...&quot;</em></td>
+<td>Se hai superato la prova, spendi un ulteriore ⚪️; puoi scegliere di COLLOCARE quanti più ⚪️ e ⚫️ possibili sui tratti che hai usato durante la prova (al più 1 ciascuno per tratto).</td>
+</tr>
+</tbody></table>
+<p><strong>📌 Uso:</strong> puoi usare ciascuna Lezione al più <strong>una volta per sessione</strong>, in una prova legata al suo contesto. </p>
+<hr>
+<h2>Aggiungere un Tratto 🌱</h2>
+<h3>Dopo Prova Cruciale (successo) – <strong>La Bottega Sotto Casa</strong></h3>
+<p>Mira ha superato una Prova Cruciale per salvare la bottega del quartiere da un esproprio (scelta: <strong>nuovo tratto</strong>, non miglioramento).</p>
+<ol>
+<li><strong>Proposta del giocatore</strong>: <em>“Vorrei <em>Commerciante</em>.”</em>  </li>
+<li><strong>Raffinazione col Narratore</strong> (specificità + coerenza): troppo generico → diventa <em>Mercante del Quartiere Est</em> (conosce prezzi, debiti e volti di <em>quel</em> mercato).  </li>
+<li><strong>In scheda</strong>: Abilità <em>Mercante del Quartiere Est</em> — +1⚪ quando trattative, scorte o reputazione locale contano.</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Non sei ‘brava a vendere in generale’: sei la faccia di <em>quel</em> angolo di città. Usalo lì, e brillerà.”</em></p>
+</blockquote>
+<h3>Dopo fallimento (crescita amara) – <strong>Cicatrici del Molo</strong></h3>
+<p>Dopo <em>Il Tradimento al Molo</em>, il Narratore concede un tratto nuovo (non sempre):</p>
+<ul>
+<li><em>Segnali del Contrabbando</em> — +1⚪ per leggere codici, orari e falsi fondi al porto;<br><strong>limitazione occasionale</strong>: in prove di fiducia “ingenua”, il Narratore può contarlo come ⚫ (<em>troppo sospettosa</em>).</li>
+</ul>
+<h3>Dopo pratica / Time-skip (Vol 2) – <strong>Tre mesi in fucina</strong></h3>
+<p>Tra sessioni, Kael dedica uno <strong>Slot Tempo</strong> (Gestionale) a lavorare con un fabbro.</p>
+<ol>
+<li><strong>Proposta</strong>: <em>Fabbro</em>.  </li>
+<li><strong>Raffinazione</strong>: <em>Lame e Chiodi del Distretto Sud</em> (non “Forte” / non “Artigiano” generico).  </li>
+<li><strong>Cadenza</strong>: il Narratore accetta perché c’è pratica prolungata e storia; non concede un secondo tratto nuovo la sessione dopo.</li>
+</ol>
+<p><strong>📌 Bilanciamento (promemoria dalle regole):</strong> specifici, coerenti, non troppi in poco tempo (~1 ogni 3–5 Prove Cruciali o pochi Time-skip).</p>
+<hr>
+<h2>Migliorare un Tratto ✨</h2>
+<h3>Miglioramento di Livello (su successo)</h3>
+<blockquote>
+<p>I tratti possono essere migliorati di livello dopo un successo in Prova Cruciale (o pratica prolungata). Un tratto di livello II aggiunge <strong>+2⚪</strong> invece di 1. Nel nome, di solito compare un “II” (o un aggettivo evocativo). <strong>Massimo un tratto migliorato per prova.</strong></p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>Tratto</th>
+<th>Livello 2</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Persuasivo</td>
+<td>Persuasivo II</td>
+</tr>
+<tr>
+<td>Intuitivo</td>
+<td>Sesto Senso II</td>
+</tr>
+<tr>
+<td>Furtivo</td>
+<td>Fantasma Urbano II</td>
+</tr>
+<tr>
+<td>Scalatore</td>
+<td>Scalatore Esperto II</td>
+</tr>
+<tr>
+<td>Forza Bruta</td>
+<td>Furia Controllata II</td>
+</tr>
+</tbody></table>
+<h4>In prova – <strong>Persuasivo II al banchetto</strong></h4>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“Devi convincere l’ambasciatore. Difficoltà 2. Rischio Medio (2⚫).”</em></p>
+</blockquote>
+<ol>
+<li>Tratti in gioco: <em>Persuasivo II</em>, <em>Empatico</em>  </li>
+<li>Sacchetto: 2⚫ + <strong>2⚪</strong> (da <em>Persuasivo II</em>) + 1⚪ (<em>Empatico</em>) → ⚪⚪⚪⚫⚫  </li>
+<li>Estrai… (il vantaggio del II è già nel sacchetto: un solo tratto “doppio”, non due tratti a +1 ciascuno con lo stesso nome)</li>
+</ol>
+<h3>Evoluzione Narrativa (spesso su fallimento)</h3>
+<p>Trasforma o specializzi il tratto — <strong>non necessariamente più forte</strong>, più <em>vero</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Prima</th>
+<th>Dopo</th>
+<th>Contesto</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><em>Testardo</em></td>
+<td><em>Risoluto</em></td>
+<td>Ha tenuto duro in un assedio morale, senza diventare ostinato cieco</td>
+</tr>
+<tr>
+<td><em>Sfortunato</em></td>
+<td><em>Fortuna del Disperato</em></td>
+<td>I disastri gli aprono spiragli strani</td>
+</tr>
+<tr>
+<td><em>Fiducioso</em></td>
+<td><em>Cauto con gli Stranieri</em></td>
+<td>Dopo un tradimento (vedi Prova Cruciale al molo)</td>
+</tr>
+<tr>
+<td><em>Coraggioso</em></td>
+<td><em>Coraggio Misurato</em></td>
+<td>Non meno coraggioso: sceglie <em>quando</em> rischiare</td>
+</tr>
+<tr>
+<td><em>Persuasivo</em></td>
+<td><em>Lingua del Mercato</em></td>
+<td>Meno “parlo bene ovunque”, più “convinco <em>qui</em>”</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p><strong>Esempio breve</strong>: dopo il fallimento al molo, <em>Fiducioso</em> non scompare: si <strong>piega</strong>. Stesso “slot” di tratto, nuovo nome, nuovo sapore; +1⚪ solo dove la cautela conta, e a volte ⚫ dove servirebbe ancora fiducia cieca.</p>
+</blockquote>
+<hr>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-2">
+        <span class="vol-title">Vol 2 — Regole DM Core</span>
+        <div class="vol-count">3 capitoloi</div>
+      </div>
+
+        <section class="chapter" id="cap-d1-il-sistema-di-eventi" data-index="9">
+          <span class="chap-tag">Vol 2 — Regole DM Core</span>
+          <div class="callout callout-nota"><span class="callout-label">Nota</span>nel Vol 2 parliamo al Narratore in seconda persona (diamo del <em>tu</em>)</div>
+<h1>Sistema di Eventi</h1>
+<blockquote>
+<p><em>Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli <strong>Eventi</strong> sono il modo in cui il Narratore dà respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.</em></p>
+</blockquote>
+<p>Gli <strong>Eventi</strong> sono una meccanica per <strong>discretizzare</strong> il flusso degli avvenimenti: invece di raccontare ogni singolo giorno, il Narratore può offrire ai giocatori una serie di <strong>svolte narrative</strong> che scandiscono il ritmo della campagna. Ogni Evento è un&#39;opportunità per progredire, reagire, cambiare.</p>
+<blockquote>
+<p><em>Un Evento non è solo un &quot;cosa succede&quot;. È un <strong>invito a fare una scelta</strong>. Ogni Evento che accetti apre una porta: a volte verso una ricompensa, a volte verso una complicazione, ma sempre verso una storia più ricca.</em></p>
+</blockquote>
+<hr>
+<h2>Come funzionano gli Eventi</h2>
+<p>Il <strong>NARRATORE</strong> prepara una lista di Eventi prima della sessione, legati al contesto della campagna e alle attività dei giocatori. Durante il gioco, <strong>propone</strong> questi Eventi ai giocatori, che decidono se e come reagire.</p>
+<p>Un Evento può essere:</p>
+<ul>
+<li><p><strong>Attivato dal Narratore</strong>: &quot;Mentre sei al mercato, senti un grido: un incendio è scoppiato al magazzino del porto.&quot;</p>
+</li>
+<li><p><strong>Cercato dal Giocatore</strong>: &quot;Passo del tempo alla bottega, e chiedo al Narratore se succede qualcosa di interessante.&quot;</p>
+</li>
+<li><p><strong>Il risultato di un Time-skip</strong>: &quot;Durante i tre mesi, è successo qualcosa di importante sulla tua isola.&quot;</p>
+</li>
+</ul>
+<p><strong>Ogni Evento si risolve con una PROVA</strong> (come descritto nel Vol 1), che determina se il personaggio ottiene ciò che cerca, subisce conseguenze, o riesce a influenzare l&#39;esito.</p>
+<hr>
+<h2>Tipi di Evento</h2>
+<table>
+<thead>
+<tr>
+<th align="left">Svolta (personale)</th>
+<th align="left">Descrizione</th>
+<th align="left">Esempio</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">🎉 <strong>Evento</strong></td>
+<td align="left">Un festival, un incendio, un naufragio… un avvenimento che coinvolge l&#39;intera comunità e invita tutti a reagire.</td>
+<td align="left">Lo tsunami del &#39;38 si abbatte sulla costa; il tempio di Kanemura organizza una processione di preghiera.</td>
+</tr>
+<tr>
+<td align="left">ℹ️ <strong>Informazione</strong></td>
+<td align="left">Una rivelazione utile, nascosta o dimenticata.</td>
+<td align="left">Un pescatore ti racconta di una grotta segreta dove si nasconde un contrabbandiere.</td>
+</tr>
+<tr>
+<td align="left">📦 <strong>Opportunità</strong></td>
+<td align="left">Si presenta un&#39;occasione vantaggiosa e inaspettata.</td>
+<td align="left">Un mercante in difficoltà vende una partita di tè raro a metà prezzo.</td>
+</tr>
+<tr>
+<td align="left">🔎 <strong>Scoperta</strong></td>
+<td align="left">Trovi un luogo, un oggetto o un segreto celato.</td>
+<td align="left">Durante una passeggiata, trovi antiche incisioni rupestri che parlano di un tesoro nascosto.</td>
+</tr>
+<tr>
+<td align="left">🎯 <strong>Missione</strong></td>
+<td align="left">Segui le indicazioni di qualcuno in cambio di una ricompensa.</td>
+<td align="left">Il monaco ti chiede di trovare un ingrediente raro per un incenso di purificazione.</td>
+</tr>
+<tr>
+<td align="left">❓ <strong>Imprevisto</strong></td>
+<td align="left">Un evento inatteso, fuori dal tuo controllo.</td>
+<td align="left">Un contrabbandiere ti segue, incuriosito dal tuo carico di tè.</td>
+</tr>
+<tr>
+<td align="left">🫂 <strong>Incontro</strong></td>
+<td align="left">Entra in scena un nuovo personaggio significativo.</td>
+<td align="left">Conosci il venerabile Hoshikawa Ryūzen, il &quot;cuore spirituale di Kanemura&quot;.</td>
+</tr>
+<tr>
+<td align="left">🕵️ <strong>Intrigo</strong></td>
+<td align="left">Sospetti, inganni o segreti che ti coinvolgono direttamente.</td>
+<td align="left">Scopri che il tuo rivale sta tramando per rubarti la rotta commerciale.</td>
+</tr>
+<tr>
+<td align="left">🌱 <strong>Miglioramento</strong></td>
+<td align="left">Migliora (o peggiora?) una tua attività o relazione.</td>
+<td align="left">La tua bottega cresce grazie a un nuovo cliente; ma la tua famiglia inizia a sentire la tua assenza.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Preparazione degli Eventi</h2>
+<p>Prima della sessione, il <strong>NARRATORE</strong> prepara una lista di Eventi da proporre. Gli Eventi possono essere:</p>
+<ul>
+<li><strong>Legati agli Slot Tempo</strong>: Se un giocatore ha investito tempo nella sua bottega, il Narratore può creare un Evento che coinvolga il commercio.</li>
+<li><strong>Legati al mondo</strong>: Un Evento può essere una reazione a ciò che sta accadendo nella campagna (es. una guerra, una carestia, un festival).</li>
+<li><strong>Legati ai personaggi</strong>: Un Evento può essere attivato da un tratto, una Sventura o una Lezione del personaggio.</li>
+</ul>
+<p><strong>Numero di Eventi per sessione:</strong>
+In una sessione tipica, punta a concedere 2 o 3 Eventi a ciascun giocatore, sparsi nel corso della serata. Non tutti devono essere risolti subito: alcuni Eventi possono rimanere in sospeso e tornare utili in futuro.</p>
+<hr>
+<h2>Risolvere un Evento</h2>
+<p>Quando un Evento viene proposto, il giocatore decide come reagire. Il <strong>NARRATORE</strong> fissa una <strong>PROVA</strong> (come descritto nel Vol 1), con <strong>Difficoltà</strong> e <strong>Rischio</strong> adeguati al contesto.</p>
+<p><strong>Fasi della risoluzione:</strong></p>
+<ol>
+<li><strong>Descrizione</strong>: Il Narratore descrive l&#39;Evento e ciò che il personaggio percepisce.</li>
+<li><strong>Decisione</strong>: Il giocatore decide come affrontare l&#39;Evento (es. &quot;Investigo l&#39;incendio&quot;, &quot;Accetto la missione del monaco&quot;, &quot;Cerco di trarre vantaggio dall&#39;opportunità&quot;).</li>
+<li><strong>Prova</strong>: Il Narratore fissa <strong>Difficoltà</strong>, <strong>Rischio</strong> e, se necessario, la <strong>Soglia Critica</strong>.</li>
+<li><strong>Estrazione</strong>: Il giocatore costruisce il sacchetto, estrae i token e determina l&#39;esito (Successo Totale, Successo Parziale, Fallimento Parziale, Fallimento Totale).</li>
+<li><strong>Spesa dei Token</strong>: Il giocatore spende i token per superare la prova, migliorare la scena, creare complicazioni o subire sventure.</li>
+<li><strong>Narrazione</strong>: Il Narratore descrive l&#39;esito e come l&#39;Evento si sviluppa.</li>
+</ol>
+<p><strong>Esito di un Evento:</strong></p>
+<ul>
+<li><strong>Successo</strong>: Il personaggio ottiene ciò che cercava (es. scopre l&#39;informazione, completa la missione, supera l&#39;imprevisto).</li>
+<li><strong>Fallimento</strong>: L&#39;Evento si risolve in modo negativo (es. l&#39;incendio si estende, la missione fallisce, il contrabbandiere ti ruba il carico).</li>
+<li><strong>Complicazioni o Sventure</strong>: Anche in caso di successo, i ⚫ spesi possono creare conseguenze durature (es. il monaco ti dà l&#39;incenso, ma ti chiede un favore futuro).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Cosa succede</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Innesco e Descrizione</strong></td>
+<td>Il Narratore descrive la scena.</td>
+</tr>
+<tr>
+<td><strong>2. Impostazione della Prova</strong></td>
+<td>Il Narratore dichiara il <strong>Rischio</strong> (quanti ⚫ ci sono nel sacchetto). Se serve, dichiara anche <strong>Difficoltà</strong> (quanti ⚪ devi estrarre per superare la prova) e <strong>Soglia Critica</strong> (quanti ⚫ puoi estrarre senza uscire di scena).</td>
+</tr>
+<tr>
+<td><strong>2. Decisione</strong></td>
+<td>Descrivi come vuoi affrontare la prova.</td>
+</tr>
+<tr>
+<td><strong>4. Estrazione e Spesa</strong></td>
+<td>Si costruisce il sacchetto (max 6⚪ / 6⚫). Decidi quanti token estrarre (estraili tutti assieme).</td>
+</tr>
+<tr>
+<td><strong>5. Esito e Aggiornamento</strong></td>
+<td>Verifica l&#39;esito della prova; spendi i ⚪ necessari per superare la prova. Scegli in che modo spendere gli altri token (collocare su un tratto, complicazione, sventura...), e fatti raccontare dal Narratore come si conclude la prova.</td>
+</tr>
+</tbody></table>
+<hr>
+<p>Esempi: <a href="#cap-ed1-il-sistema-di-eventi">eD1 - Il Sistema di Eventi</a>
+Prossimo capitolo: <a href="#cap-d2-il-sistema-di-tier">D2 - Il Sistema di Tier</a></p>
+
+        </section>
+
+        <section class="chapter" id="cap-d2-il-sistema-di-tier" data-index="10">
+          <span class="chap-tag">Vol 2 — Regole DM Core</span>
+          <div class="callout callout-todo"><span class="callout-label">Da fare</span>P2 - La Campagna Gestionale</div>
+<h1>Il Sistema di Tier</h1>
+<p>Per semplificare la gestione degli averi dei personaggi, puoi assegnare un <em>tier</em> a ciascun asset significativo che un personaggio possiede. I <em>tier</em> semplificano il criterio con cui assegnerai un valore monetario o un&#39;importanza alle proprietà dei giocatori, e ti aiuteranno nel gestire la crescita del <em>business</em> dei giocatori.</p>
+<p>Come vedrai in seguito, questo metodo ti permetterà di quantificare il progresso dei giocatori, senza perderti in tabelle di numeri arbitrari.</p>
+<p>#note questa parte sopra l&#39;abbiamo scritta prima di quella sotto</p>
+<hr>
+<h2>Salire di Livello dell&#39;Asset ⬆️</h2>
+<p>Gli asset che possiedi possono essere di varia qualità. A discrezione del Narratore e dell&#39;epoca (vedi <em>Le Epoche</em>), puoi salire di Livello spendendo un certo numero di Punti Tesoro. Questo meccanismo lascia ai giocatori la libertà di fare un po&#39; quel che vogliono, ma impedisce loro di spendere l&#39;intera campagna su un singolo aspetto del personaggio. </p>
+<p>Per esempio, hai deciso di acquistare un carro per trasportare merci tra due città. 
+Questa rotta commerciale può salire di livello migliorando le infrastrutture legate alla rotta, oppure incrementando il valore della merce scambiata. Tuttavia, una volta raggiunti il livello dell&#39;epoca, sarà il momento di porgere l&#39;attenzione verso qualcos&#39;altro; stringi amicizie, crea qualcosa, o esplora il mondo!</p>
+<hr>
+<h2>Le Epoche</h2>
+<p>Un&#39;epoca rappresenta il livello di espansione dell&#39;economia, o dell&#39;influenza dei giocatori. Quando il Narratore ritiene opportuno, i giocatori possono passare all&#39;epoca successiva. A discrezione del Narratore, questo passaggio di epoca può avere anche una ripercussione sul mondo stesso.</p>
+<p>Non si tratta per forza di vere e proprie <em>epoche storiche</em>. Più che altro, sono dei <em>tier</em> che tengono traccia del progresso della campagna. Un po&#39; come una partita a scacchi si divide in <em>apertura</em>, <em>medio gioco</em> e <em>fine gioco</em>, dividere la campagna in 3-4 epoche (o più) darà a tutti un senso di progresso dei giocatori che non hanno ancora incontrato.</p>
+<p>Come <em>Narratore</em>, decidi in anticipo cosa rappresenta ogni livello, come scalano i Punti Tesoro, e anche quante epoche ci saranno nella campagna. Il capitolo <a href="#cap-ed2-il-sistema-di-tier">eD2 - Il Sistema di Tier</a> contiene delle linee guida.</p>
+<hr>
+<p>Esempi: <a href="#cap-ed2-il-sistema-di-tier">eD2 - Il Sistema di Tier</a>
+Prossimo capitolo: <a href="#cap-d3-consigli-per-il-narratore">D3 - Consigli per il Narratore</a></p>
+
+        </section>
+
+        <section class="chapter" id="cap-d3-consigli-per-il-narratore" data-index="11">
+          <span class="chap-tag">Vol 2 — Regole DM Core</span>
+          <h1>Consigli per il Narratore</h1>
+<blockquote>
+<p><em>Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente.</em></p>
+</blockquote>
+<p>Conoscere le regole è una cosa; saperle usare con maestria è un&#39;altra. Questo volume è per chi siede dall&#39;altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti troppo generici e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.</p>
+<table>
+<thead>
+<tr>
+<th>Fase</th>
+<th>Cosa fa il Narratore</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>1. Apertura e Time-skip</strong></td>
+<td>Inquadra il punto della storia, gestisce l&#39;eventuale salto temporale e fa emergere le conseguenze delle sessioni precedenti.</td>
+</tr>
+<tr>
+<td><strong>2. Svolgimento delle Scene</strong></td>
+<td>Alterna scene di gioco attivo, prove e <strong>2–3 Eventi</strong> per giocatore, lasciando spazio alle scelte e all&#39;iniziativa.</td>
+</tr>
+<tr>
+<td><strong>3. Risoluzione e Tensione</strong></td>
+<td>Calibra Difficoltà, Rischio, Soglia Critica e Status, favorendo la narrazione condivisa su Complicazioni, Sventure e uscite/rientri in scena.</td>
+</tr>
+<tr>
+<td><strong>4. Chiusura e Preparazione</strong></td>
+<td>Aggiorna schede, Asset, Tier ed Eventi in sospeso, e allinea la <em>timeline</em> per la sessione o il giro successivo.</td>
+</tr>
+<tr>
+<td><div class="callout callout-todo"><span class="callout-label">Da fare</span>aggiungere alla tabella?</div></td>
+<td></td>
+</tr>
+</tbody></table>
+<hr>
+<h2>Bilanciare la Campagna</h2>
+<h3>Impostare la Difficoltà</h3>
+<p>La Difficoltà è il numero di ⚪ che servono per superare la prova (di base 1). Alza la soglia solo quando l’azione deve davvero “costare” un risultato forte. Non confonderla con il <strong>Rischio</strong> né con la <strong>Soglia Critica</strong>.</p>
+<hr>
+<h3>Impostare il Rischio</h3>
+<p>Il Rischio (1–6) decide quanti <strong>⚫</strong> entrano di base nel sacchetto: ostilità, caos e pressione della scena.</p>
+<hr>
+<h3>Calibrare la Soglia Critica</h3>
+<p>È il massimo di <strong>⚫ estratti</strong> che tolleri <strong>senza</strong> uscire di scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.</p>
+<hr>
+<h3>Lezioni</h3>
+<p>Come narratore, è tuo compito rigettare Lezioni che <strong>garantiscono</strong> il successo. o che sono troppo adusabili. </p>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).</div>
+<hr>
+<h3>Bilanciare Complicazioni e Sventure</h3>
+<p>Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), mentre le Sventure devono sfidare l’eroe senza bloccarlo. Collabora con i giocatori per rendere le conseguenze significative ma non punitive.</p>
+<hr>
+<h2>I Tratti</h2>
+<h3>Tratti Negativi come Metodo di Bilanciamento</h3>
+<p>Come giocatore puoi proporre qualsiasi tratto, ma sta al narratore bilanciare la campagna. Certi tratti potrebbero risultare troppo genericamente utili, e tutti vorrebbero usarli, risultando in personaggi che si assomigliano, e con un ⚪ in più in ogni prova. Se proprio vuoi un tratto particolare, puoi chiedere al narratore di bilanciarlo con un <em>tratto negativo extra</em> ad esso collegato, che ti darà anche un ⚫ in alcune prove.</p>
+<p><em>Vedi esempi in <a href="#cap-ed3-consigli-per-il-narratore">eD3 - Consigli per il Narratore</a></em></p>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>ricordare che i tratti negativi si possono migliorare?</div>
+<hr>
+<h3>Premiare i Tratti</h3>
+<p>Abbiamo parlato di come punire tratti troppo generici. Vale anche il contrario; un giocatore potrebbe desiderare un tratto, che però è molto situazionale. Come narratore, puoi rendere questa scelta più appetibile aggiungendo un bonus. Per esempio, concorda con il giocatore che comincerà la campagna con un ⚪ su quel tratto, in modo da dargli un piccolo vantaggio la prossima volta che lo userà.</p>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>quando entrano in gioco la difficoltà è ridotta (già scritto?) bianco i secondo luogo</div>
+<hr>
+<h2>Il Sistema di Eventi</h2>
+<ul>
+<li><strong>Non sovraccaricare</strong>: 2-3 Eventi a giocatore per sessione sono sufficienti per dare ritmo senza appesantire.</li>
+<li><strong>Legali agli Slot Tempo</strong>: Ogni Evento dovrebbe toccare un&#39;area della vita del personaggio, rendendo le scelte significative.</li>
+<li><strong>Crea varietà</strong>: Alterna Eventi positivi (opportunità, scoperte) e negativi (imprevisti, intrighi) per mantenere la tensione.</li>
+<li><strong>Lascia spazio alla scelta</strong>: I giocatori dovrebbero poter decidere se affrontare un Evento, ignorarlo, o rimandarlo a più tardi.</li>
+<li><strong>Usa gli Eventi come gancio per trame future</strong>: Un Evento risolto può aprirne altri, creando una rete di storie interconnesse.</li>
+</ul>
+<hr>
+<h2>Altro</h2>
+<h3>Narrativa Condivisa</h3>
+<p>Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena, ma mantieni l’ultima parola per coerenza.</p>
+<hr>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Scopo del gioco: dichiarare esplicitamente se il gioco è cooperativo, competitivo o ibrido (allineare anche Vol 2 intro e README). (è ibrido, decidono i giocatori)</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Creazione personaggio: manca un flusso esplicito (quanti tratti all’inizio, come bilanciarli, come scriverli in modo efficace); guida passo-passo per giocatori e Narratore.</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>una prova per Tornare in scena?</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>tornare in scena con un personaggio diverso?</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>specializzarsi prima e generalizzare dopo? incentivare uscire dalla comfort zone. Il DM ha il controllo sul generale tema delle prove</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>incentivare azioni ruolistiche che non hanno un impatto economico importante (tanto ti si possono anche ritorcere contro)</div>
+<hr>
+<p>Esempi: <a href="#cap-ed3-consigli-per-il-narratore">eD3 - Consigli per il Narratore</a>
+Prossimo capitolo: Vol 3 - <a href="#cap-shimanami-un-avventura-nel-giappone-feudale">Shimanami - Un&#39;Avventura nel Giappone Feudale</a></p>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-2-esempi">
+        <span class="vol-title">Vol 2.2 — Esempi (DM Core)</span>
+        <div class="vol-count">4 capitoloi</div>
+      </div>
+
+        <section class="chapter" id="cap-ed1-il-sistema-di-eventi" data-index="12">
+          <span class="chap-tag">Vol 2.2 — Esempi (DM Core)</span>
+          <h1>Esempi di Eventi</h1>
+<hr>
+<h3>🎉 Evento — Lo Tsunami</h3>
+<p>Un evento che coinvolge tutti i giocatori potrebbe essere l&#39;occasione per portarli assieme, o di ribaltare le sorti della partita.</p>
+<blockquote>
+<p><em>Una notte d’autunno, senza preavviso né tempesta, il mare si alza. Non è un’ondata normale: è un <strong>muro d’acqua nera</strong>, alto come il tetto di una casa, che si abbatte lungo la costa orientale e meridionale di Shimanami. Le lanterne si spengono, le barche si rovesciano, e le abitazioni vicine alla riva <strong>vengono spazzate via</strong> come foglie secche.</em></p>
+</blockquote>
+<p><strong>Come si risolve:</strong></p>
+<ol>
+<li><p><strong>Il Narratore descrive l&#39;Evento</strong>: &quot;L&#39;acqua si ritira, poi si alza velocemente. È uno tsunami. Cosa fai?&quot;</p>
+</li>
+<li><p><strong>I giocatori reagiscono</strong>: Ogni giocatore decide come proteggere se stesso, i propri beni o i propri cari.</p>
+</li>
+<li><p><strong>Prova individuale</strong>: Ogni giocatore affronta una prova per salvare ciò che conta per lui (es. Difficoltà 2 per mettere in salvo la bottega; Rischio 4 per l&#39;onda).</p>
+</li>
+<li><p><strong>Esito</strong>: Chi ha successo salva il proprio bene; chi fallisce lo perde (o subisce una Sventura). I ⚫ spesi creano conseguenze (es. il tetto crolla, un dipendente si ferisce).</p>
+</li>
+</ol>
+<p><strong>Esito narrativo:</strong></p>
+<blockquote>
+<p><em>Tanaka, il mercante di tè, ha successo nella prova e riesce a portare le sue scorte al sicuro. Ma un ⚫ speso crea una complicazione: la moglie si è infortunata correndo a salvarlo. Ora deve occuparsi di lei e della bottega. L&#39;Evento si trasforma in una missione: trovare un guaritore per la moglie.</em></p>
+</blockquote>
+<hr>
+<h3>ℹ️ Informazione — L&#39;Incendio non è Stato un Caso</h3>
+<blockquote>
+<p><em>Le voci viaggiano più veloci del vento tra i vicoli di Kanemura. Un vecchio pescatore che conosci ti prende da parte al mercato e ti sussurra che l&#39;incendio al magazzino di Hana non è stato un incidente: qualcuno ha versato olio sulle travi prima dell&#39;alba, e in taverna si fa il nome del rivale <strong>Takeda Renzo</strong>.</em> </p>
+</blockquote>
+<p><strong>Come si risolve:</strong> </p>
+<ol>
+<li><p><strong>Il Narratore descrive l&#39;Informazione</strong>: &quot;Il pescatore ti avverte che ci sono ancora prove tra le rovine o nei registri di Takeda, ma mettersi contro di lui è pericoloso.&quot; </p>
+</li>
+<li><p><strong>Il giocatore decide</strong>: Tanaka decide di indagare di nascosto per incastrarlo davanti al Consiglio dei Mercanti. </p>
+</li>
+<li><p><strong>Prova</strong>: Difficoltà 2 (Le prove più evidenti sono state nascoste); Rischio 2 (Muoversi tra i suoi uomini attira attenzioni). </p>
+</li>
+<li><p><strong>Esito</strong>: Tanaka ottiene un successo parziale: trova una ricevuta compromettente, ma un ⚫ speso crea una complicazione — uno degli uomini di Takeda lo ha visto uscire dal magazzino. </p>
+</li>
+<li><p><strong>Conseguenza narrativa</strong>: Tanaka ha un&#39;arma per aiutare Hana, ma ora Takeda sa che qualcuno gli sta dando la caccia.</p>
+</li>
+</ol>
+<hr>
+<h3>📦 Opportunità — L&#39;Asta di Kanemura</h3>
+<blockquote>
+<p><em>Una volta l&#39;anno, nella piazza centrale di Kanemura, si tiene la <strong>Grande Asta d&#39;Autunno</strong>. Mercanti e nobili giungono da tutto l&#39;arcipelago per contendersi oggetti rari e occasioni irripetibili — come una <strong>pergamena sigillata</strong> che si vocifera indichi un tesoro sommerso al largo di Ventsia.</em> </p>
+</blockquote>
+<p><strong>Come si risolve:</strong></p>
+<ol>
+<li><p><strong>Il Narratore descrive l&#39;Opportunità</strong>: &quot;Il banditore apre le offerte per la pergamena; tra la folla noti anche Saori, un&#39;erudita del tempio di Takamura, pronta a rilanciare.&quot;</p>
+</li>
+<li><p><strong>Il giocatore decide</strong>: Tanaka usa i suoi contatti per stimare l&#39;autenticità del sigillo e decide di fare un&#39;offerta.</p>
+</li>
+<li><p><strong>Prova</strong>: Difficoltà 2 (La concorrenza è agguerrita); Rischio 2 (Rischio di strapagare un falso o attirare rivali).</p>
+</li>
+<li><p><strong>Esito</strong>: Tanaka ha successo usando i ⚪ avanzati per superare le offerte avversarie, ma un ⚫ speso crea una complicazione: Saori non prende bene la sconfitta e inizia a indagare sui suoi affari.</p>
+</li>
+<li><p><strong>Ricompensa</strong>: Tanaka ottiene la pergamena e sblocca una nuova pista per una futura spedizione.</p>
+</li>
+</ol>
+<hr>
+<h3>🔎 Scoperta</h3>
+<p>...</p>
+<hr>
+<h3>🎯 Missione — L&#39;Incenso di Purificazione</h3>
+<blockquote>
+<p><em>Un anziano rispettato di Hakusui, sentendo del tuo interesse per gli oggetti religiosi, ti chiede di trovare un ingrediente specifico e raro per un <strong>incenso</strong> necessario a un importante rituale di purificazione. In cambio, promette accesso a testi spirituali unici conservati nel villaggio.</em></p>
+</blockquote>
+<p><strong>Come si risolve:</strong></p>
+<ol>
+<li><p><strong>Il Narratore descrive la Missione</strong>: &quot;L&#39;anziano ti dà una mappa e una descrizione dell&#39;ingrediente: un fiore che cresce solo sulla cima del monte Shirakumo.&quot;</p>
+</li>
+<li><p><strong>Il giocatore decide</strong>: Tanaka accetta e organizza una spedizione.</p>
+</li>
+<li><p><strong>Prova</strong>: La scalata è ardua. Il monte è pericoloso al buio... Rischio 4, Difficoltà 3 (ci sono 4⚫ nel sacchetto, e devi estrarre almeno 3⚪ per superare la prova).</p>
+</li>
+<li><p><strong>Esito</strong>: Tanaka ha successo parziale: trova il fiore, ma un ⚫ speso crea una complicazione. Durante la scalata, perde una delle sue mappe preziose.</p>
+</li>
+<li><p><strong>Ricompensa</strong>: Tanaka ottiene accesso ai testi spirituali, che gli rivelano un segreto sulla storia dell&#39;isola.</p>
+</li>
+</ol>
+<hr>
+<h3>❓ Imprevisto</h3>
+<p>...</p>
+<hr>
+<h3>🫂 Incontro — Il Venerabile Hoshikawa Ryūzen</h3>
+<blockquote>
+<p><em>Durante la tua permanenza al tempio di Takamura, vieni a conoscenza del venerabile <strong>Hoshikawa Ryūzen</strong>, il &quot;cuore spirituale di Kanemura&quot;. Ama il sake, il tuo in particolare.</em></p>
+</blockquote>
+<p><strong>Come si risolve:</strong></p>
+<ol>
+<li><p><strong>Il Narratore descrive l&#39;Incontro</strong>: &quot;Il venerabile ti nota. Ti sorride, e ti chiede se hai del buon sake.&quot;</p>
+</li>
+<li><p><strong>Il giocatore decide</strong>: Tanaka decide di offrirgli una bottiglia del suo tè più pregiato, sperando di fare colpo.</p>
+</li>
+<li><p><strong>Prova</strong>: Difficoltà 2 (Deve essere davvero persuasivo); Rischio 2 (Il venerabile potrebbe offendersi se il tè non è all&#39;altezza).</p>
+</li>
+<li><p><strong>Esito</strong>: Tanaka ha successo. Il venerabile è colpito e gli rivela che il tempio ha bisogno di aiuto per un restauro. Tanaka ottiene un nuovo contatto influente.</p>
+</li>
+</ol>
+<hr>
+<h3>🕵️ Intrigo</h3>
+<p>...</p>
+<hr>
+<h3>🌱 Miglioramento</h3>
+<p>...</p>
+<hr>
+<h2>Integrazione con il Volume Gestionale</h2>
+<p>Il <strong>Sistema di Eventi</strong> è particolarmente utile in campagne gestionali (Vol 2). Durante un Time-skip, gli Eventi diventano il motore principale della narrazione:</p>
+<ol>
+<li><strong>Prima del Time-skip</strong>: Il Narratore prepara una lista di Eventi che accadranno durante il salto temporale.</li>
+<li><strong>All&#39;inizio della prossima sessione</strong>: Ogni giocatore affronta uno o più Eventi legati ai propri <strong>Slot Tempo</strong> e <strong>Slot Asset</strong>.</li>
+<li><strong>L&#39;esito degli Eventi</strong> determina come sono andate le attività del personaggio: ha guadagnato o perso risorse? Ha stretto nuove alleanze? Ha subito complicazioni?</li>
+</ol>
+<p><strong>Esempio di Time-skip con Eventi:</strong></p>
+<blockquote>
+<p><em>Il Narratore dichiara un Time-skip di sei mesi. Prepara tre Eventi per Tanaka:</em></p>
+<ul>
+<li><em>📦 Opportunità: Un nuovo cliente offre un contratto per una fornitura di tè.</em></li>
+<li><em>❓ Imprevisto: Un contrabbandiere cerca di rubare il tuo carico.</em></li>
+<li><em>🫂 Incontro: Incontri un vecchio amico che ti rivela un segreto sul commercio del tè.</em></li>
+</ul>
+<p><em>Tanaka affronta gli Eventi in ordine, con prove separate. L&#39;esito determina come sono andati i sei mesi: forse ha guadagnato soldi, ma ha perso un carico prezioso. La sua storia avanza, e la prossima sessione inizia con nuove sfide.</em></p>
+</blockquote>
+<hr>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>rifare esempi?</div>
+
+        </section>
+
+        <section class="chapter" id="cap-ed2-il-sistema-di-tier" data-index="13">
+          <span class="chap-tag">Vol 2.2 — Esempi (DM Core)</span>
+          <h1>Esempi sul Sistema di Tier</h1>
+<hr>
+<h3>Salire di Livello dell&#39;Asset - Il Negozio di Onigiri</h3>
+<p><strong>Nuovo asset:</strong> Un personaggio vuole aprire un negozio di <em>onigiri</em>. Potresti farlo partire da un semplice <em>&quot;Chiosco di onigiri I&quot;</em>. In questo caso, una singola prova, magari un <strong>evento</strong> (tipo l&#39;apertura del chiosco) ne deciderà la rendita, che sarà proporzionale sia ad un valore che stabilisci per un asset di questo tipo, che all&#39;esito della prova stessa.</p>
+<p><strong>Upgrade:</strong> Quando il personaggio sarà pronto per un <em>upgrade</em>, un altro <strong>evento</strong> deciderà la qualità del nuovo asset. In questo caso, potresti proporre al personaggio di espandere lo staff, o di acquistare un locale. La prova avrà a che fare con questo cambiamento, e stabilirà la rendita del suo nuovo <em>&quot;Negozio di Onigiri II&quot;</em>.</p>
+<p><strong>Altre Prove:</strong> Un giocatore potrebbe essere soddisfatto dell&#39;esito dell&#39;ultima prova. Magari, l&#39;upgrade del suo negozio è stato un gran successo, e riceve la visita di molti clienti ogni giorno. Se la situazione sembra un po&#39; stagnante, ricorda che come narratore puoi sempre decidere di inventare una prova a riguardo. Puoi porre una difficoltà di fronte all&#39;eroe, come per esempio un imprevisto. Per esempio, un altro negozio entra in competizione con lui, oppure il riso comincia a scarseggiare, e l&#39;eroe dovrà trovare un modo alternativo di procurarsi il riso per i suoi deliziosi <em>onigiri</em>. Questo potrebbe spingerlo ad esplorare vie più rischiose ma interessanti.</p>
+<hr>
+<h2>Le Epoche</h2>
+<p>In quanto <em>Narratore</em>, spetta a te scegliere quanto finemente vuoi dividere il progresso dei giocatori. Quelli che seguono sono solo degli esempi di come potrebbe svolgersi il progresso dei giocatori nel Giappone feudale in base all&#39;archetipo che sceglieranno.</p>
+<h4>Mercante</h4>
+<ul>
+<li><strong>Epoca 1</strong> - Carretto e cavallo. Sei povero, quindi lo guidi da solo.</li>
+<li><strong>Epoca 2</strong> - Piccolo magazzino, uno stabile, 2 rotte, carri, personale. </li>
+<li><strong>Epoca 3</strong> - Una rotta per ogni città, commerci merci di valore, cominci ad essere noto</li>
+<li><strong>Epoca 4</strong> - Contratti governativi, buona sicurezza sui convogli, merci di grande valore</li>
+<li><strong>Epoca 5</strong> - Endgame: un pezzo grosso--backbone dell&#39;economia, tante rotte commerciali</li>
+</ul>
+<h4>Informatore</h4>
+<ul>
+<li><strong>Epoca 1</strong> - Sei da solo, cerchi informazioni sui mercanti nelle taverne</li>
+<li><strong>Epoca 2</strong> - Azienda di copertura, contatti, spie collaboratori</li>
+<li><strong>Epoca 3</strong> - Hai accesso a luoghi più esclusivi/critici, tipo hai contatti nel palazzo Imperiale</li>
+<li><strong>Epoca 4</strong> - Influenzi pezzi grosso nel governo, che può assumerti per ruoli importanti, e pensano alla tua protezione (tipo <em>Alice Huang</em>)</li>
+<li><strong>Epoca 5</strong> - Endgame: hai spie ovunque; nobili, politici, ... Puoi manipolare, influenzare, e convincere praticamente chiunque (<em>organizzatore di eventi su un&#39;isola</em>)</li>
+</ul>
+<h4>Monaco Benefattore</h4>
+<ul>
+<li><strong>Epoca 1</strong> - Umile monaco, produci sake a scopo di beneficenza</li>
+<li><strong>Epoca 2</strong> - Con un evento importante, porti l&#39;attenzione delle masse sui conflitti interni religiosi dell&#39;isola, e imbastisci un dialogo tra le fazioni</li>
+<li><strong>Epoca 3</strong> - Studiando la storia e i documenti, con il consenso del governo, risolvi i conflitti religiosi dell&#39;isola</li>
+<li><strong>Epoca 4</strong> - Costruisci un sistema di assistenza per i bisognosi, in modo istituzionalizzato, con il riconoscimento della società </li>
+<li><strong>Epoca 5</strong> - Endgame: Influenzi il governo dell&#39;isola, con impatto positivo sul resto della società (tipo un profeta)</li>
+</ul>
+<h4>Avventuriero</h4>
+<ul>
+<li><strong>Epoca 1</strong> - Semplice avventuriero, vai in giro per l&#39;isola a esplorare</li>
+<li><strong>Epoca 2</strong> - Fai parte di una ciurma, svolgi missioni per conto di altri</li>
+<li><strong>Epoca 3</strong> - Hai una ciurma tutta tua. Decidi di nuovo tu cosa fare</li>
+<li><strong>Epoca 4</strong> - La tua ciurma è più numerosa, e hai reclutato guardie e mercenari sull&#39;isola, che sono disposti a seguire i tuoi ordini alla lettera.</li>
+<li><strong>Epoca 5</strong> - Endgame: La tua influenza sulla situazione geo-politica dell&#39;isola mette in dubbio le autorità locali--potresti perfino eseguire un colpo di stato!</li>
+</ul>
+<hr>
+
+        </section>
+
+        <section class="chapter" id="cap-ed3-consigli-per-il-narratore" data-index="14">
+          <span class="chap-tag">Vol 2.2 — Esempi (DM Core)</span>
+          <h1>Consigli per il Narratore</h1>
+<blockquote>
+<p><em>Hai capito le regole del gioco, e forse hai anche già cominciato la tua prima sessione. In questo capitolo troverai delle dritte su degli errori che potresti commettere nella tua prima campagna come Narratore.</em></p>
+</blockquote>
+<hr>
+<h2>Aggiustare la Difficoltà delle Prove</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>modulare difficoltà (magari va a 0, successo garantito, trivial challenge)</div>
+<p>Una fattore sul quale hai sempre controllo come Narratore è la Difficoltà della prova. Se ritieni che un tratto sia usato troppo da un giocatore, puoi aumentare la difficoltà del prove simili collocando un ⚫️ su di esso, in modo da scoraggiare quel tipo di gameplay.</p>
+<p>Viceversa incoraggia l&#39;uso di tratti poco usati collocando un ⚪️, in modo da incentivare strategie più creative.</p>
+<hr>
+<h2>Trasformare un Tratto</h2>
+<p>Ti è sfuggito un tratto molto utilizzato, e ti sembra che questo non rispecchi più il personaggio. In questi contesti, ricorda che i tratti devono essere sempre in linea con il suo comportamento. Come Narratore, puoi scegliere di trasformare il tratto in uno più coerente.</p>
+<h4>Esempio: Carismatico e Opportunista</h4>
+<p>Si applica praticamente a ogni prova che riguarda convincere una persona. Se il personaggio è <em>Carismatico</em>, e sfrutta troppo spesso questo tratto, a tua discrezione, il tratto potrebbe essere passare da <em>Carismatico</em> ad <em>Opportunista</em>. Viceversa, ad un giocatore che comincia come <em>Opportunista</em> potresti concedere di trasformarlo in <em>Carismatico</em>, se ha dimostrato che il vecchio tratto non lo rappresenta più.</p>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>esempio? &quot;Abituato alla lotta&quot; -&gt; &quot;Violento&quot;</div>
+<hr>
+<h2>Tratti Negativi come Metodo di Bilanciamento</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>rimuovere? Nic e Peter dicono che è da punire l&#39;uso ripetuto dei tratti, e di non bilanciare in character creation</div>
+<p>Quando un giocatore vorrebbe un tratto troppo genericamente applicabile, puoi  renderlo più interessante e bilanciato affiancandolo con un tratto negativo.</p>
+<h4>Esempio: Intelligente</h4>
+<p>Decisamente troppo genericamente utile; si applica a contesti sociali, prove di astuzia, e <em>problem solving</em>, solo per elencarne alcuni. Puoi bilanciare il personaggio dandogli un tratto negativo collegato; magari il personaggio è <strong>Intelligente</strong> ma <strong>Introverso</strong>.</p>
+<h4>Esempio: Affidabile</h4>
+<p>Un buon tratto, ma potrebbe essere abusato in situazioni sociali per convincere le persone. Magari sei affidabile nel senso che cerchi sempre di <strong>Mantenere la Parola</strong>, ma sei <strong>Smemorato</strong>.</p>
+<h4>Esempio: Volontà Incrollabile</h4>
+<p>Di nuovo, si applica praticamente ogni volta che potresti volere affrontare una prova. 
+Per bilanciare questo tratto, il personaggio potrebbe essere <strong>Determinato</strong> ma <strong>Indisciplinato</strong>, nel senso che i suoi obbiettivi spesso si allineano più al <em>piacere</em> che al <em>dovere</em>.</p>
+<h4>Esempio: Una Sventura come Metodo di Bilanciamento</h4>
+<p>Puoi bilanciare tratti simili come <em>&quot;robusto&quot;</em> e <em>&quot;arti marziali&quot;</em> in molti modi. Puoi impartire una <strong>sventura</strong> sul personaggio, per incentivare il giocatore a non costruire il suo <em>play-style</em> attorno ad essi. Per esempio, un &quot;trauma passato&quot; può dargli un ⚫ qualche volta, e allo stesso tempo gli da un obbiettivo; risolvere il conflitto interno che lo attanaglia.</p>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>meglio punire i tratti abusati alzando il rischio (invece che preventivamente)</div>
+<hr>
+<h2>Consigli per la Campagna Gestionale</h2>
+<ul>
+<li><p><strong>Bilanciamento</strong>: Gli Slot Asset e Tempo devono arricchire la narrazione, non sostituirla. Il rischio e la narrazione condivisa restano al centro.</p>
+</li>
+<li><p><strong>Crescita Organica</strong>: Uno Slot Tempo gestito con costanza può, nel corso di diverse sessioni, trasformarsi in un nuovo Tratto permanente (a discrezione del Narratore).</p>
+</li>
+<li><p><strong>Flessibilità</strong>: In campagne più classiche (con party fisso) puoi ridurre gli Slot Tempo a 2 o usarli solo per progetti collettivi.</p>
+</li>
+</ul>
+<hr>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Il giocatore deve convincere se un tratto entra in gioco.</div>
+
+        </section>
+
+        <section class="chapter" id="cap-ee1-idee-per-la-campagna" data-index="15">
+          <span class="chap-tag">Vol 2.2 — Esempi (DM Core)</span>
+          <h1><strong>Idee per la mia Campagna</strong></h1>
+<blockquote>
+<p><em>Per stimolare la tua curiosità e la creatività ...</em></p>
+</blockquote>
+<hr>
+<h3>Campagna asincrona 1 v All</h3>
+<ul>
+<li>un giocatore (<em>villain</em>) parte da una situazione privilegiata rispetto agli altri; è un antagonista buffato, con abilità, alleati, etc...</li>
+<li>sconfiggere il <em>villain</em> porta alla fine della campagna</li>
+<li>gli altri giocatori sono coalizzati, e cercano di sconfiggerlo</li>
+<li>durante ciascun time-skip si svolgono <strong>due sessioni</strong>; una con il <em>villain</em>, e una con tutti gli altri</li>
+</ul>
+<hr>
+<h3>Consiglieri del re</h3>
+<ul>
+<li>Campagna asincrona; si sa quali personaggi sono i giocatori, ma non si sa chi è chi</li>
+<li>Il <em>Re</em> è il DM</li>
+<li>Il DM pone un obbiettivo chiaro per vincere, come per esempio raggiungere una certa <em>carica</em>...</li>
+<li>Un metodo alternativo per vincere potrebbe essere <em>eliminare il Re</em></li>
+</ul>
+<hr>
+<h2>Espansione Coloniale</h2>
+<ul>
+<li>siete dei coloni appena sbarcati su un nuovo continente</li>
+<li>cooperate per sviluppare il nuovo villaggio, costruire edifici, orti, barche ...</li>
+<li>dovete affrontare avversità quali mancanza di risorse, predatori, disastri naturali, ecc.</li>
+</ul>
+<hr>
+<h3>Shimanami</h3>
+<ul>
+<li>campagna asincrona gestionale ambientata nel Giappone feudale</li>
+<li>conosci gli NPC dell&#39;isola, espandi la tua rete di amicizie, colleziona oggetti rari</li>
+<li>scopri chi sono gli altri PC</li>
+<li>criterio di vittoria: essere il più ricco a fine campagna</li>
+</ul>
+<hr>
+<h3>Dopo il Diluvio</h3>
+<ul>
+<li>una città è stata sommersa / bruciata / abbandonata; i PC sono i primi a tornare</li>
+<li>cooperate per ricostruire quartieri, mercati, un tempio — ma ciascuno ha un <strong>obiettivo personale</strong> nascosto (un debito, una tomba, un colpevole)</li>
+<li>i time-skip sono stagioni di cantiere: risorse scarse, malattie, saccheggiatori</li>
+<li>le sessioni di gruppo scattano quando un edificio comune è pronto, o quando arriva un Evento</li>
+<li>la campagna finisce quando la città è di nuovo abitabile… o quando qualcuno se la prende</li>
+</ul>
+<hr>
+<h3>Capitani della Flotta Smarrita</h3>
+<ul>
+<li>una flotta mercantile si è dispersa in una tempesta; ogni PC è capitano di una nave</li>
+<li>sessioni one-on-one in mare o in porti diversi; gli altri PC sono voci, bandiere, voci di porto</li>
+<li><strong>Slot Asset</strong>: la nave; <strong>Slot Tempo</strong>: equipaggio, rotta, un affare a terra</li>
+<li>obiettivo del mondo: ricomporre la flotta (o reclamare il titolo di ammiraglio)</li>
+<li>sconfiggere i pirati / trovare l&#39;isola del carico perso chiude la campagna</li>
+</ul>
+<hr>
+<h3>Il Carnevale che non Finisce</h3>
+<ul>
+<li>una città in maschera da tre mesi; nessuno mostra il volto, per decreto o per paura</li>
+<li>campagna asincrona sociale: duelli di etichetta, favori, furti, amori sotto mentite spoglie</li>
+<li>il fatto che i PC non si conoscano <em>è</em> la premessa, non un trucco del Narratore</li>
+<li>il Carnevale finisce a una data nota; chi ha più influenza (o chi smaschera il Doge) vince</li>
+<li>variante 1 v All: il <em>villain</em> è chi ha imposto il Carnevale, e gioca mascherato tra gli altri</li>
+</ul>
+<hr>
+<h2>Delitto sull&#39;Orient Express</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>slot tempo e slot asset applicati in modo molto interessante</div>
+<hr>
+<h2>Pirati Spaziali</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>nave di pirati in un mondo fantascientifico (la crew decide)</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>tesori = racimolare roba</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>consumabili randomici??</div>
+<hr>
+<h1>Spie...</h1>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span></div>
+<hr>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-3">
+        <span class="vol-title">Vol 3 — Adventure Path</span>
+        <div class="vol-count">1 capitolo</div>
+      </div>
+
+        <section class="chapter" id="cap-shimanami-un-avventura-nel-giappone-feudale" data-index="16">
+          <span class="chap-tag">Vol 3 — Adventure Path</span>
+          <div class="callout callout-todo"><span class="callout-label">Da fare</span>highlights della campagna, con esempi di ciascuna meccanica del manuale</div>
+<hr>
+<h2>Personaggi</h2>
+<h3>Saori - La Cacciatrice di Voci</h3>
+<blockquote>
+<p><em>Saori è giovane, graziosa e sa esattamente cosa vuole dalla vita: un matrimonio dorato con qualcuno di alto rango che la copra di attenzioni e agi, senza che debba più sollevare un vassoio. Nel frattempo serve ai tavoli di un bar frequentato da mercanti, viaggiatori e funzionari minori: per lei ogni bicchiere versato è un&#39;occasione per tendere l&#39;orecchio, raccogliere confidenze e tessere amicizie che un giorno potranno aprirle le porte dei piani alti.</em></p>
+</blockquote>
+<p>Per darle un buon margine di manovra iniziale, di investire in apparenze, favori, regali o coperture e di far crescere la sua rete informativa senza restare subito a secco, a inizio campagna può partire con <strong>6 Punti Tesoro (🔹)</strong> — una dotazione abbondante che le permette di curare la propria immagine e &quot;comprare&quot; qualche informazione o favore fin dai primi passi.</p>
+<h4>Scheda Personaggio</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Tratto</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Effetto</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Archetipo</strong>: Cacciatrice di Voci</td>
+<td><em>Sa ascoltare con un sorriso e capire chi ha bisogno di parlare per sfogarsi.</em></td>
+<td>+1⚪ quando raccogli indiscrezioni, leggi le persone o ti insinui nei discorsi altrui.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Grazia Magnetica</td>
+<td><em>Il portamento, il sorriso e la cura dei dettagli attirano sguardi e cortesie.</em></td>
+<td>+1⚪ nelle interazioni sociali in cui il fascino o la buona impressione contano.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Ambizione Dorata</td>
+<td><em>Ha gli occhi puntati in alto e non si accontenta delle briciole.</em></td>
+<td>+1⚪ quando agisci per scalare posizioni o avvicinarti a persone influenti (può dare 1⚫ se la sua avidità o fretta la tradiscono).</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Occhio da Bancone</td>
+<td><em>Riconosce al volo chi ha bevuto troppo, chi nasconde un segreto o chi finge ricchezza.</em></td>
+<td>+1⚪ per valutare intenzioni, bugie e status sociale degli interlocutori.</td>
+</tr>
+</tbody></table>
+<h4>Slot Asset</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Asset</strong></th>
+<th><strong>Cosa rappresenta</strong></th>
+<th><strong>Tier</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🍶 <strong>Il Bancone del Bar</strong></td>
+<td><em>Il locale dove lavora: le serate tra i tavoli sono il suo osservatorio privilegiato sulle voci di strada.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>👘 <strong>Il Guardaroba da Sera</strong></td>
+<td><em>Abiti curati, nastri e piccoli ornamenti per fare figura quando esce dai suoi soliti giri.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>💌 <strong>Amicizie di Fiducia</strong></td>
+<td><em>Un piccolo cerchio di conoscenti e amici sinceri che si scambiano favori e confidenze.</em></td>
+<td>I</td>
+</tr>
+</tbody></table>
+<h4>Esempio di Slot Tempo</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Tempo</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Beneficio narrativo</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🍶 <strong>Turni e Pettegolezzi al Bar</strong></td>
+<td><em>Servire, chiacchierare e restare fino a tardi per raccogliere voci e stringere legami con i frequentatori.</em></td>
+<td>Conosce le abitudini degli avventori, i pettegolezzi freschi e chi è in cerca di compagnia o confidenze.</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Taichi - Il Mercante Intraprendente</h3>
+<blockquote>
+<p><em>Taichi è un abile mercante che si muove senza sosta tra Kanemura e Umihana, spingendosi volentieri lungo i sentieri meno battuti dell&#39;isola quando fiuta un&#39;occasione. Ha fiuto per gli affari, ama i soldi e non disdegna di sfogliare vecchi rotoli o cronache dimenticate se possono svelargli una rotta sicura, una reliquia rara o un compratore disposto a pagare il giusto.</em></p>
+</blockquote>
+<p>Può partire con <strong>5 Punti Tesoro (🔹)</strong> a inizio campagna: una scorta solida per finanziare i primi viaggi tra le due città, acquistare lotti di merce mista e cogliere al volo le occasioni che incrocia lungo il cammino.</p>
+<h4>Scheda Personaggio</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Tratto</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Effetto</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Archetipo</strong>: Mercante Intraprendente</td>
+<td><em>Sa sempre dove comprare a poco e dove rivendere a margine, trasformando quasi ogni oggetto in un affare.</em></td>
+<td>+1⚪ nelle compravendite, trattative o stime di valore.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Occhio per la Merce di Valore</td>
+<td><em>Riconosce subito un pezzo raro o pregiato in mezzo a un mucchio di cianfrusaglie.</em></td>
+<td>+1⚪ quando valuti oggetti, merci, curiosità o antichità.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Sete di Guadagno</td>
+<td><em>Il richiamo del profitto lo spinge a osare più del dovuto.</em></td>
+<td>+1⚪ quando agisci per massimizzare il guadagno (può dare 1⚫ se l&#39;avidità lo porta a esporsi troppo).</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Lettore di Testi Antichi</td>
+<td><em>Sa decifrare vecchi appunti, mappe ingiallite e cronache locali per scovare piste utili.</em></td>
+<td>+1⚪ quando consulti testi antichi, iscrizioni o archivi per ricavare indizi o rotte.</td>
+</tr>
+</tbody></table>
+<h4>Slot Asset</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Asset</strong></th>
+<th><strong>Cosa rappresenta</strong></th>
+<th><strong>Tier</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🧳 <strong>Casse da Viaggio e Scorte Miste</strong></td>
+<td><em>Il carico variegato che sposta tra Kanemura e Umihana: tessuti, spezie, utensili e piccole curiosità.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>📜 <strong>Appunti e Vecchi Rotoli</strong></td>
+<td><em>Una raccolta personale di mappe, note di viaggio e testi antichi consultati durante le esplorazioni.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🏮 <strong>Appoggio tra Kanemura e Umihana</strong></td>
+<td><em>Piccoli punti d&#39;appoggio, magazzini di passaggio o conoscenze lungo il tragitto tra le due città.</em></td>
+<td>I</td>
+</tr>
+</tbody></table>
+<h4>Esempi di Slot Tempo</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Tempo</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Beneficio narrativo</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🛤️ <strong>La Strada tra Kanemura e Umihana</strong></td>
+<td><em>Viaggi continui tra i due centri, smerciando merci e tenendo d&#39;occhio i mercati.</em></td>
+<td>Conosce tempi di percorrenza, passaggi e oscillazioni dei prezzi tra le due città.</td>
+</tr>
+<tr>
+<td>🧭 <strong>Esplorazioni sull&#39;Isola</strong></td>
+<td><em>Escursioni fuori rotta alla ricerca di luoghi poco battuti, scorciatoie e merci insolite.</em></td>
+<td>Individua sentieri secondari, ripari naturali e piccoli tesori nascosti.</td>
+</tr>
+<tr>
+<td>📚 <strong>Studio delle Cronache Antiche</strong></td>
+<td><em>Lettura e confronto di testi antichi per scovare indizi su antichi traffici o luoghi dimenticati.</em></td>
+<td>Collega vecchie storie a luoghi o oggetti concreti dell&#39;isola.</td>
+</tr>
+</tbody></table>
+<hr>
+<h3>Tadano - il Monaco Benefattore</h3>
+<blockquote>
+<p><em>Tadato è un monaco benefattore che vive in un monastero a Takamura, dividendo le sue giornate tra la fermentazione del sake, lo studio di testi antichi e l&#39;allenamento costante nel tiro con l&#39;arco. Dietro la sua routine tranquilla arde un&#39;ambizione profonda e luminosa: riunificare le tre religioni delle città e riportare l&#39;armonia su tutta l&#39;isola.</em></p>
+</blockquote>
+<p>Può partire con <strong>2 Punti Tesoro (🔹)</strong> a inizio campagna: una scorta misurata ma utile per sostenere le offerte del monastero, procurarsi materiali per il sake, o offrire piccoli gesti di ospitalità e mediazione tra le comunità.</p>
+<h4>Scheda Personaggio</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Tratto</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Effetto</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Archetipo</strong>: Monaco Benefattore</td>
+<td><em>Unisce spirito di servizio, pazienza e compassione per lenire i contrasti tra le persone.</em></td>
+<td>+1⚪ quando agisci per aiutare il prossimo, calmare gli animi, offrire ospitalità o promuovere l&#39;armonia.</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Maestro di Sake e Testi Antichi</td>
+<td><em>Conosce i tempi della fermentazione e sa interrogare le antiche scritture per trovare radici comuni.</em></td>
+<td>+1⚪ quando produci o offri sake, consulti testi antichi o cerchi parallelismi dottrinali e storici.</td>
+</tr>
+<tr>
+<td><strong>Abilità</strong>: Arciere del Monastero</td>
+<td><em>La pratica quotidiana con l&#39;arco ha affinato respiro, postura e lucidità sotto pressione.</em></td>
+<td>+1⚪ nel tiro con l&#39;arco o nelle prove che richiedono calma, concentrazione e mira ferma.</td>
+</tr>
+<tr>
+<td><strong>Qualità</strong>: Visione d&#39;Armonia</td>
+<td><em>Crede che dietro divisioni antiche si nasconda una verità condivisa, ma rischia di sottovalutare vecchi rancori.</em></td>
+<td>+1⚪ quando cerchi punti d&#39;incontro tra fazioni rivali (può dare 1⚫ se il suo idealismo lo rende ingenuo di fronte a interessi o ostilità radicate).</td>
+</tr>
+</tbody></table>
+<h4>Slot Asset</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Asset</strong></th>
+<th><strong>Cosa rappresenta</strong></th>
+<th><strong>Tier</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🏯 <strong>La Cella e l&#39;Officina del Sake a Takamura</strong></td>
+<td><em>Il suo spazio nel monastero, con tini, erbe e piccoli lotti di sake prodotti per beneficenza e scambio.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>📜 <strong>Archivio di Testi e Cronache Sacre</strong></td>
+<td><em>Rotoli, appunti e copie di antiche scritture legate alle tre religioni e alla memoria dell&#39;isola.</em></td>
+<td>I</td>
+</tr>
+<tr>
+<td>🏹 <strong>Arco Lungo e Campo di Tiro</strong></td>
+<td><em>Il suo arco e l&#39;area d&#39;allenamento dove coltiva disciplina e quiete interiore.</em></td>
+<td>I</td>
+</tr>
+</tbody></table>
+<h4>Esempi di Slot Tempo</h4>
+<table>
+<thead>
+<tr>
+<th><strong>Slot Tempo</strong></th>
+<th><strong>Descrizione</strong></th>
+<th><strong>Beneficio narrativo</strong></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>🍶 <strong>Produzione del Sake e Carità</strong></td>
+<td><em>Preparare, curare e distribuire il sake del monastero a chi ha bisogno o a chi partecipa al dialogo.</em></td>
+<td>Conosce i ritmi della fermentazione, le scorte disponibili e le persone aiutate dal monastero.</td>
+</tr>
+<tr>
+<td>📖 <strong>Studio delle Tre Religioni</strong></td>
+<td><em>Leggere testi antichi, confrontare tradizioni e annotare punti di contatto tra le diverse fedi.</em></td>
+<td>Individua simboli comuni, storie condivise e argomenti capaci di parlare a più comunità.</td>
+</tr>
+<tr>
+<td>🏹 <strong>Pratica del Tiro con l&#39;Arco</strong></td>
+<td><em>Esercitarsi con costanza per mantenere il corpo saldo e la mente limpida.</em></td>
+<td>Rafforza la lucidità nei momenti di tensione e offre un rifugio di calma tra una trattativa e l&#39;altra.</td>
+</tr>
+</tbody></table>
+<hr>
+<p>Altre idee: <a href="#cap-ee1-idee-per-la-campagna">eE1 - Idee per la Campagna</a></p>
+<p>Vedi le DLC: <a href="#cap-elenco-dlc">_elenco-dlc</a></p>
+
+        </section>
+
+      <div class="vol-divider" id="vol-divider-vol-4">
+        <span class="vol-title">Vol 4 — DLC</span>
+        <div class="vol-count">3 capitoloi</div>
+      </div>
+
+        <section class="chapter" id="cap-elenco-dlc" data-index="17">
+          <span class="chap-tag">Vol 4 — DLC</span>
+          <h1>DLC</h1>
+<blockquote>
+<p>Contenuti opzionali per personalizzare l’esperienza di <strong>New Beginning</strong>. Usa solo ciò che serve alla tua campagna.</p>
+</blockquote>
+<p><strong>Nota:</strong> <em>Gestionale</em> (Vol 2) e <em>Evoluzione del Personaggio</em> (Vol 3) non sono più DLC: fanno parte delle <strong>regole core</strong> in <code>Regole/</code>.</p>
+<hr>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Descrizione</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong><a href="#cap-dlc-pvp">DLC PvP</a></strong></td>
+<td>Conflitto tra giocatori e scontri diretti: <strong>Prova di Gruppo</strong>, Punti Vita, <strong>Combattimento</strong>, <strong>Prova Contrapposta</strong>.</td>
+</tr>
+</tbody></table>
+<hr>
+
+        </section>
+
+        <section class="chapter" id="cap-adattare-new-beginning-per-altri-giochi" data-index="18">
+          <span class="chap-tag">Vol 4 — DLC</span>
+          <div class="callout callout-todo"><span class="callout-label">Da fare</span></div>
+
+        </section>
+
+        <section class="chapter" id="cap-dlc-pvp" data-index="19">
+          <span class="chap-tag">Vol 4 — DLC</span>
+          <h1>DLC PvP</h1>
+<blockquote>
+<p><em>Se nella tua avventura prevedi scontri aperti e conflitti diretti.</em></p>
+</blockquote>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Intro - la <strong>competizione è un’opzione</strong>, non il default</div>
+<hr>
+<h2>Dare una Mano - La Prova di Gruppo✋</h2>
+<blockquote>
+<p><em>I personaggi possono unire le forze per affrontare una prova, condividendo risorse e rischi per ottenere un risultato comune.</em></p>
+</blockquote>
+<p>Se affronti una <strong>PROVA</strong>, altri <strong>EROI</strong> o <strong>PERSONAGGI SECONDARI</strong> con un <strong>TRATTO</strong> rilevante possono scegliere di <strong>COLLABORARE</strong>. Ogni collaboratore:</p>
+<ul>
+<li>aggiunge uno e un solo ⚪ al sacchetto, e descrive in che modo sta aiutando;</li>
+<li>per ogni collaboratore <strong>oltre il primo</strong>, aggiunge anche <strong>1⚫</strong> al sacchetto (coordinarsi costa: più gente, più caos);</li>
+<li>rischia di subire una <strong>COMPLICAZIONE</strong> o <strong>SVENTURA</strong> se vengono estratti ⚫.</li>
+</ul>
+<p>Ecco come si svolge la prova:</p>
+<ul>
+<li><p>Un giocatore <strong>guida la PROVA</strong>, descrivendo l’azione collettiva.</p>
+</li>
+<li><p>Ogni partecipante aggiunge 1⚪ per un tratto rilevante.</p>
+</li>
+<li><p>Si aggiungono i ⚫ del <strong>RISCHIO</strong> fissato dal <strong>NARRATORE</strong>, più <strong>1⚫</strong> per ogni collaboratore oltre il primo.</p>
+</li>
+<li><p><strong>Limite 6⚪ / 6⚫:</strong> come nelle regole base, il sacchetto non supera mai 6 token per colore, <strong>anche con collaboratori e altri bonus</strong>. Se i contributi andrebbero oltre, si tagliano al massimo (scegliendo quali restano dentro, di solito i più rilevanti).</p>
+</li>
+<li><p>Il leader <strong>ESTRAE</strong> i <strong>TOKEN</strong> e spende i ⚪; i ⚫ si applicano a tutto il gruppo o a un singolo membro, a discrezione del <strong>NARRATORE</strong>. I token <strong>non estratti non contano</strong> per l’esito: a fine prova si mostrano per controllare i conti (come in <strong>Vol 1</strong>).</p>
+</li>
+</ul>
+<hr>
+<h2>Punti Vita</h2>
+<blockquote>
+<p><em>In questo sistema, il combattimento non è una simulazione tattica, ma un momento drammatico di rischio e conseguenze. I <strong>Punti Vita</strong> rappresentano la <strong>resistenza complessiva</strong> del tuo personaggio: la sua capacità di restare in piedi sotto pressione fisica, emotiva e narrativa.</em></p>
+</blockquote>
+<p>Il tuo personaggio possiede <strong>1 Punto Vita per ogni Tratto</strong> sulla scheda.
+I Punti Vita non si rigenerano facilmente. Rappresentano quanto il personaggio è “intero” nella storia. Quando arrivano a 0, il personaggio subisce un’<strong>Uscita di Scena</strong> drammatica (svenuto, catturato, in fuga, moralmente spezzato, ecc.).</p>
+<hr>
+<h3>Il Combattimento ⚔️</h3>
+<p>Il combattimento usa le <strong>regole base delle Prove</strong>, con alcune aggiunte per rendere gli scontri diretti più intensi.</p>
+<ol>
+<li><p><strong>Dichiarazione dell’Attacco</strong> — L’attaccante descrive la propria azione (colpo, incantesimo, manovra psicologica, ecc.). Il <strong>Narratore</strong> fissa <strong>Difficoltà</strong> (⚪ minimi, di solito 1–2), <strong>Rischio</strong> (⚫ di base; spesso Alto o Estremo in scontro) e, se serve, la <strong>Soglia Critica</strong>. L’attaccante aggiunge i propri <strong>tratti favorevoli</strong> (+1⚪ ciascuno). Il difensore può aggiungere tratti per <strong>difendersi</strong> (+1⚪ al proprio sacchetto in una prova propria, o +1⚫ al sacchetto dell’attaccante, a sua scelta).</p>
+</li>
+<li><p><strong>Estrazione e Danno</strong>: L’attaccante estrae il numero di token che desidera (dopo il controllo sulla <strong>Soglia Critica</strong>, se rilevante).</p>
+<ul>
+<li>Se <strong>non supera la prova</strong> → l’attacco fallisce (possibili complicazioni).  </li>
+<li>Se <strong>supera la prova</strong> → l’attacco va a segno. <strong>Il danno inflitto</strong> è pari al <strong>numero totale di ⚪ estratti</strong>.</li>
+</ul>
+</li>
+</ol>
+<h4>Difesa e Riduzione del Danno 🛡</h4>
+<p>Il difensore non è passivo. Può scegliere una delle seguenti opzioni <strong>prima</strong> dell’estrazione dell’attaccante:</p>
+<ul>
+<li><strong>Difesa Attiva</strong>: Aggiunge i propri tratti al sacchetto dell’attaccante come ⚫ (rende più difficile colpire forte). - <strong>Schivare / Contrastare</strong>: Effettua una <strong>Prova Contrapposta</strong> (vedi sotto). Se ha successo, riduce il danno di un numero pari ai ⚪ estratti nella propria prova. - <strong>Resistenza Narrativa</strong>: Spende 1 Punto Vita volontariamente per ottenere un vantaggio narrativo (es. “accetto il colpo ma riesco a contrattaccare”).</li>
+</ul>
+<h4>Recupero dei Punti Vita 💚</h4>
+<ul>
+<li><strong>Riposo breve</strong>: Recupera 1 Punto Vita (una volta per sessione, con una scena di recupero). - <strong>Riposo lungo / Time-skip</strong>: Può recuperare tutti i Punti Vita, a discrezione del Narratore. - <strong>Cura narrativa</strong>: Superare una <strong>Prova Cruciale</strong> legata al recupero (es. trovare un guaritore, elaborare un trauma) può ripristinare più Punti Vita o rimuovere una Sventura. - <strong>Crescita</strong>: Guadagnare nuovi Tratti aumenta permanentemente i tuoi Punti Vita massimi.</li>
+</ul>
+<hr>
+<h2>Conflitto tra Giocatori - La Prova Contrapposta 🏹</h2>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Prova Contrapposta: decidere se collocarla dentro Combattimento o in sezione a sé (con esempi e gestione degli esiti).</div>
+<blockquote>
+<p>A volte due personaggi possono trovarsi in contrasto — per ideali, orgoglio o interessi. </p>
+</blockquote>
+<p>Quando entrambi i giocatori stanno agendo l’uno contro l’altro, e <strong>hanno entrambi hanno un ruolo attivo</strong> nella prova, puoi svolgere una <strong>Prova Contrapposta</strong>:</p>
+<ol>
+<li><p>Il <strong>primo giocatore</strong> affronta la <strong>PROVA</strong> normalmente.</p>
+</li>
+<li><p>Subito dopo, anche il <strong>secondo giocatore</strong> una <strong>PROVA</strong>.</p>
+</li>
+<li><p>Il <strong>NARRATORE</strong> interpreta i due esiti insieme, descrivendo la scena in base ai livelli di successo e alle tensioni emerse.</p>
+</li>
+</ol>
+<hr>
+<h1>Esempi</h1>
+<h3>Esempio di Prova di Gruppo</h3>
+<blockquote>
+<p><strong>Narratore</strong>: <em>&quot;I <strong>tre eroi</strong> vogliono sfondare una porta mentre i <strong>mercenari</strong> li stanno cercando. Difficoltà 1 (Facile). Rischio Medio (2⚫). Soglia Critica 6.&quot;</em></p>
+</blockquote>
+<ol>
+<li><strong>Descrivi la scena</strong>.</li>
+<li><strong>Riempi il sacchetto</strong>:<ul>
+<li>2⚫ (Rischio Medio)</li>
+<li>1⚫ extra perché ci sono due collaboratori (oltre il primo)</li>
+<li>3⚪ (tratti del leader: <em>Forza Bruta</em>, <em>Coraggioso</em>, <em>Determinato</em>)</li>
+<li>2⚪ extra perché ci sono due collaboratori (<em>Robusto</em>, <em>Abituato alla lotta</em>)
+→ <strong>Sacchetto</strong>: ⚪⚪⚪⚪⚪⚫⚫⚫</li>
+</ul>
+</li>
+<li><strong>Il leader decide di estrarre 3 TOKEN</strong>: ⚪⚪⚫ → <strong>SUCCESSO PARZIALE</strong> ✅ (2⚪ ≥ Difficoltà 1; 1⚫ ≤ Soglia 6)</li>
+<li><strong>Il leader spende i TOKEN</strong>:<ul>
+<li>1⚪ → Superate la <strong>PROVA</strong> (pari alla Difficoltà).  </li>
+<li>1⚪ → <strong>Migliora la Scena</strong></li>
+<li>1⚫ → <strong>COMPLICAZIONE</strong></li>
+</ul>
+</li>
+</ol>
+<blockquote>
+<p><strong>Narratore</strong>: <em>“La porta si spalanca!
+Dietro la porta trovate dei barili, che potrebbero aiutarvi a ostruire il passaggio.
+Subite una complicazione: I mercenari sentono il rumore della porta, e corrono verso di voi.”</em></p>
+</blockquote>
+<hr>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Descrizione più dettagliata (intro) — <strong>DLC PvP</strong> · intro</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span>Combat <strong>estremamente raro</strong> (tono / linee guida) — <strong>DLC PvP</strong> · Combattimento</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span><strong>Combat / difesa</strong> — unificare opzioni del difensore (formattazione + chiarezza; ora su un’unica riga) — <strong>DLC PvP</strong> · Difesa e Riduzione del Danno</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span><strong>Prova Contrapposta</strong> — come si leggono i due esiti — <strong>DLC PvP</strong> · Prova Contrapposta</div>
+<div class="callout callout-todo"><span class="callout-label">Da fare</span><strong>Rientro in gioco</strong> dei personaggi (dopo 0 PV / uscita) — allineare a</div>
+
+        </section>
+    </article>
+  </main>
+</div>
+
+<script>
+(function(){
+  var sidebar = document.getElementById('sidebar');
+  var toggle = document.getElementById('toggle-menu');
+  var content = document.getElementById('content');
+
+  function setActive(id){
+    var links = sidebar.querySelectorAll('.vol-list a');
+    for(var i=0;i<links.length;i++){
+      if(links[i].getAttribute('href') === '#'+id){
+        links[i].classList.add('active');
+        var vol = links[i].closest('.vol');
+        if(vol) vol.classList.add('open');
+      } else {
+        links[i].classList.remove('active');
+      }
+    }
+  }
+
+  function onHash(){
+    var id = (location.hash||'').slice(1);
+    if(!id) return;
+    var el = document.getElementById(id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    setActive(id);
+  }
+
+  // Sidebar: collapse/expand volumes
+  sidebar.addEventListener('click', function(e){
+    var btn = e.target.closest('.vol > button');
+    if(btn){ btn.parentElement.classList.toggle('open'); return; }
+    var link = e.target.closest('.vol-list a');
+    if(link){
+      // close the mobile drawer after choosing a chapter
+      sidebar.classList.remove('open');
+    }
+  });
+
+  // Clicking a chapter link -> smooth scroll (default anchor jump is overridden)
+  sidebar.addEventListener('click', function(e){
+    var link = e.target.closest('.vol-list a');
+    if(!link) return;
+    e.preventDefault();
+    var id = link.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    history.replaceState(null,'','#'+id);
+    setActive(id);
+  });
+
+  toggle.addEventListener('click', function(){
+    sidebar.classList.toggle('open');
+  });
+
+  // Track active chapter while scrolling
+  var chapters = content.querySelectorAll('.chapter');
+  function chapterId(el){ return el.id; }
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.id;
+        history.replaceState(null,'','#'+id);
+        setActive(id);
+      }
+    });
+  }, {root: content, rootMargin:'0px 0px -75% 0px', threshold:0});
+
+  chapters.forEach(function(c){ observer.observe(c); });
+
+  // wiki/scroll anchors inside content
+  content.addEventListener('click', function(e){
+    var a = e.target.closest('a[href^="#"]');
+    if(!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(!el) return;
+    e.preventDefault();
+    el.scrollIntoView({behavior:'smooth', block:'start'});
+    history.replaceState(null,'','#'+id);
+    setActive(id);
+  });
+
+  if(location.hash) onHash();
+
+  // open the first volume by default
+  var firstVol = sidebar.querySelector('.vol');
+  if(firstVol) firstVol.classList.add('open');
+})();
+</script>
+</body>
+</html>

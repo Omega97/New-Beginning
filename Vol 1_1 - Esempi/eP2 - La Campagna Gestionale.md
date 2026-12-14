@@ -17,33 +17,35 @@ date: 2026-08-06
 
 ## Esempio di Slot Asset, Slot Tempo, e Punti Tesoro  - Tanaka, contadino di Shimanami
 
+> _Tanaka è un contadino di Shimanami che lavora la terra dall'alba al tramonto, portando avanti i suoi campi di riso e l'orto con costanza, praticità e un legame profondo con il ritmo delle stagioni. Quando non è tra i campi o con la sua famiglia, carica il carro e scende a Takamura per vendere il raccolto e trattare sul mercato, forte di un buon rapporto con il mercante Ōba._
 
-| Tratto                                             | Descrizione                                                                | Effetto                                                                                                                                     |
-| -------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Archetipo**: Contadino Instancabile              | *Lavora dall'alba al tramonto e non si tira indietro davanti alla fatica.* | +1⚪ quando entrano in gioco le tue doti da contadino                                                                                        |
-| **Abilità**: Parlantina da Mercato                 | *Sa contrattare senza farsi fregare.*                                      | +1⚪ quando contratti                                                                                                                        |
-| **Qualità**: Occhio per il Cielo                   | *Legge il tempo e le stagioni.*                                            | +1⚪ per le prove che richiedono saper prevedere la natura                                                                                   |
-| **Lezione**: "La terra restituisce ciò che le dai" | *Ha imparato che ogni raccolto è frutto di cura, non di fortuna.*          | Quando affronti una prova inerente al tuo orto, se hai estratto esattamente più di 1⚫️, rimettilo nel sacchetto, ed estrai ancora un token. |
+Tanaka può cominciare la campagna con **4 Punti Tesoro (🔹)**: una riserva discreta ma concreta per sostenere le colture, far salire di livello il terreno o ingaggiare braccianti nei momenti chiave dell'anno.
 
-| Slot Asset                        | Cosa rappresenta                                                                                                 | Tier |
-| --------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ---- |
-| 🌾 **Il Terreno**                 | *Un campo di riso con un piccolo orto. È la fonte principale della sua rendita.*                                 | I    |
-| 🏠 **La Casa**                    | *Casa di legno con un magazzino per le scorte.*                                                                  | I    |
-| 🐴 **Il Carro e il Cavallo**      | *Il mezzo con cui porta i raccolti a Takamura.*                                                                  | I    |
-| 🤝 **Il Favore del Mercante Ōba** | *Anni fa Tanaka lo aiutò in un momento difficile. Ōba gli riserva un posto buono al mercato e un prezzo onesto.* | I    |
+#### Scheda Personaggio
 
-| Slot Tempo                    | Descrizione                                               | Beneficio narrativo                                              |
-| ----------------------------- | --------------------------------------------------------- | ---------------------------------------------------------------- |
-| 🌾 **Lavorare nel Campo**     | *Semina, cura, raccolto: il lavoro quotidiano.*             | Conosce ogni zolla e sa quando la terra è pronta.                |
-| 👨‍👩‍👧 **La Famiglia**      | *Le serate, i lavori di casa, i figli.*                     | Un legame che gli dà forza, ma che lo rende vulnerabile.         |
-| 🐴 **Il Mercato di Takamura** | *I viaggi col carro per vendere e comprare, le trattative.* | Sente le voci dei mercanti e conosce i prezzi prima degli altri. |
+|**Tratto**|**Descrizione**|**Effetto**|
+|---|---|---|
+|**Archetipo**: Contadino Instancabile|_Lavora dall'alba al tramonto e non si tira indietro davanti alla fatica._|+1⚪ quando entrano in gioco le tue doti da contadino.|
+|**Abilità**: Parlantina da Mercato|_Sa contrattare senza farsi fregare._|+1⚪ quando contratti.|
+|**Qualità**: Occhio per il Cielo|_Legge il tempo e le stagioni._|+1⚪ per le prove che richiedono saper prevedere la natura.|
+|**Lezione**: "La terra restituisce ciò che le dai"|_Ha imparato che ogni raccolto è frutto di cura, non di fortuna._|Una volta per sessione, in una prova legata al tuo orto o ai campi, se estrai 2 o più ⚫ puoi rimetterne 1 nel sacchetto ed estrarre un altro token.|
 
-**Punti Tesoro**
+### Slot Asset
 
-Tanaka al momento ha 4 PT (🔹). Potrebbe decidere di spendere 3🔹 per espandere il proprio campo (Terreno I → II). 
+|**Slot Asset**|**Cosa rappresenta**|**Tier**|
+|---|---|---|
+|🌾 **Il Terreno**|_Un campo di riso con un piccolo orto: è la fonte principale della sua rendita._|I|
+|🏠 **La Casa**|_Casa di legno con un magazzino per le scorte._|I|
+|🐴 **Il Carro e il Cavallo**|_Il mezzo con cui porta i raccolti a Takamura._|I|
+|🤝 **Il Favore del Mercante Ōba**|_Anni fa Tanaka lo aiutò in un momento difficile. Ōba gli riserva un posto buono al mercato e un prezzo onesto._|I|
 
-Se uno slot asset si libera, potrebbe spendere 1🔹 per assumere dei braccianti che lo aiuteranno nel raccolto (+1⚪️ durante la prova). In autunno, infatti, c'è il raccolto. Un singolo evento decide la resa dei campi (1-3🔹). 
+### Slot Tempo
 
+|**Slot Tempo**|**Descrizione**|**Beneficio narrativo**|
+|---|---|---|
+|🌾 **Lavorare nel Campo**|_Semina, cura, raccolto: il lavoro quotidiano._|Conosce ogni zolla e sa quando la terra è pronta.|
+|👨‍👩‍👧 **La Famiglia**|_Le serate, i lavori di casa, i figli._|Un legame che gli dà forza, ma che lo rende vulnerabile.|
+|🐴 **Il Mercato di Takamura**|_I viaggi col carro per vendere e comprare, le trattative._|Sente le voci dei mercanti e conosce i prezzi prima degli altri.|
 
 ---
 

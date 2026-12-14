@@ -24,7 +24,7 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 **Esito narrativo:**
 
-> *Kaelen, il mercante di tè, ha successo nella prova e riesce a portare le sue scorte al sicuro. Ma un ⚫ speso crea una complicazione: la moglie si è infortunata correndo a salvarlo. Ora deve occuparsi di lei e della bottega. L'Evento si trasforma in una missione: trovare un guaritore per la moglie.*
+> *Tanaka, il mercante di tè, ha successo nella prova e riesce a portare le sue scorte al sicuro. Ma un ⚫ speso crea una complicazione: la moglie si è infortunata correndo a salvarlo. Ora deve occuparsi di lei e della bottega. L'Evento si trasforma in una missione: trovare un guaritore per la moglie.*
 
 ---
 
@@ -36,13 +36,13 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 1. **Il Narratore descrive l'Informazione**: "Il pescatore ti avverte che ci sono ancora prove tra le rovine o nei registri di Takeda, ma mettersi contro di lui è pericoloso." 
     
-2. **Il giocatore decide**: Kaelen decide di indagare di nascosto per incastrarlo davanti al Consiglio dei Mercanti. 
+2. **Il giocatore decide**: Tanaka decide di indagare di nascosto per incastrarlo davanti al Consiglio dei Mercanti. 
     
 3. **Prova**: Difficoltà 2 (Le prove più evidenti sono state nascoste); Rischio 2 (Muoversi tra i suoi uomini attira attenzioni). 
     
-4. **Esito**: Kaelen ottiene un successo parziale: trova una ricevuta compromettente, ma un ⚫ speso crea una complicazione — uno degli uomini di Takeda lo ha visto uscire dal magazzino. 
+4. **Esito**: Tanaka ottiene un successo parziale: trova una ricevuta compromettente, ma un ⚫ speso crea una complicazione — uno degli uomini di Takeda lo ha visto uscire dal magazzino. 
     
-5. **Conseguenza narrativa**: Kaelen ha un'arma per aiutare Hana, ma ora Takeda sa che qualcuno gli sta dando la caccia.
+5. **Conseguenza narrativa**: Tanaka ha un'arma per aiutare Hana, ma ora Takeda sa che qualcuno gli sta dando la caccia.
 
 ---
 
@@ -54,13 +54,13 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 1. **Il Narratore descrive l'Opportunità**: "Il banditore apre le offerte per la pergamena; tra la folla noti anche Saori, un'erudita del tempio di Takamura, pronta a rilanciare."
     
-2. **Il giocatore decide**: Kaelen usa i suoi contatti per stimare l'autenticità del sigillo e decide di fare un'offerta.
+2. **Il giocatore decide**: Tanaka usa i suoi contatti per stimare l'autenticità del sigillo e decide di fare un'offerta.
     
 3. **Prova**: Difficoltà 2 (La concorrenza è agguerrita); Rischio 2 (Rischio di strapagare un falso o attirare rivali).
     
-4. **Esito**: Kaelen ha successo usando i ⚪ avanzati per superare le offerte avversarie, ma un ⚫ speso crea una complicazione: Saori non prende bene la sconfitta e inizia a indagare sui suoi affari.
+4. **Esito**: Tanaka ha successo usando i ⚪ avanzati per superare le offerte avversarie, ma un ⚫ speso crea una complicazione: Saori non prende bene la sconfitta e inizia a indagare sui suoi affari.
     
-5. **Ricompensa**: Kaelen ottiene la pergamena e sblocca una nuova pista per una futura spedizione.
+5. **Ricompensa**: Tanaka ottiene la pergamena e sblocca una nuova pista per una futura spedizione.
 
 ---
 
@@ -102,11 +102,11 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 1. **Il Narratore descrive l'Incontro**: "Il venerabile ti nota. Ti sorride, e ti chiede se hai del buon sake."
     
-2. **Il giocatore decide**: Kaelen decide di offrirgli una bottiglia del suo tè più pregiato, sperando di fare colpo.
+2. **Il giocatore decide**: Tanaka decide di offrirgli una bottiglia del suo tè più pregiato, sperando di fare colpo.
     
 3. **Prova**: Difficoltà 2 (Deve essere davvero persuasivo); Rischio 2 (Il venerabile potrebbe offendersi se il tè non è all'altezza).
     
-4. **Esito**: Kaelen ha successo. Il venerabile è colpito e gli rivela che il tempio ha bisogno di aiuto per un restauro. Kaelen ottiene un nuovo contatto influente.
+4. **Esito**: Tanaka ha successo. Il venerabile è colpito e gli rivela che il tempio ha bisogno di aiuto per un restauro. Tanaka ottiene un nuovo contatto influente.
 
 ---
 
@@ -131,12 +131,12 @@ Il **Sistema di Eventi** è particolarmente utile in campagne gestionali (Vol 2)
 
 **Esempio di Time-skip con Eventi:**
 
-> *Il Narratore dichiara un Time-skip di sei mesi. Prepara tre Eventi per Kaelen:*
+> *Il Narratore dichiara un Time-skip di sei mesi. Prepara tre Eventi per Tanaka:*
 > - *📦 Opportunità: Un nuovo cliente offre un contratto per una fornitura di tè.*
 > - *❓ Imprevisto: Un contrabbandiere cerca di rubare il tuo carico.*
 > - *🫂 Incontro: Incontri un vecchio amico che ti rivela un segreto sul commercio del tè.*
 >
-> *Kaelen affronta gli Eventi in ordine, con prove separate. L'esito determina come sono andati i sei mesi: forse ha guadagnato soldi, ma ha perso un carico prezioso. La sua storia avanza, e la prossima sessione inizia con nuove sfide.*
+> *Tanaka affronta gli Eventi in ordine, con prove separate. L'esito determina come sono andati i sei mesi: forse ha guadagnato soldi, ma ha perso un carico prezioso. La sua storia avanza, e la prossima sessione inizia con nuove sfide.*
 
 ---
 

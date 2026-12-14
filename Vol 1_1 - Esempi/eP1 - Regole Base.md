@@ -8,6 +8,47 @@ date: 2026-08-06
 
 ---
 
+### Scheda Personaggio
+
+
+### Musashi - L'Avventuriero Solitario
+
+
+#### Descrizione del personaggio
+
+> _Musashi vive isolato tra i boschi di Umihana, in una baita costruita con le proprie mani, ma il suo sguardo è già rivolto al largo: sogna di diventare un "signore dei mari" con una ciurma tutta sua. Nel frattempo si arrangia esplorando i dintorni, rubacchiando ciò che gli fa comodo e alternando la pesca notturna alle vendite del mattino al mercato di Umihana._
+
+Può partire con **3 Punti Tesoro (🔹)** a inizio campagna: una scorta contenuta ma concreta, adatta a chi vive di pesca, boschi e piccoli colpi, utile per procurarsi attrezzatura migliore, compensare una notte sfortunata o iniziare a farsi un nome tra chi frequenta la costa.
+
+#### Scheda
+
+|**Tratto**|**Descrizione**|**Effetto**|
+|---|---|---|
+|**Archetipo**: Aspirante Signore dei Mari|_Ha il sale nelle vene e l'ambizione di guidare un giorno una propria ciurma sul mare._|+1⚪ quando affronti prove legate al mare, alle imbarcazioni, all'esplorazione o all'affermarti come capo.|
+|**Qualità**: Lupo Solitario dei Boschi|_Abituato all'isolamento e all'autosufficienza, non ha paura di cavarsela da solo._|+1⚪ quando agisci in solitaria, ti orienti tra boschi e coste o affronti situazioni ostili senza appoggi.|
+|**Abilità**: Dita Leggere e Fiuto|_Sa cogliere l'attimo per sfilare ciò che serve o scovare passaggi e occasioni nascoste._|+1⚪ quando rubacchi, ti muovi senza farti notare o perlustri un luogo in cerca di risorse o vie d'uscita.|
+|**Abilità**: Pescatore Notturno e Mercante del Mattino|_Conosce i ritmi della pesca notturna e sa piazzare il pescato fresco al mercato prima che cali l'interesse._|+1⚪ nella pesca, nella gestione del pescato e nelle vendite al mercato di Umihana.|
+
+#### Slot Asset
+
+|**Slot Asset**|**Cosa rappresenta**|**Tier**|
+|---|---|---|
+|🪵 **La Baita nei Boschi di Umihana**|_Il rifugio costruito da lui stesso tra gli alberi, dove ripara l'attrezzatura e tiene al sicuro il bottino._|I|
+|🎣 **Attrezzatura da Pesca e Piccola Barca**|_Reti, fiocine, lenze e un'imbarcazione essenziale per uscire di notte lungo la costa._|I|
+|🐟 **Banco e Giretti al Mercato**|_La routine mattutina tra le bancarelle di Umihana per vendere il pesce e raccogliere voci di mare._|I|
+
+#### Esempi di Slot Tempo
+
+| **Slot Tempo**                              | **Descrizione**                                                                                       | **Beneficio narrativo**                                                                |
+| ------------------------------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
+| 🌊 **Pesca Notturna e Mercato del Mattino** | _Uscire in acqua col buio e scendere a Umihana alle prime luci per smerciare il pescato._             | Conosce correnti notturne, banchi di pesce e acquirenti abituali del mercato.          |
+| 🌲 **Esplorazioni e Colpi nei Dintorni**    | _Battere i boschi e i margini della città per esplorare, raccogliere risorse e rubacchiare qua e là._ | Individua sentieri nascosti, angoli poco sorvegliati e piccole occasioni da arraffare. |
+| 🐙 **Le Ciurme di Umihana**                 | *Socializzare con le ciurme solitarie, che evitano le gilde.*                                         | Gli darà una marcia in più se deciderà di unirsi a una di esse.                        |
+
+#nota Per altri esempi, consulta il volume 3: [[Shimanami - Un'Avventura nel Giappone Feudale]]
+
+---
+
 ## Archetipi 👑
 
 *Il Guerriero Errante*

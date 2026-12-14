@@ -39,15 +39,19 @@ date: 2026-08-06
 
 Userai i **TRATTI** del tuo personaggio per superare le prove. Assicurati di descrivere in dettaglio in quali contesti questi entrano in gioco, perché ciascun tratto _favorevole_ aggiungerà 1⚪️ nel sacchetto, che ti darà una migliore probabilità di superare la prova!
 
-I tratti si dividono in tre tipi:
+I tratti si dividono in quattro tipi:
 
 - **Archetipo**: questo tratto unico rappresenta la tua identità; ti descrive in una sola parola.
     
 - **Qualità**: come ti descriverebbero gli altri? Di solito sono i tratti con cui inizi l'avventura.
     
 - **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’**Abilità**.
+    
+- **Lezione**: uno speciale tipo di tratto, che ottieni a seguito di prove cruciali. Oltre al solito 1⚪️, una **Lezione** ti da anche un effetto unico che puoi usare una volta per sessione (vedi ***P3 - Evoluzione del Personaggio***). 
 
 **Nota**: occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
+
+**Nota**: i tratti possono anche cambiare, e salire di livello (vedi P3 - Evoluzione del Personaggio). Il numero di tratti che hai (archetipo e lezioni incluse), pesati per il loro livello, va a definire il tuo **Livello del Personaggio**.
 
 | Fase                            | Cosa fanno Giocatore e Narratore                                                                                                              |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -279,8 +283,7 @@ Regole:
 
 ### Sventure ⚫️
 
-Hai deciso di spendere uno o più ⚫ estratti durante una **PROVA** per farti infliggere una **SVENTURA** dal **NARRATORE**. 
-Le sventure funzionano un po' come delle abilità negative; entrano in gioco quando una **PROVA** le riguarda.
+Hai deciso di spendere uno o più ⚫ estratti durante una **PROVA** per farti infliggere una **SVENTURA** dal **NARRATORE**. Le sventure funzionano un po' come delle abilità negative; entrano in gioco quando una **PROVA** le riguarda, ma non sono dei veri e propri tratti.
 
 Segui i seguenti passaggi:
 

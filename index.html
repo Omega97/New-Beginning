@@ -110,6 +110,22 @@ body{
   color:var(--accent);
   font-variant-numeric:tabular-nums;
 }
+.settings-check{margin-top:12px;align-items:center}
+.settings-check input[type="checkbox"]{
+  width:16px;height:16px;
+  accent-color:var(--accent);
+  cursor:pointer;
+  flex:0 0 auto;
+}
+.settings-check label{
+  display:inline;
+  margin:0;
+  font-weight:500;
+  cursor:pointer;
+}
+
+/* Alone scuro al testo del manuale (attivato da body.halo) */
+body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 .vol{margin-top:16px}
 .vol > button{
   width:100%;
@@ -319,6 +335,10 @@ body{
       <div class="settings-row">
         <input id="bg-dark-slider" type="range" min="0" max="100" value="70">
         <span id="bg-dark-value">70%</span>
+      </div>
+      <div class="settings-row settings-check">
+        <input id="text-halo-toggle" type="checkbox" checked>
+        <label for="text-halo-toggle">Contorno scuro al testo</label>
       </div>
     </div>
     <div id="menu">
@@ -2884,6 +2904,7 @@ var BG_IMAGES = ["assets/0.jpg","assets/1.jpg","assets/2.jpg","assets/3.jpg","as
   var settingsPanel = document.getElementById('settings');
   var darkSlider = document.getElementById('bg-dark-slider');
   var darkValue = document.getElementById('bg-dark-value');
+  var haloToggle = document.getElementById('text-halo-toggle');
   var currentChapter = null;
 
   // --- Oscuramento sfondo (persistito) ---
@@ -2903,6 +2924,24 @@ var BG_IMAGES = ["assets/0.jpg","assets/1.jpg","assets/2.jpg","assets/3.jpg","as
       var v = parseInt(darkSlider.value, 10);
       applyDark(v);
       localStorage.setItem(DARK_KEY, String(v));
+    });
+  }
+
+  // --- Contorno scuro al testo (persistito, default ON) ---
+  var HALO_KEY = 'nb-text-halo';
+  function applyHalo(on){
+    document.body.classList.toggle('halo', on);
+  }
+  function loadHalo(){
+    var saved = localStorage.getItem(HALO_KEY);
+    var on = saved === null ? true : saved === '1';
+    if(haloToggle) haloToggle.checked = on;
+    applyHalo(on);
+  }
+  if(haloToggle){
+    haloToggle.addEventListener('change', function(){
+      applyHalo(haloToggle.checked);
+      localStorage.setItem(HALO_KEY, haloToggle.checked ? '1' : '0');
     });
   }
 
@@ -2994,6 +3033,7 @@ var BG_IMAGES = ["assets/0.jpg","assets/1.jpg","assets/2.jpg","assets/3.jpg","as
   });
 
   loadDark();
+  loadHalo();
 
   // Track active chapter while scrolling
   var chapters = content.querySelectorAll('.chapter');

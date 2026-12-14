@@ -3,7 +3,7 @@ tags: [core, regole]
 date: 2026-11-15
 ---
 
-## NEW BEGINNING — REGOLE BASE
+## NEW BEGINNING — Le Regole a Colpo d'Occhio
 
 **I TRATTI** definiscono il personaggio. Ogni tratto rilevante aggiunge **1⚪** al sacchetto. Alcuni tratti, in certe situazioni, aggiungono **1⚫**.
 

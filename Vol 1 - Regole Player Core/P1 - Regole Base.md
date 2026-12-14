@@ -10,7 +10,7 @@ date: 2026-08-06
 
 > Con soli due colori – ⚪ bianchi e ⚫ neri – ogni estrazione decide il destino dei personaggi: crescita, rovina o trasformazione. Non esistono vittorie o sconfitte definitive; c’è soltanto l’esito delle tue azioni, accettato e condiviso da tutti al tavolo. Questo rende le **emozioni e le relazioni** il vero motore della storia.
 
-#nota *a piè pagina su Not the End*
+#nota *a piè pagina aggiungere reference a NtE?*
 
 ---
 

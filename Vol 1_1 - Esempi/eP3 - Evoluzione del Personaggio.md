@@ -1,6 +1,6 @@
 ---
 tags: [esempi]
-date: 2026-08-06
+date: 2026-11-17
 ---
 # Esempi
 
@@ -71,7 +71,7 @@ date: 2026-08-06
 
 ---
 
-## Abilità Speciali - Le Lezioni 📚
+## Le Lezioni 📚
 
 La **LEZIONE** è un effetto applicabile in una **PROVA** inerente alla **PROVA CRUCIALE** dalla quale ha avuto origine. Cerca di bilanciare la lezione in modo che non sia applicabile troppo facilmente.
 
@@ -97,7 +97,7 @@ La **LEZIONE** è un effetto applicabile in una **PROVA** inerente alla **PROVA 
 
 | LEZIONE                 | Flavor                                                                       | Effetto                                                                                                                                             |
 | ----------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| La Super-luna<br>🎒<br> | *"Durante una notte di luna piena..."*                                       | AGGIUNGI 2⚪️ nel sacchetto.                                                                                                                         |
+| La Super-luna<br>🎒<br> | *"Solo durante una notte di luna piena..."*                                  | AGGIUNGI 2⚪️ nel sacchetto.                                                                                                                         |
 | Dream Team<br>🎒<br>    | *"Hai imparato che il vero tesoro sono gli amici... o qualcosa del genere."* | AGGIUNGI 1⚪️ nel sacchetto (oltre a quello/i che hai già aggiunto).                                                                                 |
 | Ordine<br>🎒            | *"Ti piace la routine, e tenere tutto ben in ordine."*                       | Prima di estrarre, RIMUOVI 2 ⚪️ e 1 ⚫️ dal sacchetto.                                                                                               |
 | Dividi et Impera<br>✋   | *"La tua ambizione è conquistare e controllare."*                            | Dopo aver estratto, puoi scegliere di scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma dovrai spendere anche i ⚫️ che avevi estratto. |

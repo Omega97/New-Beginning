@@ -1,6 +1,6 @@
 ---
 tags: [core]
-date: 2026-08-18
+date: 2026-12-14
 ---
 # Consigli per il Narratore
 

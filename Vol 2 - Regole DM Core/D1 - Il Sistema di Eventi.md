@@ -1,9 +1,7 @@
 ---
 tags: [core, regole]
-date: 2026-08-18
+date: 2026-12-14
 ---
-#nota nel Vol 2 parliamo al Narratore in seconda persona (diamo del *tu*)
-
 # Sistema di Eventi
 
 > *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il Narratore dà respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
@@ -85,6 +83,8 @@ Quando un Evento viene proposto, il giocatore decide come reagire. Il **NARRATOR
 | **2. Decisione**                | Descrivi come vuoi affrontare la prova.                                                                                                                                                                                                 |
 | **4. Estrazione e Spesa**       | Si costruisce il sacchetto (max 6⚪ / 6⚫). Decidi quanti token estrarre (estraili tutti assieme).                                                                                                                                        |
 | **5. Esito e Aggiornamento**    | Verifica l'esito della prova; spendi i ⚪ necessari per superare la prova. Scegli in che modo spendere gli altri token (collocare su un tratto, complicazione, sventura...), e fatti raccontare dal Narratore come si conclude la prova. |
+
+#nota nel Vol 2 parliamo al Narratore in seconda persona (diamo del *tu*)
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 tags: [DLC]
-date: 2026-08-06
+date: 2026-11-17
 ---
 # DLC PvP
 

@@ -1,6 +1,6 @@
 ---
 tags: [esempi]
-date: 2026-11-15
+date: 2026-12-14
 ---
 # Esempi sul Sistema di Tier
 

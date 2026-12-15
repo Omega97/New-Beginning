@@ -1,9 +1,8 @@
 ---
 tags: [core, regole]
-date: 2026-11-15
+date: 2026-12-14
 ---
-
-## NEW BEGINNING — Le Regole a Colpo d'Occhio
+# NEW BEGINNING — Le Regole a Colpo d'Occhio
 
 > In *New Beginning*, i tratti (come archetipo abilità, qualità, e lezioni) definiscono il personaggio. Quando affronti le prove che il narratore ti pone davanti, ogni tratto rilevante aggiunge **1⚪** al sacchetto. Il narratore aggiunge **⚫** pari al rischio della prova. Estrarre ⚪ aumenterà il tuo livello di successo, mentre  estrarre ⚫ porterà sventure e complicazioni. Non ci sono schemi e tabelle; sta a te e al narratore descrivere come si svolge l'avventura! 
 

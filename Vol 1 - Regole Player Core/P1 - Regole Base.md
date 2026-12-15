@@ -1,6 +1,6 @@
 ---
 tags: [core, regole]
-date: 2026-08-06
+date: 2026-12-14
 ---
 # New Beginning
 
@@ -28,7 +28,7 @@ date: 2026-08-06
 	  
 	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio possono essercene poche o nessuna; arrivano soprattutto con l’esperienza e, se usi il le **Prove Cruciali** (vedi `P3 - Evoluzione del Personaggio`).
 
-> **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi vol. 3 - Evoluzione del personaggio.
+> **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi ***Evoluzione del personaggio: Abilità Speciali - Le Lezioni***.
 
 ---
 

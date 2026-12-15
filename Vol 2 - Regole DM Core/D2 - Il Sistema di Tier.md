@@ -1,6 +1,6 @@
 ---
 tags: [core, regole]
-date: 2026-08-18
+date: 2026-12-14
 ---
 #todo P2 - La Campagna Gestionale
 

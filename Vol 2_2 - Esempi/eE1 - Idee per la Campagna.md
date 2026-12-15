@@ -1,6 +1,6 @@
 ---
 tags: [esempi]
-date: 2026-08-18
+date: 2026-12-14
 ---
 # **Idee per la mia Campagna**
 
@@ -75,8 +75,7 @@ date: 2026-08-18
 ## Pirati Spaziali
 
 #todo nave di pirati in un mondo fantascientifico (la crew decide)
-#todo tesori = racimolare roba
-#todo consumabili randomici??
+#todo mappe, tesori da scoprire
 
 ---
 

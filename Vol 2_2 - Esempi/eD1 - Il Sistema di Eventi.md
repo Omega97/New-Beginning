@@ -1,6 +1,6 @@
 ---
 tags: [esempi]
-date: 2026-08-18
+date: 2026-12-14
 ---
 # Esempi di Eventi
 

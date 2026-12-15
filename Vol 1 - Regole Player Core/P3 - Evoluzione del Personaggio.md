@@ -1,6 +1,8 @@
 ---
-tags: [core, regole]
-date: 2026-08-06
+tags:
+  - core
+  - regole
+date: 2026-12-15
 ---
 # Evoluzione del Personaggio
 
@@ -14,14 +16,16 @@ Questo volume è dedicato alla **crescita autentica** del tuo eroe. Non una cres
 
 > *La prova cruciale è un evento speciale che causa una crescita interiore del personaggio. In questo capitolo vedremo come arricchire il personaggio con abilità speciali e nuovi tratti.*
 
-Dichiari di star affrontando una **PROVA CRUCIALE** quando la consideri determinante per lo sviluppo dell’**EROE** (in qualsiasi momento **prima di ESTRARRE**). Poi affronti la **PROVA** con le regole normali (Vol 1).
+Dichiari di star affrontando una **PROVA CRUCIALE** quando la consideri determinante per lo sviluppo dell’**EROE** (in qualsiasi momento **prima di ESTRARRE**). Poi affronti la **PROVA** con le regole normali (vedi *Regole Base*).
 
 ### Se hai **SUCCESSO**
 
 Scegli **una** delle seguenti opzioni (in collaborazione con il **NARRATORE**):
 
 - **MIGLIORARE UN TRATTO** usato nella prova (es. da “Persuasivo” a “Persuasivo II” → quel tratto dà **+2⚪** invece di 1; vedi sotto);
+    
 - **AGGIUNGERE UN NUOVO TRATTO** coerente con l’esperienza (spesso un’**Abilità**: “cosa ho imparato”);
+    
 - imparare una **LEZIONE** legata al contesto della prova.
 
 ### Se hai **FALLITO**
@@ -29,7 +33,9 @@ Scegli **una** delle seguenti opzioni (in collaborazione con il **NARRATORE**):
 A **discrezione del Narratore**, la sconfitta può segnarti in uno o più di questi modi:
 
 - **cambiare** un tratto (evolverlo, piegarlo all’esperienza — es. *Fiducioso* → *Cauto con gli Stranieri*);
+    
 - aggiungere una **SVENTURA** significativa (spesso spendendo almeno 1⚫ estratto, se ne hai);
+    
 - **qualche volta** aggiungere comunque un **nuovo tratto** nato dal fallimento (es. diffidenza, cicatrice, lezione amara).
 
 📌 **NOTA:** Il narratore decide se una prova è davvero cruciale anche in base alla lunghezza della campagna; mirate a un numero approssimativo di prove di questo tipo. Puoi usare ciascuna **Lezione** al più una volta per sessione.
@@ -42,11 +48,39 @@ A **discrezione del Narratore**, la sconfitta può segnarti in uno o più di que
 
 Quando affronti una **Prova Cruciale**, il tuo personaggio ha l’opportunità di imparare una **Lezione**, una competenza o un’intuizione che riflette l’esperienza vissuta. Le Lezioni non sono semplici abilità: sono frammenti della tua storia, momenti che definiscono chi sei e come affronti il mondo. Ogni Lezione è unica e si applica in contesti specifici, dando un vantaggio narrativo o meccanico.
 
-**Come funziona una Lezione?**
+#### Come funziona una Lezione?
 
 1. Dopo una **PROVA CRUCIALE**, scegli una **Lezione** coerente con l’esito e il contesto della **PROVA**, in collaborazione con il **NARRATORE**.
 2. Annota la **Lezione** sulla tua scheda, con un nome evocativo e un effetto specifico. Puoi usarla una volta per sessione in una **PROVA**, legata al suo contesto.
 3. Se hai fallito la **PROVA**, la **Lezione** dovrebbe riflettere il peso di quel fallimento, offrendo un vantaggio ma con un’ombra di sacrificio o complessità.
+
+#### Costruire una Nuova Lezione
+
+Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta dei Token durante la prova. 
+
+1. Un **Trigger**; quando si attiva? 
+	- _a scelta prima di estrarre_, 
+	- _in base all'estrazione_ (numeri/colori pescati o soglia),
+	- _in base all'esito_ (successo, parziale, fallimento)
+    
+2. **Movimento token** (`da → a`) 
+    - **Sacchetto**,
+    - **Estratti**, 
+    - **Scartati**, 
+    - **Collocati** (*su un tratto che hai usato durante la prova*)
+    
+3. **Bersaglio**: 
+	- Colore: ⚪ / ⚫ / _qualsiasi_,
+	- Quantità: _1_, _tutti_, _un numero a scelta_
+    
+4. **Cambio di fase**: 
+    - Estrai di nuovo, 
+    - Salta la spesa
+    
+5. **Effetto secondario sul mondo / scena** (opzionale)
+    - *Nessun effetto*
+    - Salta l'uscita di scena
+    - *Altro...*
 
 > **📌 NOTA**: Collabora con il narratore per creare lezioni che arricchiscano la narrazione, facendo attenzione di **evitare effetti che garantiscono un successo**. Una Lezione nata da un fallimento potrebbe avere un costo (es. un ⚫ extra), mentre una da un successo dovrebbe esaltare il tuo eroe. Usa le Lezioni per dare profondità al tuo personaggio, non solo per vincere.
 
@@ -80,6 +114,8 @@ Il Narratore ha il compito di guidare questo processo con saggezza:
 - **Frequenza**: Non concedere troppi nuovi tratti in poco tempo. Una buona cadenza è 1 nuovo tratto ogni certo numero di Prove Cruciali o Time-skip.
     
 - **Crescita organica**: Incoraggia i giocatori a collegare il nuovo tratto al loro Archetipo o alle Lezioni già acquisite.
+
+#todo spostare in Consigli per il Narratore?
 
 ---
 

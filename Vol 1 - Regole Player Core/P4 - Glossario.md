@@ -1,6 +1,7 @@
 ---
-tags: [glossario]
-date: 2026-08-06
+tags:
+  - glossario
+date: 2026-12-15
 ---
 # Glossario
 
@@ -39,6 +40,19 @@ date: 2026-08-06
 - **Tratto**: Una caratteristica del personaggio (**Archetipo**, **Qualità** o **Abilità**) che aggiunge 1⚪ (e talvolta 1⚫) al sacchetto quando usata in una **Prova**. Può essere migliorata o guadagnata tramite **Prove Cruciali**.
 
 - **Uscita di Scena**: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i **⚫ estratti** superano la **Soglia Critica** (es. cattura, svenimento). L’eroe rientra nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo.
+
+---
+
+#### Muovere i Token
+
+Poiché ci sono ben 12 modi di spostare i Token durante una prova, ti proponiamo la seguente tabellina per definire in modo inequivocabile la nomenclatura dei movimenti per quando creai una nuova Lezione.
+
+| **Da \ A**    | **Sacchetto** | **Estratti** | **Bruciati** | **Collocati** |
+| ------------- | ------------- | ------------ | ------------ | ------------- |
+| **Sacchetto** | —             | Estrarre     | Scartare     | Predisporre   |
+| **Estratti**  | Rimescolare   | —            | Bruciare     | Collocare     |
+| **Bruciati**  | Recuperare    | Riprendere   | —            | Incastonare   |
+| **Collocati** | Liberare      | Riscuotere   | Consumare    | —             |
 
 ---
 

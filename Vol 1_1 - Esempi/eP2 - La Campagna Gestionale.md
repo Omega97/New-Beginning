@@ -1,9 +1,7 @@
 ---
 tags: [esempi]
-date: 2026-08-06
+date: 2026-12-14
 ---
-#todo cambiare esempi in base alle nuove regole
-
 # Esempi
 
 
@@ -23,12 +21,13 @@ Tanaka può cominciare la campagna con **4 Punti Tesoro (🔹)**: una riserva di
 
 #### Scheda Personaggio
 
-|**Tratto**|**Descrizione**|**Effetto**|
-|---|---|---|
-|**Archetipo**: Contadino Instancabile|_Lavora dall'alba al tramonto e non si tira indietro davanti alla fatica._|+1⚪ quando entrano in gioco le tue doti da contadino.|
-|**Abilità**: Parlantina da Mercato|_Sa contrattare senza farsi fregare._|+1⚪ quando contratti.|
-|**Qualità**: Occhio per il Cielo|_Legge il tempo e le stagioni._|+1⚪ per le prove che richiedono saper prevedere la natura.|
-|**Lezione**: "La terra restituisce ciò che le dai"|_Ha imparato che ogni raccolto è frutto di cura, non di fortuna._|Una volta per sessione, in una prova legata al tuo orto o ai campi, se estrai 2 o più ⚫ puoi rimetterne 1 nel sacchetto ed estrarre un altro token.|
+| **Tratto**                                         | **Descrizione**                                                                                                                         | **Effetto**                                                                                                                                         |
+| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Archetipo**: Contadino Instancabile              | _Lavora dall'alba al tramonto e non si tira indietro davanti alla fatica._                                                              | +1⚪ quando entrano in gioco le tue doti da contadino.                                                                                               |
+| **Qualità**: Occhio per il Cielo                   | _Legge il tempo e le stagioni._                                                                                                         | +1⚪ per le prove che richiedono saper prevedere la natura.                                                                                          |
+| **Abilità**: Parlantina da Mercato                 | _Sa contrattare senza farsi fregare._                                                                                                   | +1⚪ quando contratti.                                                                                                                               |
+| **Abilità**: Lavorazione del Legno                 | *Sa piallare, intagliare e assemblare manufatti in legno, prima per le necessità dei campi e poi per piccoli incarichi su commissione.* | **+1⚪** quando costruisce, ripara o rifinisce oggetti in legno.                                                                                     |
+| **Lezione**: "La terra restituisce ciò che le dai" | _Ha imparato che ogni raccolto è frutto di cura, non di fortuna._                                                                       | Una volta per sessione, in una prova legata al tuo orto o ai campi, se estrai 2 o più ⚫ puoi rimetterne 1 nel sacchetto ed estrarre un altro token. |
 
 ### Slot Asset
 
@@ -41,11 +40,58 @@ Tanaka può cominciare la campagna con **4 Punti Tesoro (🔹)**: una riserva di
 
 ### Slot Tempo
 
-|**Slot Tempo**|**Descrizione**|**Beneficio narrativo**|
+| **Slot Tempo**                  | **Descrizione**                                                                                                                                | **Beneficio narrativo**                                          |
+| ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| 🌾 **Lavorare nel Campo**       | _Semina, cura, raccolto: il lavoro quotidiano._                                                                                                | Conosce ogni zolla e sa quando la terra è pronta.                |
+| 👨‍👩‍👧 **La Famiglia**        | _Le serate, i lavori di casa, i figli._                                                                                                        | Un legame che gli dà forza, ma che lo rende vulnerabile.         |
+| 🐴 **Il Mercato di Takamura**   | _I viaggi col carro per vendere e comprare, le trattative._                                                                                    | Sente le voci dei mercanti e conosce i prezzi prima degli altri. |
+| 🪵Bottega del Legno nei Ritagli | *Le ore strappate tra una giornata nei campi e un viaggio al **Mercato di Takamura**, dedicate a pialla, scalpelli e piccole commesse locali.* | La gente pensa a te quando serve una mano.                       |
+
+---
+
+### Come Decido la rendita degli Asset?
+
+> _All'inizio, la falegnameria era solo una necessitò: aggiustare un manico di zappa, rifare una staccionata, intagliare qualcosa per casa. Poi i vicini hanno iniziato a chiedergli taglieri, cassette e sgabelli. Oggi, quel passatempo è diventato un piccolo giro d'affari._
+
+Quando un personaggio avvia o consolida un'attività collegata a un **Asset** o a uno **Slot Tempo**, la rendita base a sessione non è fissa a tavolino: si stabilisce con una **Prova** dedicata (spesso una **Prova Cruciale** o una prova di avviamento concordata col Narratore) e si riapre solo quando cambia la scala dell'attività (es. nuovo livello dell'Asset, cambio di epoca o svolta narrativa).
+
+> **Giocatore (Tanaka)**: _"Finora ho lavorato il legno solo per il campo e per casa, ma al **Mercato di Takamura** la gente chiede cassette robuste, taglieri e piccoli arredi. Voglio provare a farne una rendita regolare a ogni sessione: se va bene, ci guadagno qualche PT costante."_
+> 
+> **Narratore**: _"Ci sta. Non è ancora una grande bottega, ma un piccolo giro avviato bene può rendere fino a 3 PT a sessione. Facciamo una prova con **Difficoltà 2** (servono almeno 2⚪ per avviare una rendita solida), **Rischio Medio (2⚫)** per il tempo sottratto ai campi e le incertezze delle prime commesse, e **Soglia Critica 5**."_
+
+1. **Descrivi**: _"Porto al mercato qualche oggetto fatto con cura—cassettiere da dispensa, taglieri e manici di ricambio—e parlo con chi passa tra uno scarico di grano e l'altro per capire chi compra davvero."_
+    
+2. **Costruzione del sacchetto**:
+    
+    - **2⚫** dal _Rischio Medio_
+        
+    - **2⚪** dai Tratti in gioco: _Contadino Instancabile_ (+1⚪ per la tenacia nel portare avanti il doppio impegno) e Abilità _Lavorazione del Legno_ (+1⚪ per la qualità dei manufatti)
+        
+    - **Sacchetto iniziale**: `⚪⚪⚫⚫`
+        
+3. **Scegli quanti token estrarre & Estrai**: Tanaka decide di estrarre **3 token** per non esporsi troppo: estrae **`⚪⚪⚫`**.
+    
+4. **Verifica dell'esito**: **2⚪** raggiunge la **Difficoltà 2** → **SUCCESSO PARZIALE**, con **1⚫** da gestire.
+    
+5. **Spesa dei token**:
+    
+    - **2⚪** → la prova è superata: Tanaka avvia la rendita del legno.
+        
+    - **1⚫** → **Complicazione**: i primi clienti vogliono prezzi bassi o consegne puntuali anche quando c'è da arare.
+        
+
+A seconda del grado di successo ottenuto nella prova di avvio, il Narratore fissa la **rendita base a sessione** per quell'attività (finché non intervengono miglioramenti, Sventure o cambi di scala):
+
+|**Esito della prova**|**Rendita a sessione**|**Cosa succede nella storia**|
 |---|---|---|
-|🌾 **Lavorare nel Campo**|_Semina, cura, raccolto: il lavoro quotidiano._|Conosce ogni zolla e sa quando la terra è pronta.|
-|👨‍👩‍👧 **La Famiglia**|_Le serate, i lavori di casa, i figli._|Un legame che gli dà forza, ma che lo rende vulnerabile.|
-|🐴 **Il Mercato di Takamura**|_I viaggi col carro per vendere e comprare, le trattative._|Sente le voci dei mercanti e conosce i prezzi prima degli altri.|
+|**Fallimento totale**|**0 PT**|Il passatempo resta solo un hobby: niente incassi regolari, solo qualche favore o oggetto fatto per sé.|
+|**Fallimento parziale**|**1 PT**|Qualche spicciolo qua e là al mercato, ma le spese di materiale o il tempo perso mangiano quasi tutto.|
+|**Successo parziale** _(esito di Tanaka)_|**2 PT**|Piccole vendite ben avviate a Takamura: una rendita discreta e costante, ma con qualche vincolo o richiesta impegnativa.|
+|**Successo totale**|**3 PT**|Ottima accoglienza e clienti affezionati: la piccola manifattura rende al massimo della sua scala attuale.|
+
+> **Narratore**: _"Con 2⚪ e un ⚫, Tanaka ottiene una rendita base di **2 PT a sessione** dalla lavorazione del legno—ma il prezzo della complicazione è che i compratori al mercato di Takamura si aspettano già il prossimo lotto pronto, anche se il campo chiede attenzione."_
+
+#todo decidere se va bene
 
 ---
 
@@ -62,3 +108,5 @@ Anche a sessione del secondo gruppo comincia con un *time-skip* e un *recap* del
 Alla fine del giro di sessioni, tutti i giocatori si trovano nello stesso momento in-game, e le *timeline* devono essere sincronizzate.
 
 ---
+
+#todo cambiare esempi in base alle nuove regole

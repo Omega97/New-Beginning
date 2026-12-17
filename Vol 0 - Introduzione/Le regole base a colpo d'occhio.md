@@ -2,7 +2,7 @@
 tags: [core, regole]
 date: 2026-12-14
 ---
-# NEW BEGINNING — Le Regole a Colpo d'Occhio
+# New Beginning — Le Regole a Colpo d'Occhio
 
 > In *New Beginning*, i tratti (come archetipo abilità, qualità, e lezioni) definiscono il personaggio. Quando affronti le prove che il narratore ti pone davanti, ogni tratto rilevante aggiunge **1⚪** al sacchetto. Il narratore aggiunge **⚫** pari al rischio della prova. Estrarre ⚪ aumenterà il tuo livello di successo, mentre  estrarre ⚫ porterà sventure e complicazioni. Non ci sono schemi e tabelle; sta a te e al narratore descrivere come si svolge l'avventura! 
 
@@ -32,7 +32,5 @@ Spendi i ⚫ che hai estratto (anche in caso di successo):
 **LE SVENTURE** aggiungono ⚫ extra al sacchetto nelle prove inerenti. Si risolvono con azioni narrative o prove specifiche.
 
 **STATUS** — Il Narratore può applicare status (Ottimismo, Paura, Confusione, Distrazione, Fatica) per modificare le regole di estrazione e riflettere lo stato mentale o ambientale del personaggio.
-
-**IL SACCHETTO** contiene al massimo 6⚪ e 6⚫.
 
 ---

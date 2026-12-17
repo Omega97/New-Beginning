@@ -1,6 +1,8 @@
 ---
-tags: [core, regole]
-date: 2026-12-14
+tags:
+  - core
+  - regole
+date: 2026-12-17
 ---
 # New Beginning
 
@@ -10,23 +12,23 @@ date: 2026-12-14
 
 > Con soli due colori – ⚪ bianchi e ⚫ neri – ogni estrazione decide il destino dei personaggi: crescita, rovina o trasformazione. Non esistono vittorie o sconfitte definitive; c’è soltanto l’esito delle tue azioni, accettato e condiviso da tutti al tavolo. Questo rende le **emozioni e le relazioni** il vero motore della storia.
 
-#nota *a piè pagina aggiungere reference a NtE?*
-
 ---
 
 ## Materiali 🎒
 
-1. **TOKEN**: 6 bianchi (⚪) e 6 neri (⚫).
+1. **TOKEN** bianchi (⚪) e neri (⚫).
     
 2. Un sacchetto per **ESTRARRE** i **TOKEN**.
     
 3. Scheda personaggio, con il nome del personaggio, descrizione, possedimenti, **SVENTURE** e alcuni **TRATTI** iniziali, tra cui: 
      
 	- Un **ARCHETIPO**: definisce chi è il tuo eroe, e il suo ruolo nel mondo.  
-	  
-	- Le **QUALITÀ**: descrivono le caratteristiche personali, emotive o morali del personaggio — di solito sono i tratti di partenza. Comincia con 3-5 **qualità**, a seconda di quanto principiante o esperto è il tuo personaggio.
-	  
-	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio possono essercene poche o nessuna; arrivano soprattutto con l’esperienza e, se usi il le **Prove Cruciali** (vedi `P3 - Evoluzione del Personaggio`).
+	    
+	- I **FONDAMENTALI**: descrivono le qualità personali, emotive o morali del personaggio. Di solito sono i tratti di partenza. Comincia con 3 Fondamentali (più o meno a seconda di quanto principiante o esperto è il tuo personaggio).
+	    
+	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio, comincia con una sola Abilità (o più, se il tuo personaggio è già esperto). Non preoccuparti -- avrai modo di aggiungerne altre durante la campagna.
+	    
+	- Le **SPECIALIZZAZIONI**: ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
 
 > **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi ***Evoluzione del personaggio: Abilità Speciali - Le Lezioni***.
 
@@ -37,28 +39,34 @@ date: 2026-12-14
 
 > La scheda personaggio è composta da una breve **descrizione del personaggio**, e da una lista di **tratti**, che daranno personalità, abilità, e carattere al tuo personaggio.
 
-Userai i **TRATTI** del tuo personaggio per superare le prove. Assicurati di descrivere in dettaglio in quali contesti questi entrano in gioco, perché ciascun tratto _favorevole_ aggiungerà 1⚪️ nel sacchetto, che ti darà una migliore probabilità di superare la prova!
+Userai i **TRATTI** del tuo personaggio per superare le prove. Assicurati di descrivere in dettaglio in quali contesti questi entrano in gioco, perché ciascun tratto _favorevole_ aggiungerà 1⚪️ nel sacchetto, e ti darà una migliore probabilità di superare la prova!
 
 I tratti si dividono in quattro tipi:
 
-- **Archetipo**: questo tratto unico rappresenta la tua identità; ti descrive in una sola parola.
+- **Archetipo**: questo tratto unico rappresenta la tua identità; ti descrive in poche parole.
     
-- **Qualità**: come ti descriverebbero gli altri? Di solito sono i tratti con cui inizi l'avventura.
+- **Fondamentale**: come ti descriverebbero gli altri? Quali qualità ha il tuo personaggio? Di solito, questi tratti molto generici e diversi tra loro sono quelli con cui inizi l'avventura.
     
-- **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’**Abilità**.
+- **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’Abilità. Ogni Abilità è collegata ad un Fondamentale, che si attiva assieme ad essa.
     
-- **Lezione**: uno speciale tipo di tratto, che ottieni a seguito di prove cruciali. Oltre al solito 1⚪️, una **Lezione** ti da anche un effetto unico che puoi usare una volta per sessione (vedi ***P3 - Evoluzione del Personaggio***). 
+- **Specializzazione**: se hai imparato qualcosa di molto specifico, e sei esperto di qualche campo, hai una Specializzazione. Ogni Specializzazione è collegata ad un'Abilità, che si attiva assieme ad essa.
 
-**Nota**: occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
+I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un sottoinsieme di un'Abilità, e ogni Abilità è un sottoinsieme di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti da 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti da 3⚪️ in totale). 
+Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perchè stai usando 3 tratti, non 4.
+L'**Archetipo** resta invece un tratto trasversale e generale, svincolato dalla gerarchia a rami.
 
-**Nota**: i tratti possono anche cambiare, e salire di livello (vedi P3 - Evoluzione del Personaggio). Il numero di tratti che hai (archetipo e lezioni incluse), pesati per il loro livello, va a definire il tuo **Livello del Personaggio**.
+Il numero di tratti che hai (inclusi archetipo e lezioni incluse), va a definire il **Livello del tuo Personaggio**.
 
 | Fase                            | Cosa fanno Giocatore e Narratore                                                                                                              |
 | ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
 | **1. Concetto e Archetipo**     | Definisci nome, descrizione e un **Archetipo** (una parola o sintesi che dica chi è il personaggio nel mondo).                                |
-| **2. Tratti iniziali**          | Scegli **3–5 Qualità** di partenza (ed eventuali **Abilità** iniziali se coerenti), chiarendo in quali contesti entrano in gioco.             |
+| **2. Tratti iniziali**          | Scegli i **Fondamentali** di partenza (ed eventuali **Abilità** iniziali), chiarendo in quali contesti entrano in gioco.                      |
 | **3. Bilanciamento e Sventure** | Il Narratore verifica che i tratti non siano troppo generici; si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
 | **4. Punto di Partenza**        | Decidete i **Punti Tesoro** di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                      |
+
+> **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
+
+> **📌 NOTA**: i tratti possono anche cambiare, e salire di livello (vedi P3 - Evoluzione del Personaggio). 
 
 ---
 
@@ -71,14 +79,13 @@ I tratti si dividono in quattro tipi:
 2. Il **NARRATORE** decide:
     
 	- la **DIFFICOLTÀ** della prova: il numero **minimo di ⚪** da estrarre per avere successo (**di base 1**);
-	- il **RISCHIO** della scena (da 1 a 6): determina quanti **⚫** finiscono di base nel sacchetto;
+	- il **RISCHIO** della scena (di base da 1 a 6, più eventuali modificatori): determina quanti **⚫** finiscono di base nel sacchetto;
     
 3. **Costruisci il sacchetto** (parte vuoto):
     
 	- aggiungi **1⚪** per ogni **TRATTO** favorevole che metti in gioco;
 	- aggiungi i **⚫** pari al **RISCHIO** stabilito dal **NARRATORE**;
 	- eventualmente, aggiungi **1⚫** per ogni **TRATTO** che influisce negativamente, e i ⚫ delle **SVENTURE** rilevanti.
-	- **rispetta sempre il limite di 6⚪ e 6⚫** (vedi nota sotto): se i bonus o i malus spingerebbero oltre, non aggiungere oltre il massimo.
     
 4. **Decidi** quanti **TOKEN** estrarre (tutti insieme, alla cieca).
     
@@ -92,7 +99,7 @@ La **DIFFICOLTÀ** è il numero di ⚪ che ti servono per superare la **PROVA**.
 
 | DIFFICOLTÀ  | ⚪ minimi da estrarre |
 | ----------- | -------------------- |
-| Facile      | 1                    |
+| Normale     | 1                    |
 | Impegnativa | 2                    |
 | Ardua       | 3                    |
 | Eccezionale | 4+                   |
@@ -101,33 +108,31 @@ La **DIFFICOLTÀ** è il numero di ⚪ che ti servono per superare la **PROVA**.
 
 Il **RISCHIO** è il numero da **1 a 6** che il Narratore assegna alla scena per rappresentare quanto sia pericolosa, caotica o ostile. Determina quanti **⚫** entrano di base nel sacchetto.
 
-| RISCHIO        | ⚫ nel sacchetto |
-| :------------- | :-------------- |
-| **Basso**      | 1               |
-| **Medio**      | 2               |
-| **Alto**       | 3               |
-| **Molto Alto** | 4+              |
+| RISCHIO         | ⚫ nel sacchetto |
+| :-------------- | :-------------- |
+| **Molto Basso** | 1               |
+| **Basso**       | 2               |
+| **Medio**       | 3               |
+| **Alto**        | 4               |
+| **Molto Alto**  | 5               |
+| **Estremo**     | 6               |
 
-**📌 NOTA:** Se il rischio è 1, assicurati che la prova sia davvero necessaria (spesso basta la narrazione).
+> **📌 NOTA:** Se il rischio è 1, assicurati che la prova sia davvero necessaria (spesso basta la narrazione).
 
-**📌 NOTA — Limite 6⚪ / 6⚫:** Il sacchetto può contenere **al massimo 6⚪ e 6⚫** (totale 12 token). Il limite vale **sempre**, anche quando entrano in gioco bonus o malus multipli (collaboratori, sventure, lezioni, token collocati, tratti sfavorevoli, ecc.). Se la costruzione del sacchetto supererebbe il massimo di un colore, **non si aggiungono token oltre 6** per quel colore: il Narratore e i giocatori scelgono insieme quali contributi restano dentro (in genere si tengono i più rilevanti narrativamente).
-
-| Fasi della Prova           | Azioni possibili                                                                                                             |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Descrizione                | Descrivi la PROVA che stai cercando di affrontare.                                                                           |
-| Impostazione               | Il NARRATORE fissa **DIFFICOLTÀ** (di base 1), **RISCHIO**, e **Soglia Critica** (opzionale)                                 |
-| Costruire <br>il Sacchetto | Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del **RISCHIO**, dei tratti sfavorevoli e delle Sventure. Rispetta il **limite 6⚪ / 6⚫**. |
-| Estrazione                 | Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.                                                             |
-| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non contano**.                                |
-| Controllo del sacchetto    | Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.                            |
-| Descrizione dell'Esito     | Il NARRATORE descrive l'esito della scena, e collabora su complicazioni e sventure.                                          |
+| Fasi della Prova           | Azioni possibili                                                                                                              |
+| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| Descrizione                | Descrivi la PROVA che stai cercando di affrontare.                                                                            |
+| Impostazione               | Il NARRATORE fissa **DIFFICOLTÀ** (di base 1), **RISCHIO**, e **Soglia Critica** (opzionale)                                  |
+| Costruire <br>il Sacchetto | Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del **RISCHIO**, dei tratti sfavorevoli e delle Sventure.  |
+| Estrazione                 | Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.                                                              |
+| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non contano**.                                 |
+| Controllo del sacchetto    | Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.                             |
+| Descrizione dell'Esito     | Il NARRATORE descrive l'esito della scena, e collabora su complicazioni e sventure.                                           |
 
 
-**📌 NOTA BENE: La Storia è di Tutti**  
-In certi tipi di campagna, puoi sperimentare lasciando ai giocatori la libertà di _proporre_ le complicazioni e le sventure che vogliono subire, entro i limiti e il buon senso stabilito dal narratore. Questo approccio aumenta l’investimento emotivo e rende le conseguenze ancora più personali e significative.
+> **📌 NOTA BENE: La Storia è di Tutti**: In certi tipi di campagna, puoi sperimentare lasciando ai giocatori la libertà di _proporre_ le complicazioni e le sventure che vogliono subire, entro i limiti e il buon senso stabilito dal narratore. Questo approccio aumenta l’investimento emotivo e rende le conseguenze ancora più personali e significative.
 
-📌 **NOTA BENE: Il Successo Non è Garantito**  
-Estrarre è un azzardo: devi raggiungere la **Difficoltà** in ⚪, ma ogni ⚫ che peschi complica la scena. Estrarre poco è rischioso, ma estrarre tanto aumenta le chance di pescare tutti i ⚫ e fallire comunque.
+> 📌 **NOTA BENE: Il Successo Non è Garantito**: Estrarre è un azzardo: devi raggiungere la **Difficoltà** in ⚪, ma ogni ⚫ che peschi complica la scena. Estrarre poco è rischioso, ma estrarre tanto aumenta le chance di pescare tutti i ⚫ e fallire comunque.
 
 ---
 
@@ -146,19 +151,19 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
     
 3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**!. **Non si valuta il successo** della prova.
     
-4. Se sei ancora in scena, valuta l'esito della prova normalmente (*vedi Vol. 1 - § Successo e Fallimento*)
+4. Se sei ancora in scena, valuta l'esito della prova (vedi *§ Successo e Fallimento*).
 
 | Soglia Critica | Sensazione al tavolo                                   |
 | -------------- | ------------------------------------------------------ |
 | 0              | Qualsiasi ⚫ ti fa uscire di scena (situazione estrema) |
 | 1              | Tolleri al più un ⚫                                    |
-| 2              | Margine stretto, tolleri a più due ⚫                   |
+| 2              | Margine stretto, tolleri al più due ⚫                  |
 | ...            | ...                                                    |
 
 
-**📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortale da “restare in piedi” (Difficoltà 1, Rischio Alto, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 6).
+> **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortale da “restare in piedi” (Difficoltà 1, Rischio Alto, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 6).
 
-**📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite da non superare**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
+> **📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite da non superare**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
 
 ---
 
@@ -178,7 +183,7 @@ Dopo l’estrazione, leggi i risultati **in quest’ordine**:
     
 	- **FALLIMENTO PARZIALE 🔻** — fallisci, ma la scena può lasciare un appiglio (non puoi spendere i ⚪ che hai estratto, ma raccontano comunque un fallimento un po' più positivo e “interessante”).
 	  
-	- **FALLIMENTO TOTALE ❌** — non hai estratto **alcun ⚪** (solo ⚫). Fallimento netto. Devi accettarlo e andare aventi... 
+	- **FALLIMENTO TOTALE ❌** — non hai estratto **alcun ⚪** (solo ⚫). Fallimento netto. Devi accettarlo e andare avanti... 
 
 La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono rimasti.
 
@@ -203,9 +208,9 @@ La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono r
 	    
 	* 1 o più ⚫ per farti infliggere una **SVENTURA** dal **NARRATORE**. L'impatto è diretto sull'**EROE**, a lungo termine, ed ha effetto sulle **PROVE** che affronti finché non vi poni rimedio, o gli effetti si esauriscono.
 
-* In caso di **FALLIMENTO**, non spendi ⚪ per superare la prova (non l’hai superata). I ⚫ si spendono comunque in complicazioni e sventure; eventuali ⚪ estratti restano “narrativi” o si collocano solo se una regola speciale lo consente.
+> **📌 NOTA**: In caso di **FALLIMENTO**, non spendi ⚪ per superare la prova (non l’hai superata). I ⚫ si spendono comunque in complicazioni e sventure.
 
-**📌 NOTA — Token non estratti:** Contano **solo** i token che hai **estratto**. Quelli rimasti nel sacchetto **non** influenzano esito, spese, miglioramenti, complicazioni o sventure. Alla fine della prova (dopo l’estrazione e le spese), **svuota e mostra** il resto del sacchetto: è un controllo pratico per assicurarsi che i numeri tornino e che non manchino token sul tavolo.
+> **📌 NOTA — Token non estratti:** Contano **solo** i token che hai **estratto**. Quelli rimasti nel sacchetto **non** influenzano esito, spese, miglioramenti, complicazioni o sventure. Alla fine della prova (dopo l’estrazione e le spese), **svuota e mostra** il resto del sacchetto: è un controllo pratico per assicurarsi che i numeri tornino e che non manchino token sul tavolo.
 
 ---
 
@@ -231,7 +236,7 @@ Un ⚪ speso per migliorare la scena può essere usato per:
 4. Il miglioramento è **immediato** e ha effetto sulla scena corrente o su quelle immediatamente successive.
 
 
-**📌 NOTA:** Più ⚪ spendi, più significativo o duraturo può essere il miglioramento. Spenderne 2 o 3 può trasformare un piccolo vantaggio in una svolta decisiva. Collabora con il Narratore per trovare un equilibrio che renda la storia più interessante per tutti.
+> **📌 NOTA:** Più ⚪ spendi, più significativo o duraturo può essere il miglioramento. Spenderne 2 o 3 può trasformare un piccolo vantaggio in una svolta decisiva. Collabora con il Narratore per trovare un equilibrio che renda la storia più interessante per tutti.
 
 ---
 
@@ -262,7 +267,7 @@ Quando hai **SUCCESSO** o **FALLIMENTO**, **devi spendere tutti i ⚫ che hai es
 4. La complicazione è **immediata** e ha effetto sulla scena corrente. Se la complicazione è particolarmente grave, può trasformarsi in una **SVENTURA** (vedi sezione Sventure) a lungo termine.
 
 
-**📌 NOTA:** Più ⚫ spendi, più la complicazione è significativa. Spenderne 1 può essere un piccolo intoppo; spenderne 3 può capovolgere l'intera situazione. Usa i ⚫ per creare dramma, non per punire: una complicazione ben raccontata è spesso più memorabile di un successo perfetto.
+> **📌 NOTA:** Più ⚫ spendi, più la complicazione è significativa. Spenderne 1 può essere un piccolo intoppo; spenderne 3 può capovolgere l'intera situazione. Usa i ⚫ per creare dramma, non per punire: una complicazione ben raccontata è spesso più memorabile di un successo perfetto.
 
 ---
 
@@ -301,14 +306,13 @@ Segui i seguenti passaggi:
 
 Un’**USCITA DI SCENA** è un momento drammatico in cui il tuo eroe viene temporaneamente messo fuori gioco durante una **PROVA**, perché hai estratto un numero di **⚫ superiore alla Soglia Critica** fissata dal **NARRATORE**. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è una sconfitta definitiva: rientri nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo. Collabora con il **NARRATORE** per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.
 
-**📌 NOTA BENE: Calibrare la Soglia Critica**  
-Il NARRATORE dovrebbe abbassare la Soglia Critica con parsimonia, riservando le soglie basse (0–2) a momenti cruciali o ad alta tensione. Evita esiti letali a meno che non siano concordati con i giocatori. Una soglia bassa non è una punizione, ma un invito a rendere la storia più intensa.
+> **📌 NOTA BENE**: **Calibrare la Soglia Critica**: Il Narratore dovrebbe abbassare la Soglia Critica con parsimonia, riservando le soglie basse (0–2) a momenti cruciali o ad alta tensione. Evita esiti letali a meno che non siano concordati con i giocatori. Una soglia bassa non è una punizione, ma un invito a rendere la storia più intensa.
 
 ---
 
 ## Tornare in scena 🔙
 
-> *Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al **NARRATORE** decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L'unico principio guida è che **rientrare in scena dovrebbe avere un costo**, per mantenere il peso delle scelte fatte.
+> *Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al Narratore decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L'unico principio guida è che **rientrare in scena dovrebbe avere un costo**, per mantenere il peso delle scelte fatte.*
 
 Tornare in scena è un'opportunità drammatica per aggiungere colore alla storia. Il giocatore è invitato a collaborare con il Narratore, proponendo idee su come il suo eroe si rialza e cosa ha imparato dalla sconfitta. Forse si risveglia in una cella e deve scappare, o forse il momento di debolezza lo ha reso più determinato. L'importante è che il rientro sia **significativo, non frustrante**: un'uscita di scena ben gestita può trasformare un momento di debolezza in un momento eroico, e il ritorno è il primo passo di quella trasformazione.
 
@@ -326,11 +330,11 @@ Il **NARRATORE** si può sbizzarrire con gli status, ma ecco alcuni esempi:
 | -------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------- |
 | **OTTIMISMO** 😃     | Se scegli di estrarre un solo **TOKEN** e hai estratto un ⚫, rimettilo nel sacchetto ed estrai di nuovo. | *La prova è poco rischiosa, e sei molto **sicuro di te**.*                                      |
 | **PAURA** 😨         | Estrai un **TOKEN** alla volta finché non peschi un ⚫ (Non scegli tu quanti **TOKEN** estrarre).         | *Sei **spaventato**! Estrai i token con estrema cautela.*<br>                                   |
-| **CONFUSIONE** 😵‍💫 | **ESTRAI** tutti i **TOKEN** tranne uno.                                                                 | Le tue decisioni sono offuscate.* *In un momento concitato, non hai il tempo di pensare...*     |
+| **CONFUSIONE** 😵‍💫 | **ESTRAI** tutti i **TOKEN** tranne uno.                                                                 | *Le tue decisioni sono offuscate. In un momento concitato, non hai il tempo di pensare...*      |
 | **DISTRAZIONE** 👀   | Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato                                                   | _Hai la **testa tra le nuvole**... Alcuni inconvenienti sfuggono al tuo controllo._             |
-| **FATICA** 😮‍💨     | In questa prova puoi usare al più 2 **TRATTI** .                                                         | _Qualcosa ti sta **provando** fisicamente, rendendo difficile sfruttare tutte le tue capacità._ |
+| **FATICA** 😮‍💨     | In questa prova puoi usare al più 3 **TRATTI** .                                                         | _Qualcosa ti sta **provando** fisicamente, rendendo difficile sfruttare tutte le tue capacità._ |
 
-*Nota: Questa lista non è restrittiva. In quanto Narratore, puoi aggiungere nuovi status tematici, se lo ritieni opportuno.*
+> **📌Nota:** *Questa lista non è restrittiva. In quanto Narratore, puoi aggiungere nuovi status tematici, se lo ritieni opportuno.*
 
 ---
 

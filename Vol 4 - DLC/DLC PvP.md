@@ -27,8 +27,6 @@ Ecco come si svolge la prova:
     
 - Si aggiungono i ⚫ del **RISCHIO** fissato dal **NARRATORE**, più **1⚫** per ogni collaboratore oltre il primo.
     
-- **Limite 6⚪ / 6⚫:** come nelle regole base, il sacchetto non supera mai 6 token per colore, **anche con collaboratori e altri bonus**. Se i contributi andrebbero oltre, si tagliano al massimo (scegliendo quali restano dentro, di solito i più rilevanti).
-    
 - Il leader **ESTRAE** i **TOKEN** e spende i ⚪; i ⚫ si applicano a tutto il gruppo o a un singolo membro, a discrezione del **NARRATORE**. I token **non estratti non contano** per l’esito: a fine prova si mostrano per controllare i conti (come in **Vol 1**).
 
 ---

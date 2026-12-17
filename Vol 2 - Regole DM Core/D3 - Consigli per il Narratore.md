@@ -8,12 +8,12 @@ date: 2026-12-14
 
 Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti troppo generici e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
 
-| Fase | Cosa fa il Narratore |
-| --- | --- |
-| **1. Apertura e Time-skip** | Inquadra il punto della storia, gestisce l'eventuale salto temporale e fa emergere le conseguenze delle sessioni precedenti. |
-| **2. Svolgimento delle Scene** | Alterna scene di gioco attivo, prove e **2–3 Eventi** per giocatore, lasciando spazio alle scelte e all'iniziativa. |
-| **3. Risoluzione e Tensione** | Calibra Difficoltà, Rischio, Soglia Critica e Status, favorendo la narrazione condivisa su Complicazioni, Sventure e uscite/rientri in scena. |
-| **4. Chiusura e Preparazione** | Aggiorna schede, Asset, Tier ed Eventi in sospeso, e allinea la *timeline* per la sessione o il giro successivo. |
+| Fase                           | Cosa fa il Narratore                                                                                                                          |
+| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Apertura e Time-skip**    | Inquadra il punto della storia, gestisce l'eventuale salto temporale e fa emergere le conseguenze delle sessioni precedenti.                  |
+| **2. Svolgimento delle Scene** | Alterna scene di gioco attivo, prove e **2–3 Eventi** per giocatore, lasciando spazio alle scelte e all'iniziativa.                           |
+| **3. Risoluzione e Tensione**  | Calibra Difficoltà, Rischio, Soglia Critica e Status, favorendo la narrazione condivisa su Complicazioni, Sventure e uscite/rientri in scena. |
+| **4. Chiusura e Preparazione** | Aggiorna schede, Asset, Tier ed Eventi in sospeso, e allinea la *timeline* per la sessione o il giro successivo.                              |
 #todo aggiungere alla tabella?
 
 ---
@@ -63,6 +63,12 @@ Come giocatore puoi proporre qualsiasi tratto, ma sta al narratore bilanciare la
 *Vedi esempi in [[eD3 - Consigli per il Narratore]]*
 
 #todo ricordare che i tratti negativi si possono migliorare?
+
+#todo aggiungere papirone di consigli di Nic e Peter
+
+#todo occhio quando tutti si specializzano per fare la stessa cosa
+
+#todo occhio ai tratti forti in base alla campagna.
 
 ---
 

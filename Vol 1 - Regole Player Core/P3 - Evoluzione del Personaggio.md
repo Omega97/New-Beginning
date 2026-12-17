@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-15
+date: 2026-12-17
 ---
 # Evoluzione del Personaggio
 
@@ -22,11 +22,11 @@ Dichiari di star affrontando una **PROVA CRUCIALE** quando la consideri determin
 
 Scegli **una** delle seguenti opzioni (in collaborazione con il **NARRATORE**):
 
-- **MIGLIORARE UN TRATTO** usato nella prova (es. da “Persuasivo” a “Persuasivo II” → quel tratto dà **+2⚪** invece di 1; vedi sotto);
+- **MIGLIORARE UN TRATTO** usato nella prova (es. “Introverso” → “Si Butta nella Discussione”);
     
-- **AGGIUNGERE UN NUOVO TRATTO** coerente con l’esperienza (spesso un’**Abilità**: “cosa ho imparato”);
+- Aggiungere un nuovo **TRATTO** coerente con l’esperienza. Se è un'Abilità, deve potersi agganciare ad un Fondamentale. Se è una Specializzazione, deve potersi agganciare ad un'Abilità.
     
-- imparare una **LEZIONE** legata al contesto della prova.
+- Imparare una **LEZIONE** legata al contesto della prova.
 
 ### Se hai **FALLITO**
 
@@ -38,11 +38,11 @@ A **discrezione del Narratore**, la sconfitta può segnarti in uno o più di que
     
 - **qualche volta** aggiungere comunque un **nuovo tratto** nato dal fallimento (es. diffidenza, cicatrice, lezione amara).
 
-📌 **NOTA:** Il narratore decide se una prova è davvero cruciale anche in base alla lunghezza della campagna; mirate a un numero approssimativo di prove di questo tipo. Puoi usare ciascuna **Lezione** al più una volta per sessione.
+> 📌 **NOTA:** Il narratore decide se una prova è davvero cruciale anche in base alla lunghezza della campagna; mirate a un numero approssimativo di prove di questo tipo. Puoi usare ciascuna **Lezione** al più una volta per sessione.
 
 ---
 
-## Abilità Speciali - Le Lezioni 📚
+## Le Lezioni 📚
 
 > _Ogni Prova Cruciale è un crocevia, un momento che segna il tuo eroe per sempre. Che tu trionfi o cada, ciò che apprendi ti rende diverso, più saggio, più forte… o più segnato. Una **Lezione** è il frutto di queste esperienze, un dono narrativo che arricchisce il tuo cammino._
 
@@ -51,7 +51,9 @@ Quando affronti una **Prova Cruciale**, il tuo personaggio ha l’opportunità d
 #### Come funziona una Lezione?
 
 1. Dopo una **PROVA CRUCIALE**, scegli una **Lezione** coerente con l’esito e il contesto della **PROVA**, in collaborazione con il **NARRATORE**.
+    
 2. Annota la **Lezione** sulla tua scheda, con un nome evocativo e un effetto specifico. Puoi usarla una volta per sessione in una **PROVA**, legata al suo contesto.
+    
 3. Se hai fallito la **PROVA**, la **Lezione** dovrebbe riflettere il peso di quel fallimento, offrendo un vantaggio ma con un’ombra di sacrificio o complessità.
 
 #### Costruire una Nuova Lezione
@@ -82,7 +84,13 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
     - Salta l'uscita di scena
     - *Altro...*
 
+> **📌 NOTA per il bilanciamento:** Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
+
+#todo check bilanciamento
+
 > **📌 NOTA**: Collabora con il narratore per creare lezioni che arricchiscano la narrazione, facendo attenzione di **evitare effetti che garantiscono un successo**. Una Lezione nata da un fallimento potrebbe avere un costo (es. un ⚫ extra), mentre una da un successo dovrebbe esaltare il tuo eroe. Usa le Lezioni per dare profondità al tuo personaggio, non solo per vincere.
+
+> **📌 NOTA**: La lezione conta come tratto, ma non ti da il solito +1⚪ che ti danno gli altri tratti.
 
 ---
 
@@ -105,7 +113,7 @@ Ecco come funziona:
 
 Il Narratore ha il compito di guidare questo processo con saggezza:
 
-- **Specificità**: Evita tratti troppo generici (“Forte”, “Intelligente”). Preferisci tratti focalizzati (“Forte nella lotta con l’ascia”, “Perspicace nei sotterfugi di corte”).
+- **Specificità**: Evita tratti troppo forti **e** generici (“Carismatico”, “Intelligente”). Un buon Fondamentale è generico senza essere troppo vantaggioso, mentre una Specializzazione deve essere forte ma molto di nicchia.
     
 - **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta.
     
@@ -121,29 +129,33 @@ Il Narratore ha il compito di guidare questo processo con saggezza:
 
 ## Migliorare un Tratto ✨
 
-> _La vera crescita non sta solo nell’aggiungere nuovi tratti, ma nel far evolvere quelli che già definiscono il tuo personaggio._
+> _La vera crescita non sta nel far salire un numero astratto accanto a un nome, ma nel modo in cui le tue esperienze trasformano ciò che sei e approfondiscono ciò che sai fare._
 
-Il **miglioramento di livello** (più ⚪) si ottiene di norma dopo una **Prova Cruciale** **riuscita**, o dopo un **periodo prolungato di pratica** (Time-skip).  
-L’**evoluzione narrativa** (cambiare il tratto senza per forza potenziarlo) è invece tipica del **fallimento** in Prova Cruciale, o di archi intensi.
+Nel sistema di _New Beginning_, un tratto evolve in due modi: **scendendo lungo il ramo** del tuo _skill tree_ (aggiungendo un'Abilità legata a un Fondamentale, o una Specializzazione legata a un'Abilità; vedi _§ Aggiungere un Tratto_), oppure **trasformandosi nel significato** a seguito delle vicende vissute in campagna.
 
-Il Narratore ha l’ultima parola per coerenza e bilanciamento.
+#### Evoluzione Narrativa
 
+Un tratto esistente può cambiare forma, sfumatura o orientamento dopo una **Prova Cruciale** o un arco narrativo intenso — **sia in bene sia in male**. Non si tratta necessariamente di un potenziamento o di una punizione, ma di un segno autentico di ciò che il personaggio ha attraversato.
 
-#### Miglioramento di Livello (su successo)
+Il **Narratore** collabora con il giocatore per trovare la trasformazione più coerente, ma ha l'ultima parola su questioni di equilibrio e chiarezza.
 
-Aggiungi un **II** (o un aggettivo evocativo) al nome del tratto.  
-**Esempi**: *Persuasivo* → **Persuasivo II**, *Furtivo* → **Fantasma Urbano II**, *Scalatore* → **Scalatore Esperto II**.  
+A seguito di maturazione e consapevolezza, i tratti possono migliorare **In meglio**; il nuovo tratto riflette una crescita positiva, una maggiore padronanza di sé o una nuova apertura verso il mondo.
 
-Quando usi il tratto migliorato, aggiungi **+2⚪** al sacchetto **invece di 1** (massimo un tratto migliorato per prova).
+- _Testardo_ → _Risoluto_
+	
+- _Sfortunato_ → _Fortuna del Disperato_
+	
+- _Diffidente_ → _Selettivo ma Leale_
 
+Dopo una sconfitta o un duro colpo, i tratti possono **peggiorare**; il tratto porta il peso di un tradimento, di un errore o di una pressione costante, restringendo il contesto favorevole o esponendo di più il personaggio al lato scomodo (eventuali `⚫`).
 
-#### Evoluzione Narrativa (spesso su fallimento)
+- _Fiducioso_ → _Cauto con gli Stranieri_ (dopo un tradimento)
+	
+- _Ambizioso_ → _Ossessionato dal Profitto_ (dopo una perdita o una rivalità)
+	
+- _Generoso_ → _Calcolatore_ (dopo essere stato sfruttato)
 
-Trasforma o specializzi il tratto in qualcosa di più profondo e personale — non necessariamente più forte.  
-**Esempi**:  
-- *Testardo* → *Risoluto*  
-- *Sfortunato* → *Fortuna del Disperato*  
-- *Fiducioso* → *Cauto con gli Stranieri* (dopo un tradimento)
+> **📌 NOTA:** Un'evoluzione narrativa "in peggio" non trasforma automaticamente il tratto in una **Sventura**: resta un tratto del tuo personaggio che continua a dare **+1⚪** quando è favorevole, ma riflette una sfumatura più spigolosa che il Narratore può chiamare in causa come risvolto negativo (+1⚫) quando la scena lo richiede.
 
 ---
 

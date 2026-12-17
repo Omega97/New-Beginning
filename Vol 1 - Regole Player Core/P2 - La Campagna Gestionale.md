@@ -2,13 +2,13 @@
 tags:
   - core
   - regole
-date: 2026-12-15
+date: 2026-12-17
 ---
 # La Campagna Gestionale
 
 > *Per campagne orientate alla crescita del business e alla gestione di risorse.*
 
-Questo capitolo spiega come funziona una campagna **gestionale asincrona** — uno stile di gioco che prevede che le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in gen genere **i giocatori non sanno non sanno quali personaggi appartengono agli altri giocatori**. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.
+Questo capitolo spiega come funziona una campagna **gestionale asincrona** — uno stile di gioco che prevede che le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in genere **i giocatori non sanno quali personaggi appartengono agli altri giocatori**. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.
 
 In questo capitolo vedremo come gestire le attività che i personaggi vogliono svolgere e i possedimenti che vogliono accumulare. Troverai anche dei consigli su come controllare il tempo *in-game* trascorso tra le sessioni della tua campagna.
 
@@ -16,7 +16,7 @@ In questo capitolo vedremo come gestire le attività che i personaggi vogliono s
 
 ## Slot Asset 🏛️
 
-Per ogni **Tratto** significativo del tuo personaggio (Archetipo, Qualità o Abilità, Lezione), puoi associare uno **Slot Asset**: un possedimento importante o una risorsa rilevante che rappresenta il tuo legame concreto con il mondo.
+Ad ogni Tratto del tuo personaggio puoi associare uno **Slot Asset**: un possedimento importante o una risorsa rilevante che rappresenta il tuo legame concreto con il mondo.
 
 **Esempi di Asset:**
 - Una casa o bottega in città
@@ -48,23 +48,32 @@ Hai a disposizione **3 Slot Tempo**. Questi rappresentano le aree principali su 
 
 **Importante:** Le attività minori o puramente decorative **non** richiedono uno Slot Tempo. Puoi avere più attività nello stesso ambito, ma solo le più rilevanti occupano uno slot. Se dedichi tempo a troppe cose minori, il Narratore può richiedere di consolidare o scegliere cosa è davvero prioritario.
 
+
+#todo esempio progetto che richiede usare slot tempo per N sessioni (porre 1 bianco ogni sessione)
+
 ---
 
 ## Punti Tesoro 💎
 
 I **Punti Tesoro** (PT, 🔹) sono l'unità con cui il gioco misura la ricchezza del tuo personaggio. Ogni PT corrisponde a un'approssimativa **quantità prestabilita di crediti** della campagna (dollari, monete d'oro, ecc...), scelta dal Narratore all'inizio del gioco. Servono a una cosa sola: **semplificare i numeri**. Il Narratore e i giocatori hanno un'idea del prezzo delle cose di valore, e lo traducono in PT e smettono di tenere conti dettagliati. 
 
-I PT si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non si tiene conto delle spese *infime*, perché appesantirebbero il tuo lavoro. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
+I PT si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non si tiene conto delle spese *infime*, perché appesantirebbero il gioco. Il focus è sulle spese che danno al tuo personaggio un vantaggio o un tornaconto personale significativo. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
+
+#todo trivial expenses, tornaconto personale significativo = PT
 
 Per esempio, se il tuo personaggio è un pescatore, a inizio campagna il Narratore ti farà affrontare una prova per determinare quanti 🔹 guadagnerai a sessione. Potresti ricevere 3-4🔹 con un successo parziale/totale, e 1-2🔹 con un fallimento totale/parziale, nel qual caso, in un'altra sessione, il Narratore ti farà provare di nuovo, quando avrà senso nella storia.
 
-Facciamo un altro esempio. Se sei un contadino, in una campagna dove ogni sessione dura 3 mesi *in-game*. Ogni autunno (quindi una sessione su quattro ) arriva il momento del raccolto. Se il narratore vuole farti sentire ogni volta sulle spine, potrebbe decidere di fare una prova ogni volta. In quest'altro caso, potresti ricevere 12-16🔹 con un successo parziale/totale, e 4-8🔹 con un fallimento totale/parziale.
+Facciamo un altro esempio. Se sei un contadino, in una campagna dove ogni sessione dura 3 mesi *in-game*. Ogni autunno (quindi una sessione su quattro) arriva il momento del raccolto. Se il narratore vuole farti sentire ogni volta sulle spine, potrebbe decidere di fare una prova ogni volta. In quest'altro caso, potresti ricevere 12-16🔹 con un successo parziale/totale, e 4-8🔹 con un fallimento totale/parziale.
 
 Alla fine di ogni sessione, il Narratore dovrà tenere traccia dei profitti e dei costi di ogni personaggio. In questa versione semplificata, ti basta scorrere su ogni asset/impiego del personaggio, e sommare e sottrarre i relativi costi/guadagni.
 
+#todo PT o 🔹
+
 #todo quanto rende ogni asset? si decide quando lo ottieni, con una prova.
 
-#todo vedi [[Punti Tesoro secondo Nic e Peter]]
+#todo vedi Punti Tesoro secondo Nic e Peter
+
+#todo Peter: sborsare soldi per rispondere meglio agli imprevisti (al costo di rallentare la crescita)
 
 #todo decidere se va bene
 
@@ -82,7 +91,7 @@ Il Mondo Reagisce - Il bello di questo sistema è che **le azioni di un personag
 
 ## Time-skip tra Sessioni 🌅
 
-Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un battito di cuore. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un *time-skip* è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa._
+Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un battito di cuore. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un *time-skip* è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa.
 
 In una campagna gestionale, la crescita economica e personale richiede **tempo**. Ma giocare ogni singolo giorno di attesa sarebbe noioso e dispersivo. Il **time-skip** è lo strumento che permette al Narratore di saltare direttamente da un **evento significativo** all'altro, evitando le parti di "attesa" e mantenendo il ritmo della storia.
 

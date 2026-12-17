@@ -12,29 +12,37 @@ date: 2026-11-17
 
 ### Successo – **Il Discorso al Consiglio**
 
-> **Giocatore**: *“Questa è una **Prova Cruciale**: se convinci il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.”*  
-> **Narratore**: *“D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (2⚫). Soglia Critica 6.”*
+> **Giocatore**: *“Questa è una **Prova Cruciale**: se convinci il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.”*
+> 
+> **Narratore**: *“D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (3⚫). Soglia Critica 6.”*
 
 1. **Descrivi**: *“Parlo a cuore aperto: mostro le mappe, cito i morti di inverno, chiedo fiducia.”*
     
-2. **Sacchetto**:  
-   - 2⚫ (Rischio Medio)  
-   - 3⚪ (Tratti: *Persuasivo*, *Empatico*, Archetipo *Voce del Quartiere*)  
-   → **Sacchetto**: ⚪⚪⚪⚫⚫  
+2. **Sacchetto**:
+    
+	* 3⚫ (Rischio Medio)
+	    
+	* 3⚪ (Tratti: *Persuasivo*, *Empatico*, Archetipo *Voce del Quartiere*) 
+	  → **Sacchetto**: ⚪⚪⚪⚫⚫⚫
     
 3. Estrai 3 **TOKEN**: ⚪⚪⚫ → **SUCCESSO PARZIALE** ✅ (2⚪ ≥ Difficoltà 2; c’è 1⚫)
     
-4. **Spendi i TOKEN**:  
-   - 2⚪ → superi la **PROVA**  
-   - 1⚫ → **COMPLICAZIONE** (il finanziamento arriva, ma con un ispettore del Consiglio al seguito)
+4. **Spendi i TOKEN**:
+     
+	* 2⚪ → superi la **PROVA**
+	    
+	* 1⚫ → **COMPLICAZIONE** (il finanziamento arriva, ma con un ispettore del Consiglio al seguito)
+
 
 **Crescita (scegli una, in collaborazione col Narratore):**
 
-| Opzione | Esempio di esito |
-| ------- | ---------------- |
-| **Migliorare un tratto** usato | *Persuasivo* → **Persuasivo II** (+2⚪ al posto di 1 in prove di oratoria/trattativa) |
-| **Aggiungere un nuovo tratto** | Nuova Abilità: *Oratoria al Consiglio* (specifica, non generica) |
-| **Imparare una Lezione** | Es. *Dream Team* o *Veggente* (vedi sotto) |
+| Opzione                                                       | Esempio di esito                                                                                          |
+| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Aggiungere un nuovo Fondamentale**                          | Un nuovo **Fondamentale** distinto (senza *overlap*) oppure un'Abilità legata a un Fondamentale esistente |
+| **Scendere lungo un ramo** (nuova Abilità o Specializzazione) | Nuova Abilità legata a un Fondamentale: *Oratoria al Consiglio* (specifica, non generica)                 |
+| **Migliorare un tratto**                                      | Es. *Introverso* → *Si Butta* (prova a conversare senza pensare troppo alle conseguenze)                  |
+| **Imparare una Lezione**                                      | Es. *Dream Team* o *Veggente* (vedi sotto)                                                                |
+
 
 > **Narratore**: *“Il voto passa. Mira non è più solo una faccia nel mercato: ha un nome nella sala del Consiglio — e un ispettore che la osserverà da vicino.”*
 
@@ -42,30 +50,41 @@ date: 2026-11-17
 
 ### Fallimento “fecondo” – **Il Tradimento al Molo**
 
-> **Giocatore**: *“Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crollo.”*  
-> **Narratore**: *“Difficoltà 2. Rischio Alto (3⚫). Soglia Critica 2.”*
+> **Giocatore**: *“Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crolla.”*
+> 
+> 
+> **Narratore**: *“Difficoltà 2. Rischio Alto (4⚫). Soglia Critica 2.”*
 
 1. **Descrivi**: *“Mi nascondo tra le casse e spio i contatti.”*
-2. **Sacchetto**:  
-   - 3⚫ (Rischio Alto)  
-   - 2⚪ (Tratti: *Furtivo*, *Fiducioso*)  
-   → **Sacchetto**: ⚪⚪⚫⚫⚫  
+    
+2. **Sacchetto**:
+     
+	* 4⚫ (Rischio Alto)
+	  
+	* 2⚪ (Tratti: *Furtivo*, *Fiducioso*)
+	  → **Sacchetto**: ⚪⚪⚫⚫⚫⚫
+    
 3. Estrai 3 **TOKEN**: ⚪⚫⚫ → **FALLIMENTO PARZIALE** 🔻 (1⚪ < Difficoltà 2)
-4. **Spendi i TOKEN**:  
-   - 1⚫ → **SVENTURA** *Tradito al Molo* (1⚫ extra nelle prove con quella rete criminale)  
-   - 1⚫ → **COMPLICAZIONE** (i contrabbandieri sanno che c’eri)
+    
+4. **Spendi i TOKEN**:
+     
+	* 1⚫ → **SVENTURA** *Tradito al Molo* (1⚫ extra nelle prove con quella rete criminale)
+	    
+	* 1⚫ → **COMPLICAZIONE** (i contrabbandieri sanno che c’eri)
+
 
 **Crescita a discrezione del Narratore (uno o più):**
 
-| Opzione | Esempio |
-| ------- | ------- |
-| **Cambiare un tratto** (evoluzione narrativa) | *Fiducioso* → *Cauto con gli Stranieri* |
-| **Sventura significativa** | *Tradito al Molo* ⚫ (già dalla spesa) |
-| **Nuovo tratto “amaro”** (qualche volta) | *Ombra del Molo* — conosci i segnali del contrabbando, ma ti brucia ancora |
+| Opzione                                                   | Esempio                                                                                                                                                                                   |
+| --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Evoluzione narrativa di un tratto** (in bene o in male) | *Fiducioso* → *Cauto con gli Stranieri*                                                                                                                                                   |
+| **Sventura significativa**                                | *Tradito al Molo* ⚫ (già dalla spesa; non è un tratto, ma un vincolo a lungo termine)                                                                                                     |
+| **Nuovo tratto “amaro”** (qualche volta)                  | Nuova Abilità/tratto: *Ombra del Molo* — conosci i segnali del contrabbando, ma ti brucia ancora (eventuali risvolti scomodi si gestiscono come complicazioni `⚫` o evoluzione narrativa) |
 
 > **Narratore**: *“Non salvi il carico. Perdi un amico. Ma da stasera leggi le ombre del porto in un altro modo: meno ingenuità, più cicatrice utile.”*
 
-**📌 Nota (fallimento “fecondo” vs solo sventura):**  
+
+> **📌 Nota (fallimento “fecondo” vs solo sventura):**  
 - **Solo sventura** — esito duro, niente crescita di tratto (es. *Orgoglio Ferito* e basta).  
 - **Fecondo** — il fallimento lascia anche un segno di crescita (tratto piegato, lezione amara, abilità nata dal dolore). Il Narratore sceglie in base a peso narrativo e ritmo di campagna.
 
@@ -158,39 +177,20 @@ Tra sessioni, Kael dedica uno **Slot Tempo** (Gestionale) a lavorare con un fabb
 
 ## Migliorare un Tratto ✨
 
+> Nel sistema di *New Beginning*, un tratto non sale di livello con un `+2⚪` su un singolo tratto, ma evolve **scendendo lungo un ramo** dello *skill tree* (`Fondamentale` $\supset$ `Abilità` $\supset$ `Specializzazione`, con attivazione cumulativa fino a **+3⚪** massimi sul singolo ramo senza doppio conteggio del padre) oppure attraverso l'**Evoluzione Narrativa** (in bene o in male).
 
-### Miglioramento di Livello (su successo)
+#### Evoluzione Narrativa (in bene o in male)
 
-> I tratti possono essere migliorati di livello dopo un successo in Prova Cruciale (o pratica prolungata). Un tratto di livello II aggiunge **+2⚪** invece di 1. Nel nome, di solito compare un “II” (o un aggettivo evocativo). **Massimo un tratto migliorato per prova.**
+Trasforma o sfuma il tratto a seguito di ciò che il personaggio ha vissuto — **sia in bene** (maturazione, lucidità, nuova apertura) **sia in male** (indurimento, cautela estrema, peso del passato). Non è necessariamente un potenziamento o una punizione, ma un cambiamento coerente con la storia.
 
-| Tratto      | Livello 2            |
-| ----------- | -------------------- |
-| Persuasivo  | Persuasivo II        |
-| Intuitivo   | Sesto Senso II       |
-| Furtivo     | Fantasma Urbano II   |
-| Scalatore   | Scalatore Esperto II |
-| Forza Bruta | Furia Controllata II |
+| Orientamento | Prima        | Dopo                      | Contesto                                                                                                                                            |
+| ------------ | ------------ | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **In bene**  | *Testardo*   | *Risoluto*                | Ha tenuto duro in un assedio morale, senza diventare ostinato cieco                                                                                 |
+| **In bene**  | *Sfortunato* | *Fortuna del Disperato*   | I disastri gli aprono spiragli strani                                                                                                               |
+| **In bene**  | *Coraggioso* | *Coraggio Misurato*       | Non meno coraggioso: sceglie *quando* rischiare                                                                                                     |
+| **In male**  | *Fiducioso*  | *Cauto con gli Stranieri* | Dopo un tradimento (vedi Prova Cruciale al molo)                                                                                                    |
+| **In male**  | *Persuasivo* | *Lingua del Mercato*      | Meno “parlo bene ovunque”, più “convinco *qui*” (con risvolti scomodi gestiti come complicazioni `⚫` quando la cautela o il cinismo giocano contro) |
 
-#### In prova – **Persuasivo II al banchetto**
-
-> **Narratore**: *“Devi convincere l’ambasciatore. Difficoltà 2. Rischio Medio (2⚫).”*
-
-1. Tratti in gioco: *Persuasivo II*, *Empatico*  
-2. Sacchetto: 2⚫ + **2⚪** (da *Persuasivo II*) + 1⚪ (*Empatico*) → ⚪⚪⚪⚫⚫  
-3. Estrai… (il vantaggio del II è già nel sacchetto: un solo tratto “doppio”, non due tratti a +1 ciascuno con lo stesso nome)
-
-### Evoluzione Narrativa (spesso su fallimento)
-
-Trasforma o specializzi il tratto — **non necessariamente più forte**, più *vero*.
-
-| Prima | Dopo | Contesto |
-| ----- | ---- | -------- |
-| *Testardo* | *Risoluto* | Ha tenuto duro in un assedio morale, senza diventare ostinato cieco |
-| *Sfortunato* | *Fortuna del Disperato* | I disastri gli aprono spiragli strani |
-| *Fiducioso* | *Cauto con gli Stranieri* | Dopo un tradimento (vedi Prova Cruciale al molo) |
-| *Coraggioso* | *Coraggio Misurato* | Non meno coraggioso: sceglie *quando* rischiare |
-| *Persuasivo* | *Lingua del Mercato* | Meno “parlo bene ovunque”, più “convinco *qui*” |
-
-> **Esempio breve**: dopo il fallimento al molo, *Fiducioso* non scompare: si **piega**. Stesso “slot” di tratto, nuovo nome, nuovo sapore; +1⚪ solo dove la cautela conta, e a volte ⚫ dove servirebbe ancora fiducia cieca.
+> **Esempio breve**: dopo il fallimento al molo, *Fiducioso* non scompare e non diventa una Sventura: ha un'**evoluzione narrativa in male** verso *Cauto con gli Stranieri*. Mantiene il suo ruolo di tratto quando la prudenza aiuta, mentre eventuali intoppi legati all'eccesso di diffidenza si gestiscono come complicazioni `⚫` o nuove sfumature nella scena.
 
 ---

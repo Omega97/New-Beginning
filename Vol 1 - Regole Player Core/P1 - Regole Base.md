@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-17
+date: 2026-12-18
 ---
 # New Beginning
 
@@ -30,6 +30,7 @@ date: 2026-12-17
 	    
 	- Le **SPECIALIZZAZIONI**: ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
 
+
 > **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi ***Evoluzione del personaggio: Abilità Speciali - Le Lezioni***.
 
 ---
@@ -53,7 +54,7 @@ I tratti si dividono in cinque tipi:
     
 - **Lezione**: un tratto speciale che ottieni a seguito di una Prova Cruciale. Non aggiunge 1⚪️ nel sacchetto, ma ha un effetto speciale che puoi usare una volta per sessione.
 
-I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un sottoinsieme di un'Abilità, e ogni Abilità è un sottoinsieme di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti da 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti da 3⚪️ in totale). 
+I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti da 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti da 3⚪️ in totale). 
 Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perchè stai usando 3 tratti, non 4.
 L'**Archetipo** resta invece un tratto trasversale e generale, svincolato dalla gerarchia a rami.
 
@@ -65,6 +66,7 @@ Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Li
 | **2. Tratti iniziali**          | Scegli i **Fondamentali** di partenza (ed eventuali **Abilità** iniziali), chiarendo in quali contesti entrano in gioco.                                                                                                                    |
 | **3. Bilanciamento e Sventure** | Il Narratore verifica che i tratti non siano troppo sbilanciati; i Fondamentali devono essere distinti tra loro, e le Abilità devono essere più specifiche. Si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
 | **4. Punto di Partenza**        | Decidete i **Punti Tesoro** di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                                                                                                                    |
+
 
 > **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
 
@@ -190,7 +192,7 @@ Dopo l’estrazione, leggi i risultati **in quest’ordine**:
 La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono rimasti.
 
 
-📌 **NOTA:** Puoi scegliere di pescare tutti i token del sacchetto. Ha senso se ti serve ogni ⚪ possibile, o se un’abilità speciale lo rende interessante.
+> 📌 **NOTA:** Puoi scegliere di pescare tutti i token del sacchetto. Ha senso se ti serve ogni ⚪ possibile, o se un’abilità speciale lo rende interessante.
 
 ---
 
@@ -209,6 +211,7 @@ La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono r
 	* 1 ⚫ per ciascuna **COMPLICAZIONE** che vuoi farti raccontare dal **NARRATORE**. Un esito imprevisto, con impatto immediato sull'**EROE** o sulla **SCENA** nel suo complesso.
 	    
 	* 1 o più ⚫ per farti infliggere una **SVENTURA** dal **NARRATORE**. L'impatto è diretto sull'**EROE**, a lungo termine, ed ha effetto sulle **PROVE** che affronti finché non vi poni rimedio, o gli effetti si esauriscono.
+
 
 > **📌 NOTA**: In caso di **FALLIMENTO**, non spendi ⚪ per superare la prova (non l’hai superata). I ⚫ si spendono comunque in complicazioni e sventure.
 

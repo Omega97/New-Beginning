@@ -14,7 +14,7 @@ Gli **Eventi** sono una meccanica per **discretizzare** il flusso degli avvenime
 
 ---
 
-## Come funzionano gli Eventi
+## Come funzionano gli Eventi 🎉
 
 Il **NARRATORE** prepara una lista di Eventi prima della sessione, legati al contesto della campagna e alle attività dei giocatori. Durante il gioco, **propone** questi Eventi ai giocatori, che decidono se e come reagire.
 
@@ -30,7 +30,7 @@ Un Evento può essere:
 
 ---
 
-## Tipi di Evento
+## Tipi di Evento 🔎
 
 | Evento               | Descrizione                                                                                                      | Esempio                                                                                                  |
 | :------------------- | :--------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------- |

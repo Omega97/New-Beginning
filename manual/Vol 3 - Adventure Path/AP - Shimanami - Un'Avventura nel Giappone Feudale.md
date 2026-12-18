@@ -120,7 +120,9 @@ Vedi le DLC: [[_elenco-dlc]]
 
 > _Taichi è un abile mercante che si muove senza sosta tra Kanemura e Umihana, spingendosi volentieri lungo i sentieri meno battuti dell'isola quando fiuta un'occasione. Ha fiuto per gli affari, ama i soldi e non disdegna di sfogliare vecchi rotoli o cronache dimenticate se possono svelargli una rotta sicura, una reliquia rara o un compratore disposto a pagare il giusto._
 
-Può partire con **5 Punti Tesoro (🔹)** a inizio campagna: una scorta solida per finanziare i primi viaggi tra le due città, acquistare lotti di merce mista e cogliere al volo le occasioni che incrocia lungo il cammino.
+*Taichi* è partito con **5 Punti Tesoro (🔹)** a inizio campagna; una scorta solida per finanziare i primi viaggi tra le due città, acquistare lotti di merce mista e cogliere al volo le occasioni che incrocia lungo il cammino.
+
+Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si è arricchito, ed è diventato un pezzo grosso dell'isola.
 
 
 #### Scheda Personaggio **nell'Endgame**
@@ -152,7 +154,7 @@ Può partire con **5 Punti Tesoro (🔹)** a inizio campagna: una scorta solida 
 - **⚫ Sventura**: *Debito d'Onore*
 
 
-#todo la Specializzazione _Leggere la stanza_ sta sotto _Attento alle truffe_, ma non è un suo sottoinsieme. _Decifrare Rotoli_ non lo è davvero di _Esperto di Antichità_ (testi contro oggetti). _Persuasione Cordiale_ sotto _Perspicacia sociale_ è un'Abilità espressiva sotto un Fondamentale percettivo.
+#todo la Specializzazione _Leggere la stanza_ sta sotto _Attento alle truffe_, ma non è un suo *ramo*. _Decifrare Rotoli_ non lo è davvero di _Esperto di Antichità_ (testi contro oggetti). _Persuasione Cordiale_ sotto _Perspicacia sociale_ è un'Abilità espressiva sotto un Fondamentale percettivo.
 
 | **Archetipo 🟥**          | **Descrizione**                                                                                     | **Effetto**                                                                                                                                                |
 | ------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -184,10 +186,6 @@ Può partire con **5 Punti Tesoro (🔹)** a inizio campagna: una scorta solida 
 | **Sventura ⚫**   | **Descrizione**                                                                                                                                                                                                                   | **Effetto**                                                                    |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ |
 | *Debito d'Onore* | *Qualcuno ti ha tirato fuori dai guai quando avevi le spalle al muro, e in queste zone una stretta di mano o un favore non si salda solo con qualche moneta. Ora sulle tue spalle pesa l'impegno morale e sociale di sdebitarti.* | +1⚫ quando richiedi aiuto.<br>(Ripaga il favore per risolvere questa sventura) |
-
-#todo consiglio: tieni conto della campagna quando valuti il bilanciamento dei tratti
-#todo regola d'oro del Narratore: essere più fair possibile, contrattare con il giocatore
-#todo qualità negativa -> sventura??
 
 
 #### Slot Asset

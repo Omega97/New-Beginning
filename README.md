@@ -14,7 +14,7 @@ La particolarità di questo sistema è che ti permette di gestire le risorse...
 Questo manuale ti mostrerà come condurre una campagna...
 
 
-- [[Le regole base a colpo d'occhio]]
+- [[V0 - Le regole base a colpo d'occhio]]
     
 - Inizia a leggere il manuale: Vol 1 - [[P1 - Regole Base]] 
 
@@ -52,7 +52,7 @@ Questo manuale ti mostrerà come condurre una campagna...
 
 ### Vol 3 - Adventure Path
 
-- [[Shimanami - Un'Avventura nel Giappone Feudale]]
+- [[AP - Shimanami - Un'Avventura nel Giappone Feudale]]
 
 ### Vol 4 - DLC
 

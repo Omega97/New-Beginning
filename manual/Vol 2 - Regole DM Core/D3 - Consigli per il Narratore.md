@@ -110,4 +110,4 @@ Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti de
 ---
 
 Esempi: [[eD3 - Consigli per il Narratore]]
-Prossimo capitolo: Vol 3 - [[Shimanami - Un'Avventura nel Giappone Feudale]]
+Prossimo capitolo: Vol 3 - [[AP - Shimanami - Un'Avventura nel Giappone Feudale]]

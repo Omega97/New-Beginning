@@ -1,6 +1,8 @@
 ---
-tags: [core, regole]
-date: 2026-12-14
+tags:
+  - core
+  - regole
+date: 2026-12-18
 ---
 # Il Sistema di Tier
 

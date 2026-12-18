@@ -1,7 +1,7 @@
 ---
 tags:
   - glossario
-date: 2026-12-17
+date: 2026-12-18
 ---
 # Glossario
 
@@ -41,7 +41,7 @@ date: 2026-12-17
 
 > **Tratto**: Una caratteristica del personaggio che aggiunge 1⚪ (e talvolta 1⚫) al sacchetto quando usata in una Prova. Può cambiare nel corso della campagna. Per esempio, può essere migliorata o guadagnata tramite **Prove Cruciali**.
 
-- **Archetipo**: La forma più ampia e trasversale di tratto, che definisce il ruolo, la vocazione o l'identità generale del personaggio nel mondo (es. _Mercante Intraprendente_, _Guerriero Errante_). Non segue la gerarchia a sottoinsiemi dello _skill tree_ ed è svincolato dai rami. Aggiunge **+1⚪** quando il contesto della prova rispecchia il tuo ruolo o la tua identità generale (e può avere un risvolto negativo/complicazione quando quel lato viene spinto all'eccesso).
+- **Archetipo**: La forma più ampia e trasversale di tratto, che definisce il ruolo, la vocazione o l'identità generale del personaggio nel mondo (es. _Mercante Intraprendente_, _Guerriero Errante_). Non segue la gerarchia dello _skill tree_ ed è svincolato dai rami. Aggiunge **+1⚪** quando il contesto della prova rispecchia il tuo ruolo o la tua identità generale (e può avere un risvolto negativo/complicazione quando quel lato viene spinto all'eccesso).
     
 - **Fondamentale**: Una qualità, un talento o un interesse innato del personaggio (non si impara). I vari Fondamentali devono essere nettamente distinti tra loro e **senza _overlap_** (es. _Perspicacia sociale_, _Pianificatore_). Aggiunge **+1⚪** alla base del proprio ramo quando pertinente.
     

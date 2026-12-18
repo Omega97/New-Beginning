@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-17
+date: 2026-12-18
 ---
 # Evoluzione del Personaggio
 
@@ -84,6 +84,7 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
     - Salta l'uscita di scena
     - *Altro...*
 
+
 > **📌 NOTA per il bilanciamento:** Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
 
 #todo check bilanciamento
@@ -131,7 +132,7 @@ Il Narratore guida questo processo con saggezza:
     
 - **Varietà e distinzione**: Assicurati che i tratti del personaggio siano vari. I Fondamentali non devono sovrapporsi tra loro, e le Abilità dello stesso Fondamentale (come le Specializzazioni della stessa Abilità) devono coprire ambiti distinti.
     
-- **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta e stare davvero sotto il suo genitore: una Specializzazione è un sottoinsieme della sua Abilità, un'Abilità lo è del suo Fondamentale.
+- **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta e stare davvero sotto il suo genitore: una Specializzazione è un *ramo* della sua Abilità, un'Abilità lo è del suo Fondamentale.
     
 - **Equilibrio**: Se il tratto è molto potente in certi contesti, può avere una piccola limitazione narrativa o una debolezza occasionale (es. "potente ma arrogante"). Tieni conto della **campagna**: un tratto utilissimo in una storia può essere marginale in un'altra.
     

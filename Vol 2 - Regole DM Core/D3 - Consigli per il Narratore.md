@@ -1,6 +1,7 @@
 ---
-tags: [core]
-date: 2026-12-14
+tags:
+  - core
+date: 2026-12-18
 ---
 # Consigli per il Narratore
 

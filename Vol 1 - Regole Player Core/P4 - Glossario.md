@@ -11,7 +11,7 @@ date: 2026-12-17
 
 - **Complicazione**: Un ostacolo o imprevisto narrativo causato dalla spesa di un ⚫ estratto. Spinge la storia avanti, influenzando l’eroe o la scena senza penalità durature (es. un alleato si rivela inaffidabile).
 
-- **Difficoltà**: Il numero **minimo di ⚪** da estrarre per superare una **Prova** (di base **1**: Facile; poi Impegnativa 2, Ardua 3, Eccezionale 4+). Non confonderla con il **Rischio** (⚫ nel sacchetto) né con la **Soglia Critica**.
+- **Difficoltà**: Il numero **minimo di ⚪** da estrarre per superare una **Prova** (di base **1**: Normale; poi Impegnativa 2, Ardua 3, Eccezionale 4+). Non confonderla con il **Rischio** (⚫ nel sacchetto) né con la **Soglia Critica**.
 
 - **Eroe**: Il personaggio controllato da un giocatore, il cui destino è plasmato dalle scelte, dai rischi e dalle estrazioni dei **Token**.
 
@@ -21,7 +21,7 @@ date: 2026-12-17
 
 - **Prova**: Un’azione significativa del tuo eroe con esito incerto, risolta estraendo **Token** dal sacchetto. Può portare a successi, fallimenti, **Complicazioni** o **Sventure**.
 
-- **Prova Cruciale**: Una **Prova** speciale (DLC Evoluzione) che segna una svolta nello sviluppo dell’eroe. In caso di **successo** puoi migliorare un tratto, aggiungerne uno o apprendere una **Lezione**; in caso di **fallimento**, a discrezione del Narratore, puoi cambiare un tratto, ricevere una **Sventura**, e talvolta guadagnare comunque un tratto nuovo.
+- **Prova Cruciale**: Una **Prova** speciale che segna una svolta nello sviluppo dell’eroe. In caso di **successo** puoi migliorare un tratto, aggiungerne uno o apprendere una **Lezione**; in caso di **fallimento**, a discrezione del Narratore, puoi cambiare un tratto, ricevere una **Sventura**, e talvolta guadagnare comunque un tratto nuovo.
 
 - **Rischio**: Valore da **1 a 6** che il Narratore assegna alla scena: determina quanti **⚫** entrano di base nel sacchetto. Rappresenta ostilità, caos e pressione della scena — non quanti ⚪ servono per farcela.
 
@@ -29,7 +29,7 @@ date: 2026-12-17
 
 - **Sventura**: Una penalità narrativa causata dalla spesa di uno o più ⚫, che aggiunge ⚫ extra a **Prove** future in contesti specifici. Può essere risolta con un’azione narrativa o una **Prova**. Non è un Tratto.
 
-- **Status Tematico**: Un modificatore applicato dal Narratore prima di una **Prova**, che altera le regole di estrazione per riflettere lo stato mentale o l’ambiente dell’eroe (es. **Ottimismo**, **Adrenalina/Paura**, **Confusione**, **Distrazione/Fatica**).
+- **Status Tematico**: Un modificatore applicato dal Narratore prima di una **Prova**, che altera le regole di estrazione per riflettere lo stato mentale o l’ambiente dell’eroe (es. **Ottimismo**, **Paura**, **Confusione**, **Distrazione**, e **Fatica**).
 
 - **Token**: I gettoni bianchi (⚪) e neri (⚫) estratti dal sacchetto per determinare l’esito di una **Prova**. I ⚪ rappresentano il potenziale dell’eroe, i ⚫ gli ostacoli.
 
@@ -49,13 +49,13 @@ date: 2026-12-17
     
 - **Specializzazione**: Un'expertise mirata e molto specifica, collegata a un'**Abilità** (che a sua volta appartiene a un **Fondamentale**, formando il ramo completo dello _skill tree_). Attivare una Specializzazione coinvolge l'intero ramo fino al Fondamentale (fino a **+3⚪** massimi sul singolo ramo, senza doppio conteggio del padre; di norma si attiva **una sola Specializzazione per prova**).
     
-- **Lezione**: Un'abilità speciale o intuizione sbloccata (spesso a seguito di una _Prova Cruciale_ o di un momento significativo) che opera sui movimenti dei **Token** o sulla dinamica della prova in contesti specifici. Non fa parte dei quattro livelli standard dell'albero di tratti, quindi non aggiunge automaticamente **+1⚪** al sacchetto. Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
+- **Lezione**: Un'abilità speciale o intuizione sbloccata (spesso a seguito di una _Prova Cruciale_ o di un momento significativo) che opera sui movimenti dei **Token** o sulla dinamica della prova in contesti specifici. Non fa parte dei tre livelli standard dell'albero di tratti, quindi non aggiunge automaticamente **+1⚪** al sacchetto. Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
 
 ---
 
 ### Muovere i Token
 
-Poiché ci sono ben 12 modi di spostare i Token durante una prova, ti proponiamo la seguente tabellina per definire in modo inequivocabile la nomenclatura dei movimenti per quando crei una nuova Lezione.
+Al di là di aggiungere/rimuovere i Token dal sacchetto, ci sono ben 12 modi di spostare i Token durante una prova, ti proponiamo la seguente tabellina per definire in modo inequivocabile la nomenclatura dei movimenti per quando crei una nuova Lezione.
 
 | **Da \ A**    | **Sacchetto** | **Estratti** | **Bruciati** | **Collocati** |
 | ------------- | ------------- | ------------ | ------------ | ------------- |

@@ -41,28 +41,30 @@ date: 2026-12-17
 
 Userai i **TRATTI** del tuo personaggio per superare le prove. Assicurati di descrivere in dettaglio in quali contesti questi entrano in gioco, perché ciascun tratto _favorevole_ aggiungerà 1⚪️ nel sacchetto, e ti darà una migliore probabilità di superare la prova!
 
-I tratti si dividono in quattro tipi:
+I tratti si dividono in cinque tipi:
 
 - **Archetipo**: questo tratto unico rappresenta la tua identità; ti descrive in poche parole.
     
-- **Fondamentale**: come ti descriverebbero gli altri? Quali qualità ha il tuo personaggio? Di solito, questi tratti molto generici e diversi tra loro sono quelli con cui inizi l'avventura.
+- **Fondamentale**: come ti descriverebbero gli altri? Quali qualità ha il tuo personaggio? Di solito, questi tratti molto generici e diversi tra loro sono quelli con cui inizi l'avventura, ma puoi anche ottenerne di nuovi nel corso della campagna.
     
 - **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’Abilità. Ogni Abilità è collegata ad un Fondamentale, che si attiva assieme ad essa.
     
-- **Specializzazione**: se hai imparato qualcosa di molto specifico, e sei esperto di qualche campo, hai una Specializzazione. Ogni Specializzazione è collegata ad un'Abilità, che si attiva assieme ad essa.
+- **Specializzazione**: se hai imparato qualcosa di molto specifico, e sei esperto di qualche campo, hai una Specializzazione. Ogni Specializzazione è collegata ad un'Abilità, e si attiva assieme ad essa. Essendo dei tratti molto specifici, di solito ne userai solo uno per prova.
+    
+- **Lezione**: un tratto speciale che ottieni a seguito di una Prova Cruciale. Non aggiunge 1⚪️ nel sacchetto, ma ha un effetto speciale che puoi usare una volta per sessione.
 
 I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un sottoinsieme di un'Abilità, e ogni Abilità è un sottoinsieme di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti da 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti da 3⚪️ in totale). 
 Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perchè stai usando 3 tratti, non 4.
 L'**Archetipo** resta invece un tratto trasversale e generale, svincolato dalla gerarchia a rami.
 
-Il numero di tratti che hai (inclusi archetipo e lezioni incluse), va a definire il **Livello del tuo Personaggio**.
+Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Livello del tuo Personaggio**.
 
-| Fase                            | Cosa fanno Giocatore e Narratore                                                                                                              |
-| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1. Concetto e Archetipo**     | Definisci nome, descrizione e un **Archetipo** (una parola o sintesi che dica chi è il personaggio nel mondo).                                |
-| **2. Tratti iniziali**          | Scegli i **Fondamentali** di partenza (ed eventuali **Abilità** iniziali), chiarendo in quali contesti entrano in gioco.                      |
-| **3. Bilanciamento e Sventure** | Il Narratore verifica che i tratti non siano troppo generici; si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
-| **4. Punto di Partenza**        | Decidete i **Punti Tesoro** di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                      |
+| Fase                            | Cosa fanno Giocatore e Narratore                                                                                                                                                                                                            |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **1. Concetto e Archetipo**     | Definisci nome, descrizione e un **Archetipo** (una parola o sintesi che dica chi è il personaggio nel mondo).                                                                                                                              |
+| **2. Tratti iniziali**          | Scegli i **Fondamentali** di partenza (ed eventuali **Abilità** iniziali), chiarendo in quali contesti entrano in gioco.                                                                                                                    |
+| **3. Bilanciamento e Sventure** | Il Narratore verifica che i tratti non siano troppo sbilanciati; i Fondamentali devono essere distinti tra loro, e le Abilità devono essere più specifiche. Si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
+| **4. Punto di Partenza**        | Decidete i **Punti Tesoro** di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                                                                                                                    |
 
 > **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
 
@@ -145,7 +147,7 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 
 **Come funziona la Soglia Critica?**
 
-1. Dopo aver annunciato **Difficoltà** e **Rischio**, il **NARRATORE** dichiara anche la **Soglia Critica**; 
+1. Dopo aver annunciato **Rischio** e **Difficoltà**, il **NARRATORE** dichiara opzionalmente anche la **Soglia Critica**; 
     
 2. Affronti la **PROVA** normalmente: costruisci il sacchetto ed estrai.
     
@@ -161,7 +163,7 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 | ...            | ...                                                    |
 
 
-> **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortale da “restare in piedi” (Difficoltà 1, Rischio Alto, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 6).
+> **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (Rischio Alto, Difficoltà 1, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 5).
 
 > **📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite da non superare**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
 
@@ -280,9 +282,14 @@ Collocare un ⚪ è una risorsa preziosa, ma limitata. Richiede un successo, un 
 Quando svolgi una **PROVA** che coinvolge almeno un tratto con un **TOKEN** collocato, **devi spendere** uno dei **TOKEN** aggiungendolo al sacchetto prima dell’estrazione, come se fosse un ⚪ normale.
 
 Regole:
+- Di base non puoi COLLOCARE i ⚫, ma alcune regole (come le Lezioni) ti permettono di farlo.
 - Puoi **COLLOCARE** **al massimo un solo** **⚪ e un** ⚫ **per TRATTO**.
 - In una qualsiasi **PROVA** futura, puoi **usare al più uno dei TOKEN collocati**.
 - Una volta estratto, il **TOKEN** collocato **non ritorna automaticamente** sul Tratto: se vuoi ricollocarlo, devi farlo nuovamente spendendo un ⚪ dopo un successo.
+
+Per esempio, in una prova hai usato *Tiro con l'Arco* e *Tiro con l'Arco Agonistico*, un'abilità che ti da un bonus specificatamente durante una competizione. Se hai successo, e ti avanzano ⚪, puoi collocarli su uno del due tratti, tipo su *Tiro con l'Arco*. La prossima volta che userai quel tratto, puoi aggiungere il ⚪ al sacchetto per una maggiore probabilità di successo.
+
+> **📌 NOTA**: A discrezione del Narratore, se un giocatore può usare un Token collocato, deve usarlo (fino a un massimo di uno per prova), per evitare l'accumulo eccessivo.
 
 ---
 

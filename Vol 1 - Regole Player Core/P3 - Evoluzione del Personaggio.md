@@ -93,35 +93,51 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
 > **📌 NOTA**: La lezione conta come tratto, ma non ti da il solito +1⚪ che ti danno gli altri tratti.
 
 ---
-
 ## Aggiungere un Tratto 🌱
 
-> _Non tutti i cambiamenti sono miglioramenti di ciò che già esiste. A volte l’eroe scopre o sviluppa una capacità completamente nuova, frutto di impegno prolungato o di un momento di svolta._
+> _Non tutti i cambiamenti sono miglioramenti di ciò che già esiste. A volte l'eroe scopre o sviluppa una capacità completamente nuova, frutto di impegno prolungato o di un momento di svolta._
 
-Il Narratore può concedere un **nuovo Tratto** in due momenti principali:
+Aggiungere un tratto significa **ampliare lo _skill tree_** del personaggio con qualcosa che prima non c'era. Il Narratore può concedere un **nuovo Tratto** in due momenti:
 
-- Dopo una **Prova Cruciale** in caso di **successo** (scelta del giocatore); in caso di **fallimento**, solo se il Narratore lo concede come crescita amara
-- Dopo un **periodo prolungato di pratica** durante un Time-skip o tra una sessione e l’altra (ideale con il DLC Gestionale)
+- Dopo una **Prova Cruciale** con **successo** (a scelta del giocatore). In caso di **fallimento**, solo se il Narratore lo concede come crescita amara.
+    
+- Dopo un **periodo prolungato di pratica**, durante un Time-skip o tra una sessione e l'altra (ideale con la *Campagna Gestionale*, dove uno Slot Tempo gestito con costanza può trasformarsi in un tratto).
 
-Ecco come funziona:
-1. Il giocatore propone un nuovo Tratto coerente con le esperienze recenti del personaggio.
-2. Il Narratore valuta e collabora per raffinarlo, assicurandosi che sia **chiaro, specifico e narrativamente significativo**.
-3. Il nuovo Tratto viene aggiunto alla scheda e funziona come gli altri: aggiunge **1⚪** quando rilevante.
+### Dove si aggancia il nuovo tratto
 
+Ogni nuovo tratto occupa un posto preciso nell'albero:
+
+- **Nuova Abilità**: ciò che il personaggio ha *imparato*. Si aggancia a un **Fondamentale che il personaggio possiede già**. Di solito è la scelta più naturale.
+    
+- **Nuova Specializzazione**: un'expertise ancora più specifica. Si aggancia a un'**Abilità che il personaggio possiede già**.
+    
+- **Nuovo Fondamentale**: i Fondamentali sono qualità innate, ma dopo una svolta narrativa importante, il Narratore può concedere un Fondamentale come *scoperta* di una qualità finora rimasta latente. Deve essere nettamente distinto dagli altri, **senza *overlap***.
+
+Il nuovo tratto funziona come gli altri: aggiunge **1⚪** quando è rilevante, e attiva insieme a sé i tratti del proprio ramo (vedi *Regole Base*).
+
+### Come procedere
+
+1. Il giocatore propone un nuovo tratto coerente con le esperienze recenti del personaggio.
+     
+2. Il Narratore valuta e collabora per raffinarlo, assicurandosi che sia **chiaro, coerente con il ramo a cui si aggancia e narrativamente significativo**.
+     
+3. Il tratto viene aggiunto alla scheda, con il suo posto nell'albero.
 
 #### Ruolo del Narratore nel Bilanciamento
 
-Il Narratore ha il compito di guidare questo processo con saggezza:
+Il Narratore guida questo processo con saggezza:
 
-- **Specificità**: Evita tratti troppo forti **e** generici (“Carismatico”, “Intelligente”). Un buon Fondamentale è generico senza essere troppo vantaggioso, mentre una Specializzazione deve essere forte ma molto di nicchia.
+- **Specificità**: Evita tratti troppo forti **e** generici ("Carismatico", "Intelligente"). Un buon Fondamentale è generico senza essere troppo vantaggioso, mentre una Specializzazione deve essere forte ma molto di nicchia.
     
-- **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta.
+- **Varietà e distinzione**: Assicurati che i tratti del personaggio siano vari. I Fondamentali non devono sovrapporsi tra loro, e le Abilità dello stesso Fondamentale (come le Specializzazioni della stessa Abilità) devono coprire ambiti distinti.
     
-- **Equilibrio**: Se il tratto è molto potente in certi contesti, può avere una piccola limitazione narrativa o una debolezza occasionale (es. “potente ma arrogante”).
+- **Coerenza**: Il nuovo tratto deve emergere naturalmente dalla storia vissuta e stare davvero sotto il suo genitore: una Specializzazione è un sottoinsieme della sua Abilità, un'Abilità lo è del suo Fondamentale.
+    
+- **Equilibrio**: Se il tratto è molto potente in certi contesti, può avere una piccola limitazione narrativa o una debolezza occasionale (es. "potente ma arrogante"). Tieni conto della **campagna**: un tratto utilissimo in una storia può essere marginale in un'altra.
     
 - **Frequenza**: Non concedere troppi nuovi tratti in poco tempo. Una buona cadenza è 1 nuovo tratto ogni certo numero di Prove Cruciali o Time-skip.
     
-- **Crescita organica**: Incoraggia i giocatori a collegare il nuovo tratto al loro Archetipo o alle Lezioni già acquisite.
+- **Crescita organica**: Incoraggia i giocatori a legare il nuovo tratto alla storia del loro eroe, collegandolo narrativamente al suo Archetipo o alle Lezioni già acquisite.
 
 #todo spostare in Consigli per il Narratore?
 
@@ -129,33 +145,37 @@ Il Narratore ha il compito di guidare questo processo con saggezza:
 
 ## Migliorare un Tratto ✨
 
-> _La vera crescita non sta nel far salire un numero astratto accanto a un nome, ma nel modo in cui le tue esperienze trasformano ciò che sei e approfondiscono ciò che sai fare._
+> _La vera crescita non sta nel far salire un numero astratto accanto a un nome, ma nel modo in cui le tue esperienze trasformano ciò che sei._
 
-Nel sistema di _New Beginning_, un tratto evolve in due modi: **scendendo lungo il ramo** del tuo _skill tree_ (aggiungendo un'Abilità legata a un Fondamentale, o una Specializzazione legata a un'Abilità; vedi _§ Aggiungere un Tratto_), oppure **trasformandosi nel significato** a seguito delle vicende vissute in campagna.
+Migliorare un tratto **non aggiunge nulla all'albero**. Un tratto che il personaggio ha già **cambia significato**, a seguito delle vicende vissute in campagna. Non ci sono livelli: un tratto trasformato dà sempre **+1⚪** quando è favorevole. Cambia ciò che rappresenta, non quanto pesa.
 
-#### Evoluzione Narrativa
+### Evoluzione Narrativa
 
-Un tratto esistente può cambiare forma, sfumatura o orientamento dopo una **Prova Cruciale** o un arco narrativo intenso — **sia in bene sia in male**. Non si tratta necessariamente di un potenziamento o di una punizione, ma di un segno autentico di ciò che il personaggio ha attraversato.
+Un tratto esistente può cambiare forma, sfumatura o orientamento dopo una **Prova Cruciale** (in caso di successo *o* di fallimento) o un arco narrativo intenso, **sia in bene sia in male**. Non si tratta necessariamente di un potenziamento o di una punizione, ma di un segno autentico di ciò che il personaggio ha attraversato.
 
-Il **Narratore** collabora con il giocatore per trovare la trasformazione più coerente, ma ha l'ultima parola su questioni di equilibrio e chiarezza.
+Il **Narratore** collabora con il giocatore per trovare la trasformazione più coerente, ma ha l'ultima parola su equilibrio e chiarezza.
 
-A seguito di maturazione e consapevolezza, i tratti possono migliorare **In meglio**; il nuovo tratto riflette una crescita positiva, una maggiore padronanza di sé o una nuova apertura verso il mondo.
+Il tratto **resta al suo posto nell'albero**: se evolve un Fondamentale, le sue Abilità restano agganciate; se evolve un'Abilità, restano le sue Specializzazioni. Il Narratore verifica che i tratti collegati siano ancora coerenti con la nuova forma, e può chiedere di adeguarli.
+
+**In meglio.** A seguito di maturazione e consapevolezza, il tratto riflette una crescita positiva, una maggiore padronanza di sé o una nuova apertura verso il mondo.
 
 - _Testardo_ → _Risoluto_
-	
+    
 - _Sfortunato_ → _Fortuna del Disperato_
-	
+    
 - _Diffidente_ → _Selettivo ma Leale_
 
-Dopo una sconfitta o un duro colpo, i tratti possono **peggiorare**; il tratto porta il peso di un tradimento, di un errore o di una pressione costante, restringendo il contesto favorevole o esponendo di più il personaggio al lato scomodo (eventuali `⚫`).
+**In peggio.** Dopo una sconfitta o un duro colpo, il tratto porta il peso di un tradimento, di un errore o di una pressione costante. Restringe il contesto favorevole o espone di più il personaggio al lato scomodo (eventuali `⚫`).
 
 - _Fiducioso_ → _Cauto con gli Stranieri_ (dopo un tradimento)
-	
+    
 - _Ambizioso_ → _Ossessionato dal Profitto_ (dopo una perdita o una rivalità)
-	
+    
 - _Generoso_ → _Calcolatore_ (dopo essere stato sfruttato)
 
 > **📌 NOTA:** Un'evoluzione narrativa "in peggio" non trasforma automaticamente il tratto in una **Sventura**: resta un tratto del tuo personaggio che continua a dare **+1⚪** quando è favorevole, ma riflette una sfumatura più spigolosa che il Narratore può chiamare in causa come risvolto negativo (+1⚫) quando la scena lo richiede.
+
+#todo aggiungere effetti speciali tipo lezione?
 
 ---
 

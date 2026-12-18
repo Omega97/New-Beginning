@@ -26,12 +26,10 @@ Ad ogni Tratto del tuo personaggio puoi associare uno **Slot Asset**: un possedi
 - Una biblioteca privata o un laboratorio artigianale
 - Un favore presso una gilda o una famiglia nobile
 
-**Regole:**
-- Gli Asset devono essere coerenti con il Tratto a cui sono collegati (ma non necessariamente identici).
-- Un Asset ben gestito può aggiungere 1⚪ nelle prove in cui è rilevante. 
-- Se l’Asset viene messo in gioco e la prova fallisce gravemente, il Narratore può infliggere una **Sventura** legata a esso (es. “Bottega Danneggiata”, “Contatto Scomparso”).
+Un Asset ben gestito può aggiungere 1⚪ nelle prove in cui è rilevante. Però, se l’Asset viene messo in gioco e la prova fallisce gravemente, il Narratore può infliggere una **Sventura** legata a esso (es. “Bottega Danneggiata”, “Contatto Scomparso”).
 
-**Nota:** Non tutti i tratti devono avere uno Slot Asset. Quelli più importanti e sviluppati avranno la priorità.
+
+> **📌 NOTA:** Non tutti i tratti devono avere uno Slot Asset. Quelli più importanti e sviluppati avranno la priorità.
 
 ---
 
@@ -55,9 +53,9 @@ Hai a disposizione **3 Slot Tempo**. Questi rappresentano le aree principali su 
 
 ## Punti Tesoro 💎
 
-I **Punti Tesoro** (PT, 🔹) sono l'unità con cui il gioco misura la ricchezza del tuo personaggio. Ogni PT corrisponde a un'approssimativa **quantità prestabilita di crediti** della campagna (dollari, monete d'oro, ecc...), scelta dal Narratore all'inizio del gioco. Servono a una cosa sola: **semplificare i numeri**. Il Narratore e i giocatori hanno un'idea del prezzo delle cose di valore, e lo traducono in PT e smettono di tenere conti dettagliati. 
+I **Punti Tesoro** (PT, 🔹) sono l'unità con cui il gioco misura la ricchezza del tuo personaggio. Ogni 🔹 corrisponde a un'approssimativa **quantità prestabilita di crediti** della campagna (dollari, monete d'oro, ecc...), scelta dal Narratore all'inizio del gioco. Servono a una cosa sola: **semplificare i numeri**. Il Narratore e i giocatori hanno un'idea del prezzo delle cose di valore, e lo traducono in 🔹 e smettono di tenere conti dettagliati. 
 
-I PT si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non si tiene conto delle spese *infime*, perché appesantirebbero il gioco. Il focus è sulle spese che danno al tuo personaggio un vantaggio o un tornaconto personale significativo. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
+I 🔹 si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non si tiene conto delle spese *infime*, perché appesantirebbero il gioco. Il focus è sulle spese che danno al tuo personaggio un vantaggio o un tornaconto personale significativo. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
 
 #todo trivial expenses, tornaconto personale significativo = PT
 
@@ -67,7 +65,6 @@ Facciamo un altro esempio. Se sei un contadino, in una campagna dove ogni sessio
 
 Alla fine di ogni sessione, il Narratore dovrà tenere traccia dei profitti e dei costi di ogni personaggio. In questa versione semplificata, ti basta scorrere su ogni asset/impiego del personaggio, e sommare e sottrarre i relativi costi/guadagni.
 
-#todo PT o 🔹
 
 #todo quanto rende ogni asset? si decide quando lo ottieni, con una prova.
 

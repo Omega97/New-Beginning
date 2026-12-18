@@ -1,18 +1,18 @@
 ---
 tags:
-date: 2026-12-14
+date: 2026-12-18
 ---
-# DLC
+# Elenco DLC
 
 > Contenuti opzionali per personalizzare l’esperienza di **New Beginning**. Usa solo ciò che serve alla tua campagna.
 
-**Nota:** *Gestionale* (Vol 2) e *Evoluzione del Personaggio* (Vol 3) non sono più DLC: fanno parte delle **regole core** in `Regole/`.
+Le regole **Gestionali** e quelle di **Evoluzione del Personaggio** fanno parte del sistema core: non sono contenuti opzionali né DLC.
 
 ---
 
-| File                        | Descrizione                                                                                                            |
-| --------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **[DLC PvP](DLC%20PvP.md)** | Conflitto tra giocatori e scontri diretti: **Prova di Gruppo**, Punti Vita, **Combattimento**, **Prova Contrapposta**. |
-
+|File|Descrizione|
+|---|---|
+|[**DLC PvP**](DLC%20PvP.md)|Regole opzionali per conflitti diretti tra personaggi: **Prova di Gruppo**, Punti Vita, **Combattimento** e **Prova Contrapposta**.|
+|[**Adattare New Beginning per Altri Giochi**](Adattare%20New%20Beginning%20per%20Altri%20Giochi.md)|Indicazioni per utilizzare il sistema in ambientazioni e giochi di ruolo differenti.|
 
 ---

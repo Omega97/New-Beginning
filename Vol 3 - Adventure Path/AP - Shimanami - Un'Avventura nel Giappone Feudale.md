@@ -1,6 +1,7 @@
 ---
-tags: [storia]
-date: 2026-12-14
+tags:
+  - storia
+date: 2026-12-18
 ---
 #todo highlights della campagna, con esempi di ciascuna meccanica del manuale
 

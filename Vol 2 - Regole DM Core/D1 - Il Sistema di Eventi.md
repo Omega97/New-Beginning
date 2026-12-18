@@ -4,7 +4,7 @@ date: 2026-12-14
 ---
 # Sistema di Eventi
 
-> *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il Narratore dà respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
+> *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il tu -- il Narratore -- dai respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
 
 Gli **Eventi** sono una meccanica per **discretizzare** il flusso degli avvenimenti: invece di raccontare ogni singolo giorno, il Narratore può offrire ai giocatori una serie di **svolte narrative** che scandiscono il ritmo della campagna. Ogni Evento è un'opportunità per progredire, reagire, cambiare.
 
@@ -30,9 +30,9 @@ Un Evento può essere:
 
 ## Tipi di Evento
 
-| Svolta (personale)   | Descrizione                                                                                                      | Esempio                                                                                                  |
+| Evento               | Descrizione                                                                                                      | Esempio                                                                                                  |
 | :------------------- | :--------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------- |
-| 🎉 **Evento**        | Un festival, un incendio, un naufragio… un avvenimento che coinvolge l'intera comunità e invita tutti a reagire. | Lo tsunami del '38 si abbatte sulla costa; il tempio di Kanemura organizza una processione di preghiera. |
+| 🎉 **Avvenimento**   | Un festival, un incendio, un naufragio… un avvenimento che coinvolge l'intera comunità e invita tutti a reagire. | Lo tsunami del '38 si abbatte sulla costa; il tempio di Kanemura organizza una processione di preghiera. |
 | ℹ️ **Informazione**  | Una rivelazione utile, nascosta o dimenticata.                                                                   | Un pescatore ti racconta di una grotta segreta dove si nasconde un contrabbandiere.                      |
 | 📦 **Opportunità**   | Si presenta un'occasione vantaggiosa e inaspettata.                                                              | Un mercante in difficoltà vende una partita di tè raro a metà prezzo.                                    |
 | 🔎 **Scoperta**      | Trovi un luogo, un oggetto o un segreto celato.                                                                  | Durante una passeggiata, trovi antiche incisioni rupestri che parlano di un tesoro nascosto.             |
@@ -63,26 +63,27 @@ Quando un Evento viene proposto, il giocatore decide come reagire. Il **NARRATOR
 
 **Fasi della risoluzione:**
 
-1. **Descrizione**: Il Narratore descrive l'Evento e ciò che il personaggio percepisce.
+1. **Descrizione**: Descrivi l'Evento e ciò che il personaggio percepisce.
+     
 2. **Decisione**: Il giocatore decide come affrontare l'Evento (es. "Investigo l'incendio", "Accetto la missione del monaco", "Cerco di trarre vantaggio dall'opportunità").
-3. **Prova**: Il Narratore fissa **Difficoltà**, **Rischio** e, se necessario, la **Soglia Critica**.
+     
+3. **Prova**: Fissa **Difficoltà**, **Rischio** e, se necessario, la **Soglia Critica**.
+     
 4. **Estrazione**: Il giocatore costruisce il sacchetto, estrae i token e determina l'esito (Successo Totale, Successo Parziale, Fallimento Parziale, Fallimento Totale).
-5. **Spesa dei Token**: Il giocatore spende i token per superare la prova, migliorare la scena, creare complicazioni o subire sventure.
-6. **Narrazione**: Il Narratore descrive l'esito e come l'Evento si sviluppa.
+     
+5. **Spesa dei Token**: Il giocatore spende i Token per superare la prova, migliorare la scena, creare complicazioni o subire sventure.
+     
+6. **Narrazione**: Descrivi l'esito e come l'Evento si risolve.
+
 
 **Esito di un Evento:**
 
 - **Successo**: Il personaggio ottiene ciò che cercava (es. scopre l'informazione, completa la missione, supera l'imprevisto).
+    
 - **Fallimento**: L'Evento si risolve in modo negativo (es. l'incendio si estende, la missione fallisce, il contrabbandiere ti ruba il carico).
+    
 - **Complicazioni o Sventure**: Anche in caso di successo, i ⚫ spesi possono creare conseguenze durature (es. il monaco ti dà l'incenso, ma ti chiede un favore futuro).
 
-| Fase                            | Cosa succede                                                                                                                                                                                                                            |
-| ------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1. Innesco e Descrizione**    | Il Narratore descrive la scena.                                                                                                                                                                                                         |
-| **2. Impostazione della Prova** | Il Narratore dichiara il **Rischio** (quanti ⚫ ci sono nel sacchetto). Se serve, dichiara anche **Difficoltà** (quanti ⚪ devi estrarre per superare la prova) e **Soglia Critica** (quanti ⚫ puoi estrarre senza uscire di scena).      |
-| **2. Decisione**                | Descrivi come vuoi affrontare la prova.                                                                                                                                                                                                 |
-| **4. Estrazione e Spesa**       | Si costruisce il sacchetto. Decidi quanti token estrarre (estraili tutti assieme).                                                                                                                                                      |
-| **5. Esito e Aggiornamento**    | Verifica l'esito della prova; spendi i ⚪ necessari per superare la prova. Scegli in che modo spendere gli altri token (collocare su un tratto, complicazione, sventura...), e fatti raccontare dal Narratore come si conclude la prova. |
 
 #nota nel Vol 2 parliamo al Narratore in seconda persona (diamo del *tu*)
 

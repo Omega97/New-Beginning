@@ -6,7 +6,7 @@ date: 2026-12-14
 
 > _Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente._
 
-Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti troppo generici e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
+Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti genericamente utili in ogni constesto, e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
 
 | Fase                           | Cosa fa il Narratore                                                                                                                          |
 | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ Il Rischio (1–6) decide quanti **⚫** entrano di base nel sacchetto: ostilit�
 
 ### Lezioni
 
-Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo adusabili. 
+Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo abusabili. 
 
 #todo Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).
 
@@ -58,25 +58,25 @@ Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), m
 
 ### Tratti Negativi come Metodo di Bilanciamento
 
-Come giocatore puoi proporre qualsiasi tratto, ma sta al narratore bilanciare la campagna. Certi tratti potrebbero risultare troppo genericamente utili, e tutti vorrebbero usarli, risultando in personaggi che si assomigliano, e con un ⚪ in più in ogni prova. Se proprio vuoi un tratto particolare, puoi chiedere al narratore di bilanciarlo con un *tratto negativo extra* ad esso collegato, che ti darà anche un ⚫ in alcune prove.
+Il giocatore può proporre qualsiasi tratto, ma sta al Narratore bilanciare la campagna. Certi tratti potrebbero risultare troppo genericamente utili, e tutti vorrebbero usarli, risultando in una *carcinizzazione* dei personaggi (tutti con tratti che si assomigliano, tipo *"Carismatico", "Persuasivo", "Intelligente", "Astuto", "Agile", "Resistente", "Coraggioso"*...), e con un ⚪ in più nella maggior parte delle prove. 
+
+Se il giocatore proprio vuole un tratto particolare, puoi bilanciarlo con una Sventura, che gli darà anche un ⚫ in alcune prove. Ricorda che non stai segnando il giocatore per sempre—i tratti negativi si possono migliorare nell'arco della campagna, dando un'opportunità narrativa speciale al personaggio. 
+
+Dall'altro lato, se hai una campagna dove hai già concesso dei tratti che ritieni sbilanciati col senno di poi, non c'è problema—puoi decidere di modificare un tratto abusato in modo da riflettere la percezione che hai del personaggio. Per esempio, un giocatore *"Carismatico"* che va in giro a persuadere tutti può diventare **"Opportunista"**. Oppure, il giocatore sta abusando il fatto di essere *"Forzuto"*; di questo passo, il tratto potrebbe diventare **"Prepotente"**. Ricorda solo di dare un preavviso al giocatore ogni volta che consideri un cambiamento così drastico—la scelta deve stare nelle sue mani.
+
+Ricorda, anche se sta a te decidere cos'è giusto e cosa è bilanciato, dai spazio creativo ai giocatori invece di bloccarli. In questo gioco, il limite è l'immaginazione; contratta, proponi, e sii aperto a compromessi.
 
 *Vedi esempi in [[eD3 - Consigli per il Narratore]]*
-
-#todo ricordare che i tratti negativi si possono migliorare?
 
 #todo aggiungere papirone di consigli di Nic e Peter
 
 #todo occhio quando tutti si specializzano per fare la stessa cosa
 
-#todo occhio ai tratti forti in base alla campagna.
-
 ---
 
 ### Premiare i Tratti
 
-Abbiamo parlato di come punire tratti troppo generici. Vale anche il contrario; un giocatore potrebbe desiderare un tratto, che però è molto situazionale. Come narratore, puoi rendere questa scelta più appetibile aggiungendo un bonus. Per esempio, concorda con il giocatore che comincerà la campagna con un ⚪ su quel tratto, in modo da dargli un piccolo vantaggio la prossima volta che lo userà.
-
-#todo quando entrano in gioco la difficoltà è ridotta (già scritto?) bianco i secondo luogo
+Abbiamo parlato di come punire quando i tratti vengono abusati. Vale anche il contrario; un giocatore potrebbe desiderare un tratto che però è molto situazionale. In quel caso hai diverse opzioni; puoi farlo cominciare con una Specializzazione invece di un Fondamentale, oppure puoi aggiungere farlo cominciare con ⚪ su quel tratto. In alternativa, lo fai cominciare con una Lezione che ridurrà la difficoltà della prova una volta per sessione. Premia i tratti dei giocatori che stanno creando un bel personaggio invece di guardare puramente all'ottimizzazione.
 
 ---
 
@@ -100,11 +100,7 @@ Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti de
 
 #todo Scopo del gioco: dichiarare esplicitamente se il gioco è cooperativo, competitivo o ibrido (allineare anche Vol 2 intro e README). (è ibrido, decidono i giocatori)
 
-#todo Creazione personaggio: manca un flusso esplicito (quanti tratti all’inizio, come bilanciarli, come scriverli in modo efficace); guida passo-passo per giocatori e Narratore.
-
-#todo una prova per Tornare in scena?
-
-#todo tornare in scena con un personaggio diverso?
+#todo una prova per Tornare in scena? tornare in scena con un personaggio diverso?
 
 #todo specializzarsi prima e generalizzare dopo? incentivare uscire dalla comfort zone. Il DM ha il controllo sul generale tema delle prove
 

@@ -6,7 +6,7 @@ date: 2026-12-14
 
 ---
 
-### 🎉 Evento — Lo Tsunami
+### 🎉 Avvenimento — Lo Tsunami
 
 Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portarli assieme, o di ribaltare le sorti della partita.
 
@@ -123,7 +123,7 @@ Un evento che coinvolge tutti i giocatori potrebbe essere l'occasione per portar
 
 ## Integrazione con il Volume Gestionale
 
-Il **Sistema di Eventi** è particolarmente utile in campagne gestionali (Vol 2). Durante un Time-skip, gli Eventi diventano il motore principale della narrazione:
+Il **Sistema di Eventi** è particolarmente utile in campagne gestionali. Durante un Time-skip, gli Eventi diventano il motore principale della narrazione:
 
 1. **Prima del Time-skip**: Il Narratore prepara una lista di Eventi che accadranno durante il salto temporale.
 2. **All'inizio della prossima sessione**: Ogni giocatore affronta uno o più Eventi legati ai propri **Slot Tempo** e **Slot Asset**.

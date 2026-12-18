@@ -6,7 +6,7 @@ date: 2026-12-14
 
 ---
 
-### Salire di Livello dell'Asset - Il Negozio di Onigiri 
+### Salire di Tier dell'Asset - Il Negozio di Onigiri 
 
 **Nuovo asset:** Un personaggio vuole aprire un negozio di *onigiri*. Potresti farlo partire da un semplice *"Chiosco di onigiri I"*. In questo caso, una singola prova, magari un **evento** (tipo l'apertura del chiosco) ne deciderà la rendita, che sarà proporzionale sia ad un valore che stabilisci per un asset di questo tipo, che all'esito della prova stessa.
 

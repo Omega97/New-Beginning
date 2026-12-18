@@ -6,10 +6,13 @@ date: 2026-12-14
 
 > *Per stimolare la tua curiosità e la creatività ...*
 
+
+#todo idea: lista di cose particolari che sembrano borderline ma che probabilmente sono bilanciate, tipo una sventura compensa un'abilità in più
+
 ---
 
 ### Campagna asincrona 1 v All 
-- un giocatore (*villain*) parte da una situazione privilegiata rispetto agli altri; è un antagonista buffato, con abilità, alleati, etc...
+- due gruppi: un giocatore (*villain*) parte da una situazione privilegiata rispetto agli altri; è un antagonista buffato, con abilità, alleati, etc...
 - sconfiggere il *villain* porta alla fine della campagna
 - gli altri giocatori sono coalizzati, e cercano di sconfiggerlo
 - durante ciascun time-skip si svolgono **due sessioni**; una con il *villain*, e una con tutti gli altri
@@ -79,7 +82,7 @@ date: 2026-12-14
 
 ---
 
-# Spie...
+## Spie...
 
 #todo 
 

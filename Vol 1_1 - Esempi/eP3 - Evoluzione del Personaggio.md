@@ -1,10 +1,9 @@
 ---
-tags: [esempi]
-date: 2026-11-17
+tags:
+  - esempi
+date: 2026-11-18
 ---
-# Esempi
-
-> Esempi allineati a **Regole · Vol 3 — Evoluzione del Personaggio**. Stesso ordine dei capitoli del volume.
+# Esempi di Evoluzione del Personaggio
 
 ---
 
@@ -12,185 +11,246 @@ date: 2026-11-17
 
 ### Successo – **Il Discorso al Consiglio**
 
-> **Giocatore**: *“Questa è una **Prova Cruciale**: se convinci il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.”*
+> **Giocatore**: _«Questa è una_ **_Prova Cruciale_**_: se convinco il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.»_
 > 
-> **Narratore**: *“D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (3⚫). Soglia Critica 6.”*
+> **Narratore**: _«D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (2⚫). Soglia Critica 4 (se estrai 5⚫ o più, sei fuori).»_
 
-1. **Descrivi**: *“Parlo a cuore aperto: mostro le mappe, cito i morti di inverno, chiedo fiducia.”*
+1. **Descrivi**: _«Parlo a cuore aperto: mostro le mappe, cito i morti di inverno, chiedo fiducia.»_
     
-2. **Sacchetto**:
+2. **Costruisci il sacchetto**:
     
-	* 3⚫ (Rischio Medio)
-	    
-	* 3⚪ (Tratti: *Persuasivo*, *Empatico*, Archetipo *Voce del Quartiere*) 
-	  → **Sacchetto**: ⚪⚪⚪⚫⚫⚫
+    - 2⚫ dal Rischio Medio.
+        
+    - 3⚪ dai Tratti pertinenti:
+        
+        - Fondamentale _Empatico_: +1⚪.
+            
+        - Fondamentale _Carismatico_ → Abilità _Persuasivo_: +2⚪ complessivi.
+            
+    - L'Archetipo _Voce del Quartiere_ non viene conteggiato in questa prova: non è il suo contributo a convincere il Consiglio.
+        
     
-3. Estrai 3 **TOKEN**: ⚪⚪⚫ → **SUCCESSO PARZIALE** ✅ (2⚪ ≥ Difficoltà 2; c’è 1⚫)
+    **Sacchetto iniziale**: ⚪⚪⚪⚫⚫
+    
+3. **Estrai 3 TOKEN**: ⚪⚪⚫ → **SUCCESSO PARZIALE** ✅ (2⚪ ≥ Difficoltà 2; è presente 1⚫).
     
 4. **Spendi i TOKEN**:
-     
-	* 2⚪ → superi la **PROVA**
-	    
-	* 1⚫ → **COMPLICAZIONE** (il finanziamento arriva, ma con un ispettore del Consiglio al seguito)
+    
+    - 2⚪ → superi la PROVA.
+        
+    - 1⚫ → COMPLICAZIONE: il finanziamento arriva, ma il Consiglio impone un proprio ispettore al seguito della spedizione.
+        
 
+**Crescita (scegli una, in collaborazione con il Narratore):**
 
-**Crescita (scegli una, in collaborazione col Narratore):**
+|Opzione|Esempio di esito|
+|---|---|
+|**Aggiungere un nuovo tratto**|Nuova Abilità _Oratoria al Consiglio_, collegata al Fondamentale _Empatico_ già presente nella scheda.|
+|**Scendere lungo un ramo**|Aggiungere una Specializzazione all'Abilità _Persuasivo_, ad esempio _Arringhe davanti alle autorità_.|
+|**Evoluzione narrativa**|_Introverso_ → _Si Butta nella Discussione_: cambia il modo in cui Mira affronta le situazioni sociali.|
+|**Imparare una Lezione**|Una Lezione legata all'esperienza, con un effetto speciale utilizzabile una volta per sessione.|
 
-| Opzione                                                       | Esempio di esito                                                                                          |
-| ------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Aggiungere un nuovo Fondamentale**                          | Un nuovo **Fondamentale** distinto (senza *overlap*) oppure un'Abilità legata a un Fondamentale esistente |
-| **Scendere lungo un ramo** (nuova Abilità o Specializzazione) | Nuova Abilità legata a un Fondamentale: *Oratoria al Consiglio* (specifica, non generica)                 |
-| **Migliorare un tratto**                                      | Es. *Introverso* → *Si Butta* (prova a conversare senza pensare troppo alle conseguenze)                  |
-| **Imparare una Lezione**                                      | Es. *Dream Team* o *Veggente* (vedi sotto)                                                                |
-
-
-> **Narratore**: *“Il voto passa. Mira non è più solo una faccia nel mercato: ha un nome nella sala del Consiglio — e un ispettore che la osserverà da vicino.”*
+> **Narratore**: _«Il voto passa. Mira non è più solo una faccia nel mercato: ha un nome nella sala del Consiglio — e un ispettore che la osserverà da vicino.»_
 
 ---
 
 ### Fallimento “fecondo” – **Il Tradimento al Molo**
 
-> **Giocatore**: *“Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crolla.”*
+> **Giocatore**: _«Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crolla.»_
 > 
-> 
-> **Narratore**: *“Difficoltà 2. Rischio Alto (4⚫). Soglia Critica 2.”*
+> **Narratore**: _«Difficoltà 2. Rischio Alto (3⚫). Soglia Critica 2.»_
 
-1. **Descrivi**: *“Mi nascondo tra le casse e spio i contatti.”*
+1. **Descrivi**: _«Mi nascondo tra le casse e spio i contatti.»_
     
-2. **Sacchetto**:
-     
-	* 4⚫ (Rischio Alto)
-	  
-	* 2⚪ (Tratti: *Furtivo*, *Fiducioso*)
-	  → **Sacchetto**: ⚪⚪⚫⚫⚫⚫
+2. **Costruisci il sacchetto**:
     
-3. Estrai 3 **TOKEN**: ⚪⚫⚫ → **FALLIMENTO PARZIALE** 🔻 (1⚪ < Difficoltà 2)
+    - 3⚫ dal Rischio Alto.
+        
+    - 3⚪ dai Tratti pertinenti:
+        
+        - Fondamentale _Agilità_ → Abilità _Furtivo_: +2⚪ complessivi.
+            
+        - Fondamentale _Fiducioso_: +1⚪.
+            
+    
+    **Sacchetto iniziale**: ⚪⚪⚪⚫⚫⚫
+    
+    _Nota: Furtivo attiva anche il suo Fondamentale genitore. Non si conta una sola volta l'Abilità e si ignora il Fondamentale: il ramo completo vale +2⚪._
+    
+3. **Estrai 3 TOKEN**: ⚪⚫⚫ → **FALLIMENTO PARZIALE** 🔻 (1⚪ non raggiunge la Difficoltà 2).
     
 4. **Spendi i TOKEN**:
-     
-	* 1⚫ → **SVENTURA** *Tradito al Molo* (1⚫ extra nelle prove con quella rete criminale)
-	    
-	* 1⚫ → **COMPLICAZIONE** (i contrabbandieri sanno che c’eri)
-
+    
+    - 1⚫ → SVENTURA _Tradito al Molo_: aggiungi 1⚫ nelle prove che coinvolgono quella rete criminale.
+        
+    - 1⚫ → COMPLICAZIONE: i contrabbandieri si accorgono di essere stati spiati.
+        
 
 **Crescita a discrezione del Narratore (uno o più):**
 
-| Opzione                                                   | Esempio                                                                                                                                                                                   |
-| --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Evoluzione narrativa di un tratto** (in bene o in male) | *Fiducioso* → *Cauto con gli Stranieri*                                                                                                                                                   |
-| **Sventura significativa**                                | *Tradito al Molo* ⚫ (già dalla spesa; non è un tratto, ma un vincolo a lungo termine)                                                                                                     |
-| **Nuovo tratto “amaro”** (qualche volta)                  | Nuova Abilità/tratto: *Ombra del Molo* — conosci i segnali del contrabbando, ma ti brucia ancora (eventuali risvolti scomodi si gestiscono come complicazioni `⚫` o evoluzione narrativa) |
+|Opzione|Esempio|
+|---|---|
+|**Evoluzione narrativa di un tratto**|_Fiducioso_ → _Cauto con gli Stranieri_: dopo il tradimento, Mira diventa più prudente.|
+|**Sventura significativa**|_Tradito al Molo_ ⚫: già acquisita attraverso la spesa del token. Non è un tratto dello skill tree.|
+|**Nuovo tratto “amaro”**|Nuova Abilità _Segnali del Contrabbando_, collegata al Fondamentale _Perspicace_ già presente nella scheda: Mira impara a riconoscere codici, orari e falsi fondi al porto.|
 
-> **Narratore**: *“Non salvi il carico. Perdi un amico. Ma da stasera leggi le ombre del porto in un altro modo: meno ingenuità, più cicatrice utile.”*
+> **Narratore**: _«Non salvi il carico. Perdi un amico. Ma da stasera leggi le ombre del porto in un altro modo: meno ingenuità, più cicatrice utile.»_
 
+**📌 Nota — Fallimento “fecondo” e semplice sventura**
 
-> **📌 Nota (fallimento “fecondo” vs solo sventura):**  
-- **Solo sventura** — esito duro, niente crescita di tratto (es. *Orgoglio Ferito* e basta).  
-- **Fecondo** — il fallimento lascia anche un segno di crescita (tratto piegato, lezione amara, abilità nata dal dolore). Il Narratore sceglie in base a peso narrativo e ritmo di campagna.
+- **Solo sventura** — l'esito è duro, ma non comporta una crescita del personaggio. Ad esempio, _Orgoglio Ferito_ e basta.
+    
+- **Fallimento fecondo** — la sconfitta lascia anche un segno di crescita: un tratto che cambia, una nuova Abilità nata dal dolore o una Lezione amara. Il Narratore decide in base al peso narrativo e al ritmo della campagna.
+    
 
 ---
 
 ## Le Lezioni 📚
 
-La **LEZIONE** è un effetto applicabile in una **PROVA** inerente alla **PROVA CRUCIALE** dalla quale ha avuto origine. Cerca di bilanciare la lezione in modo che non sia applicabile troppo facilmente.
+Una **Lezione** è un tratto speciale ottenuto a seguito di una **Prova Cruciale**. Non è un Fondamentale, un'Abilità o una Specializzazione e, soprattutto, **non aggiunge automaticamente +1⚪ al sacchetto**.
 
-### Quando si attivano le Lezioni - le Fasi della Prova
+Ogni Lezione rappresenta un insegnamento concreto derivato dall'esperienza. Il suo effetto manipola i TOKEN durante una prova pertinente al contesto in cui è stata acquisita.
 
-1. Descrizione della Prova 🗣️ (descrivi cosa vuoi fare) 
-2. Costruzione del sacchetto 🎒
-3. Scegli quanti token estrarre 🤔
-4. Estrai i token ✋
-5. Verifica dell'esito 🔍
-6. Spesa 💸 (scegli come spendere i token)
-7. Descrizione dell'esito 🎭 (il narratore descrive cosa cosa è successo)
+### Come si ottiene e si usa una Lezione
 
-
-### Termini Chiave
-
-- **AGGIUNGERE** / **RIMUOVERE**: dopo aver costruito il sacchetto con i token dati dai tratti e dal rischio, aggiungi/rimuovi token dal sacchetto.
+1. Dopo una **Prova Cruciale**, il giocatore può proporre una Lezione coerente con l'esperienza vissuta.
     
-- **BRUCIARE** vuol dire rimuovere i **TOKEN** dalla prova. Altre lezioni ti permettono di **COLLOCARE** i **TOKEN** in modo particolare.
+2. Il Narratore concorda con il giocatore un nome, un contesto di attivazione e un effetto speciale.
+    
+3. La Lezione viene annotata sulla scheda come tratto speciale: 🟪 **Lezione — Nome**.
+    
+4. Può essere utilizzata **una volta per sessione**, esclusivamente in una prova pertinente al suo contesto.
+    
 
+Una Lezione non è quindi un bonus permanente: il suo valore dipende dall'effetto specifico e dalle condizioni necessarie per attivarlo.
 
-### Lezioni da successo (o neutre)
+### Termini chiave
 
-| LEZIONE                 | Flavor                                                                       | Effetto                                                                                                                                             |
-| ----------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| La Super-luna<br>🎒<br> | *"Solo durante una notte di luna piena..."*                                  | AGGIUNGI 2⚪️ nel sacchetto.                                                                                                                         |
-| Dream Team<br>🎒<br>    | *"Hai imparato che il vero tesoro sono gli amici... o qualcosa del genere."* | AGGIUNGI 1⚪️ nel sacchetto (oltre a quello/i che hai già aggiunto).                                                                                 |
-| Ordine<br>🎒            | *"Ti piace la routine, e tenere tutto ben in ordine."*                       | Prima di estrarre, RIMUOVI 2 ⚪️ e 1 ⚫️ dal sacchetto.                                                                                               |
-| Dividi et Impera<br>✋   | *"La tua ambizione è conquistare e controllare."*                            | Dopo aver estratto, puoi scegliere di scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma dovrai spendere anche i ⚫️ che avevi estratto. |
-| Ultima chance<br>🔍     | *"Hai imparato a non arrenderti mai davanti a un fallimento."*               | Se stai per fallire, puoi scegliere di estrarre ancora un TOKEN.                                                                                    |
-| Veggente<br>🗣️💸       | *"Alcuni la chiamano fortuna, ma tu sai che si sbagliano."*                  | Chiama il numero di ⚪️ che stai per ESTRARRE. Se indovini, i ⚪️ dopo il primo li puoi spendere 2 volte.                                             |
-| "Luck in the end"<br>💸 | *"Quando le cose non vanno secondo i piani c'è una lezione da imparare."*    | Se fallisci parzialmente, puoi comunque COLLOCARE 1⚪️ su un TRATTO che hai usato nella prova.                                                       |
+- **AGGIUNGERE / RIMUOVERE**: dopo aver costruito il sacchetto con i TOKEN forniti dai tratti e dal rischio, aggiungi o rimuovi TOKEN dal sacchetto.
+    
+- **BRUCIARE**: rimuovere TOKEN dalla prova, senza utilizzarli per altri effetti.
+    
+- **COLLOCARE**: assegnare un TOKEN a un tratto secondo le regole previste dall'effetto che lo consente.
+    
 
+### Esempi di Lezioni
 
-### Lezioni da fallimento (peso e complessità)
+Gli esempi seguenti mostrano come una Lezione possa derivare da un'esperienza positiva o negativa. Il nome non determina l'effetto: ogni Lezione deve avere un trigger e un effetto concordati con il Narratore.
 
-Se la **PROVA CRUCIALE** non ha avuto l'effetto desiderato, cerca di far riflettere l'esito negativo sulla nuova **LEZIONE**. Ecco alcuni esempi:
+|Lezione|Contesto e flavor|Effetto|
+|---|---|---|
+|🟪 **Lezione — La Super-luna**|_«Solo durante una notte di luna piena...»_|Se la prova avviene nelle condizioni concordate, AGGIUNGI 2⚪ al sacchetto.|
+|🟪 **Lezione — Dream Team**|_«Hai imparato che il vero tesoro sono gli amici...»_|AGGIUNGI 1⚪ al sacchetto.|
+|🟪 **Lezione — Ordine**|_«Ti piace la routine, e tenere tutto ben in ordine.»_|Prima di estrarre, RIMUOVI 2⚪ e 1⚫ dal sacchetto.|
+|🟪 **Lezione — Dividi et Impera**|_«La tua ambizione è conquistare e controllare.»_|Dopo aver estratto, puoi scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma devi spendere anche i ⚫ che avevi estratto.|
+|🟪 **Lezione — Ultima Chance**|_«Hai imparato a non arrenderti davanti a un fallimento.»_|Se stai per fallire, puoi scegliere di estrarre un altro TOKEN.|
+|🟪 **Lezione — Veggente**|_«Alcuni la chiamano fortuna, ma tu sai che si sbagliano.»_|Prima di estrarre, dichiara quanti ⚪ stai per estrarre. Se indovini, i ⚪ successivi al primo possono essere spesi due volte.|
+|🟪 **Lezione — Luck in the End**|_«Quando le cose non vanno secondo i piani c'è sempre una lezione da imparare.»_|Se fallisci parzialmente, puoi comunque COLLOCARE 1⚪ su un tratto utilizzato nella prova.|
 
-| LEZIONE                     | Flavor                                                                         | Effetto                                                                                                                                                                              |
-| --------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Parsimonia<br>🎒            | *"Ogni centesimo conta, e tu li custodisci con cura."*                         | Prima di estrarre, RIMUOVI un TOKEN dal sacchetto per collocarlo su un TRATTO a tua scelta.                                                                                          |
-| Perseverante<br>🎒          | *"Non ti dai mai per vinto... MAI."*                                           | Rimescola nel sacchetto 1⚫️ che hai estratto, poi estrai un altro TOKEN.                                                                                                             |
-| Pensare in fretta<br>🔍     | *"Non c'è tempo da perdere... prendi una decisione senza pensarci due volte."* | Puoi ritentare l'estrazione, ma a meno di un successo totale, ricevi 1⚫️ in più.                                                                                                     |
-| Esagerato<br>✋🔍            | *"Strafare non è un difetto, è il tuo marchio di fabbrica."*                   | Estrai tutti i TOKEN tranne uno. Se fallisci, rimetti 1⚫️ e 1⚪️ nel sacchetto, e pesca ancora un TOKEN.                                                                              |
-| Coriaceo<br>💸              | *"Hai ottenuto saggezza, e una nuova prospettiva sulla vita."*                 | Se **FALLISCI** una **PROVA**, puoi spendere 1⚫️ per **COLLOCARLO** su un **TRATTO** che hai usato.                                                                                  |
-| Cauto<br>💸                 | *"Dopo l'ultima volta, non correrai mai più rischi inutili..."*                | Dopo che hai verificato l'esito, BRUCIA tutti i ⚪️ che hai estratto, e tutti i ⚫️ tranne uno.                                                                                        |
-| Maniaco del controllo<br>💸 | *"Adori dare ordini, e gli altri faranno meglio a seguirli..."*                | Se hai superato la prova, spendi un ulteriore ⚪️; puoi scegliere di COLLOCARE quanti più ⚪️ e ⚫️ possibili sui tratti che hai usato durante la prova (al più 1 ciascuno per tratto). |
+### Lezioni nate da un fallimento
 
-**📌 Uso:** puoi usare ciascuna Lezione al più **una volta per sessione**, in una prova legata al suo contesto. 
+Una Prova Cruciale fallita può lasciare un insegnamento più amaro. Il vantaggio della Lezione dovrebbe riflettere il costo, il rischio o la difficoltà dell'esperienza.
+
+|Lezione|Contesto e flavor|Effetto|
+|---|---|---|
+|🟪 **Lezione — Parsimonia**|_«Ogni centesimo conta, e tu li custodisci con cura.»_|Prima di estrarre, RIMUOVI un TOKEN dal sacchetto per COLLOCARLO su un tratto a tua scelta.|
+|🟪 **Lezione — Perseverante**|_«Non ti dai mai per vinto... MAI.»_|RIMETTI nel sacchetto 1⚫ estratto, poi estrai un altro TOKEN.|
+|🟪 **Lezione — Pensare in fretta**|_«Non c'è tempo da perdere: prendi una decisione senza pensarci due volte.»_|Puoi ritentare l'estrazione, ma, a meno di un successo totale, ricevi 1⚫ in più.|
+|🟪 **Lezione — Esagerato**|_«Strafare non è un difetto, è il tuo marchio di fabbrica.»_|Estrai tutti i TOKEN tranne uno. Se fallisci, rimetti nel sacchetto 1⚫ e 1⚪, poi estrai ancora un TOKEN.|
+|🟪 **Lezione — Coriaceo**|_«Hai ottenuto saggezza e una nuova prospettiva sulla vita.»_|Se FALLISCI una PROVA, puoi spendere 1⚫ per COLLOCARLO su un tratto utilizzato.|
+|🟪 **Lezione — Cauto**|_«Dopo l'ultima volta, non correrai mai più rischi inutili...»_|Dopo aver verificato l'esito, BRUCIA tutti i ⚪ estratti e tutti i ⚫ tranne uno.|
+|🟪 **Lezione — Maniaco del controllo**|_«Adori dare ordini, e gli altri faranno meglio a seguirli...»_|Se superi la prova, spendi un ulteriore ⚪; puoi COLLOCARE quanti più ⚪ e ⚫ possibili sui tratti utilizzati, al massimo uno per ciascun tratto.|
+
+**📌 Uso:** ciascuna Lezione può essere utilizzata al massimo **una volta per sessione**, in una prova legata al suo contesto.
 
 ---
 
 ## Aggiungere un Tratto 🌱
 
-
 ### Dopo Prova Cruciale (successo) – **La Bottega Sotto Casa**
 
-Mira ha superato una Prova Cruciale per salvare la bottega del quartiere da un esproprio (scelta: **nuovo tratto**, non miglioramento).
+Mira ha superato una Prova Cruciale per salvare la bottega del quartiere da un esproprio. Sceglie di aggiungere un nuovo tratto, anziché modificare uno già esistente.
 
-1. **Proposta del giocatore**: *“Vorrei *Commerciante*.”*  
-2. **Raffinazione col Narratore** (specificità + coerenza): troppo generico → diventa *Mercante del Quartiere Est* (conosce prezzi, debiti e volti di *quel* mercato).  
-3. **In scheda**: Abilità *Mercante del Quartiere Est* — +1⚪ quando trattative, scorte o reputazione locale contano.
+1. **Proposta del giocatore**: _«Vorrei diventare una Commerciante.»_
+    
+2. **Raffinazione con il Narratore**: il concetto è ancora troppo generico. Diventa _Mercante del Quartiere Est_: Mira conosce prezzi, debiti e volti di quel mercato.
+    
+3. **Collegamento allo skill tree**: Mira possiede già il Fondamentale _Perspicace_. La nuova Abilità viene collegata a quel ramo.
+    
 
-> **Narratore**: *“Non sei ‘brava a vendere in generale’: sei la faccia di *quel* angolo di città. Usalo lì, e brillerà.”*
+**In scheda:**
+
+- 🟨 **Fondamentale**: _Perspicace_ (già presente).
+    
+- 🟩 **Abilità**: _Mercante del Quartiere Est_.
+    
+
+Quando Mira affronta trattative, gestisce scorte o sfrutta la propria reputazione locale, il ramo fornisce **+2⚪ complessivi**: +1⚪ dal Fondamentale e +1⚪ dall'Abilità.
+
+> **Narratore**: _«Non sei brava a vendere in generale: sei la faccia di quel preciso angolo di città. Usalo lì, e brillerà.»_
 
 ### Dopo fallimento (crescita amara) – **Cicatrici del Molo**
 
-Dopo *Il Tradimento al Molo*, il Narratore concede un tratto nuovo (non sempre):
+Dopo _Il Tradimento al Molo_, il Narratore può concedere un nuovo tratto, se la crescita è coerente con quanto accaduto.
 
-- *Segnali del Contrabbando* — +1⚪ per leggere codici, orari e falsi fondi al porto;  
-  **limitazione occasionale**: in prove di fiducia “ingenua”, il Narratore può contarlo come ⚫ (*troppo sospettosa*).
+Mira possiede già il Fondamentale _Perspicace_, quindi può sviluppare il ramo con una nuova Abilità:
 
-### Dopo pratica / Time-skip (Vol 2) – **Tre mesi in fucina**
+- 🟩 **Abilità — Segnali del Contrabbando**: permette di leggere codici, orari e falsi fondi al porto.
+    
+- **Effetto narrativo negativo**: in prove che richiedono fiducia ingenua, la sua eccessiva sospettosità può diventare una complicazione ⚫.
+    
 
-Tra sessioni, Kael dedica uno **Slot Tempo** (Gestionale) a lavorare con un fabbro.
+La nuova Abilità non è un Fondamentale autonomo: si collega a _Perspicace_ e, quando pertinente, attiva il ramo per **+2⚪ complessivi**.
 
-1. **Proposta**: *Fabbro*.  
-2. **Raffinazione**: *Lame e Chiodi del Distretto Sud* (non “Forte” / non “Artigiano” generico).  
-3. **Cadenza**: il Narratore accetta perché c’è pratica prolungata e storia; non concede un secondo tratto nuovo la sessione dopo.
+### Dopo pratica / Time-skip – **Tre mesi in fucina**
 
-**📌 Bilanciamento (promemoria dalle regole):** specifici, coerenti, non troppi in poco tempo (~1 ogni 3–5 Prove Cruciali o pochi Time-skip).
+Tra una sessione e l'altra, Kael dedica uno Slot Tempo a lavorare con un fabbro.
+
+1. **Proposta**: _«Voglio imparare a forgiare armi.»_
+    
+2. **Raffinazione**: dopo tre mesi di pratica, il Narratore propone l'Abilità _Lame e Chiodi del Distretto Sud_, più specifica di un generico _Fabbro_.
+    
+3. **Collegamento allo skill tree**: se Kael possiede già il Fondamentale _Manualità_, la nuova Abilità viene collegata a quel ramo.
+    
+4. **Cadenza**: il Narratore accetta la crescita perché è sostenuta da pratica prolungata e da una storia coerente. Non concede automaticamente un altro tratto dopo il successivo Time-skip.
+    
+
+**📌 Bilanciamento:** i nuovi tratti devono essere specifici, coerenti e non troppo frequenti. Come riferimento, il Narratore può concedere una crescita ogni 3–5 Prove Cruciali o dopo alcuni Time-skip significativi.
 
 ---
 
 ## Migliorare un Tratto ✨
 
-> Nel sistema di *New Beginning*, un tratto non sale di livello con un `+2⚪` su un singolo tratto, ma evolve **scendendo lungo un ramo** dello *skill tree* (`Fondamentale` $\supset$ `Abilità` $\supset$ `Specializzazione`, con attivazione cumulativa fino a **+3⚪** massimi sul singolo ramo senza doppio conteggio del padre) oppure attraverso l'**Evoluzione Narrativa** (in bene o in male).
+In _New Beginning_, migliorare un tratto non significa assegnargli semplicemente +2⚪. La crescita meccanica avviene sviluppando lo **skill tree**:
 
-#### Evoluzione Narrativa (in bene o in male)
+`Fondamentale → Abilità → Specializzazione`
 
-Trasforma o sfuma il tratto a seguito di ciò che il personaggio ha vissuto — **sia in bene** (maturazione, lucidità, nuova apertura) **sia in male** (indurimento, cautela estrema, peso del passato). Non è necessariamente un potenziamento o una punizione, ma un cambiamento coerente con la storia.
+Ogni livello aggiunge il proprio contributo quando il ramo è pertinente alla prova:
 
-| Orientamento | Prima        | Dopo                      | Contesto                                                                                                                                            |
-| ------------ | ------------ | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **In bene**  | *Testardo*   | *Risoluto*                | Ha tenuto duro in un assedio morale, senza diventare ostinato cieco                                                                                 |
-| **In bene**  | *Sfortunato* | *Fortuna del Disperato*   | I disastri gli aprono spiragli strani                                                                                                               |
-| **In bene**  | *Coraggioso* | *Coraggio Misurato*       | Non meno coraggioso: sceglie *quando* rischiare                                                                                                     |
-| **In male**  | *Fiducioso*  | *Cauto con gli Stranieri* | Dopo un tradimento (vedi Prova Cruciale al molo)                                                                                                    |
-| **In male**  | *Persuasivo* | *Lingua del Mercato*      | Meno “parlo bene ovunque”, più “convinco *qui*” (con risvolti scomodi gestiti come complicazioni `⚫` quando la cautela o il cinismo giocano contro) |
+- Fondamentale: +1⚪.
+    
+- Fondamentale + Abilità: +2⚪ complessivi.
+    
+- Fondamentale + Abilità + Specializzazione: +3⚪ complessivi.
+    
 
-> **Esempio breve**: dopo il fallimento al molo, *Fiducioso* non scompare e non diventa una Sventura: ha un'**evoluzione narrativa in male** verso *Cauto con gli Stranieri*. Mantiene il suo ruolo di tratto quando la prudenza aiuta, mentre eventuali intoppi legati all'eccesso di diffidenza si gestiscono come complicazioni `⚫` o nuove sfumature nella scena.
+Il Fondamentale genitore non viene mai conteggiato due volte. Il massimo contributo di un singolo ramo è quindi **+3⚪**.
 
----
+La crescita può anche avvenire attraverso l'**Evoluzione Narrativa**, che modifica il significato di un tratto senza necessariamente aumentarne il contributo meccanico.
+
+### Evoluzione Narrativa (in bene o in male)
+
+Trasforma o sfuma un tratto a seguito di ciò che il personaggio ha vissuto: può rappresentare maturazione, consapevolezza e apertura, oppure indurimento, cautela e peso del passato.
+
+|Orientamento|Prima|Dopo|Contesto|
+|---|---|---|---|
+|**In bene**|_Testardo_|_Risoluto_|Ha tenuto duro in un assedio morale, senza diventare ostinato alla cieca.|
+|**In bene**|_Sfortunato_|_Fortuna del Disperato_|Dopo tanti disastri, impara a riconoscere spiragli inattesi.|
+|**In bene**|_Coraggioso_|_Coraggio Misurato_|Non è meno coraggioso: ha imparato a scegliere quando rischiare.|
+|**In male**|_Fiducioso_|_Cauto con gli Stranieri_|Dopo un tradimento, impara a non concedere fiducia troppo facilmente.|
+|**In male**|_Persuasivo_|_Lingua del Mercato_|Meno «so parlare bene ovunque», più «so convincere le persone di questo mercato».|
+
+> **Esempio breve:** dopo il fallimento al molo, _Fiducioso_ evolve in _Cauto con gli Stranieri_. Non scompare e non diventa una Sventura: resta un tratto che può essere utile quando la prudenza aiuta, ma la diffidenza eccessiva può diventare una complicazione ⚫ quando la situazione richiede apertura e fiducia.
+
+L'Evoluzione Narrativa non è automaticamente un potenziamento o una penalità: rappresenta il cambiamento del personaggio e il modo in cui la sua storia si riflette sulla scheda.
+

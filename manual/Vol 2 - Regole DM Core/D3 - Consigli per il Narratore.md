@@ -1,60 +1,48 @@
 ---
 tags:
   - core
-date: 2026-12-18
+date: 2026-12-19
 ---
 # Consigli per il Narratore
 
 > _Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente._
 
-Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti genericamente utili in ogni constesto, e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
+Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti genericamente utili in ogni contesto, e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
 
-| Fase                           | Cosa fa il Narratore                                                                                                                          |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| **1. Apertura e Time-skip**    | Inquadra il punto della storia, gestisce l'eventuale salto temporale e fa emergere le conseguenze delle sessioni precedenti.                  |
-| **2. Svolgimento delle Scene** | Alterna scene di gioco attivo, prove e **2–3 Eventi** per giocatore, lasciando spazio alle scelte e all'iniziativa.                           |
-| **3. Risoluzione e Tensione**  | Calibra Difficoltà, Rischio, Soglia Critica e Status, favorendo la narrazione condivisa su Complicazioni, Sventure e uscite/rientri in scena. |
-| **4. Chiusura e Preparazione** | Aggiorna schede, Asset, Tier ed Eventi in sospeso, e allinea la *timeline* per la sessione o il giro successivo.                              |
-#todo aggiungere alla tabella?
+| Fase                              | Cosa fa il Narratore                                                                                                                          |
+| --------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| Costruire il Mondo e i Personaggi | Scrivi una descrizione dettagliata del mondo, con intrighi, sorprese e NPC. Collabora con i giocatori per aiutarli a creare i loro personaggi |
+| Gestire le Prove                  | Apertura e time-skip, svolgimento della prova, risoluzione della scena                                                                        |
+| Book-keeping                      | Aggiorna schede, Asset, Tier ed Eventi in sospeso, e allinea la *timeline* per la sessione o il giro successivo.                              |
 
 ---
 
-## Bilanciare la Campagna
+## Narrativa Condivisa
 
+Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena, ma mantieni l’ultima parola per coerenza. 
 
-### Impostare la Difficoltà
-
-La Difficoltà è il numero di ⚪ che servono per superare la prova (di base 1). Alza la soglia solo quando l’azione deve davvero “costare” un risultato forte. Non confonderla con il **Rischio** né con la **Soglia Critica**.
-
----
-
-### Impostare il Rischio
-
-Il Rischio (1–6) decide quanti **⚫** entrano di base nel sacchetto: ostilità, caos e pressione della scena.
+#todo espandi
 
 ---
 
-### Calibrare la Soglia Critica
+## I Tipi di Campagna
 
-È il massimo di **⚫ estratti** che tolleri **senza** uscire di scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.
+Il motore del gioco regge bene strutture molto diverse: ciò che cambia davvero è chi condivide gli obiettivi, come gestisci i conflitti d'interesse e quanto è "sporca" la posta in gioco.
 
----
-
-### Lezioni
-
-Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo abusabili. 
-
-#todo Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).
-
----
-
-### Bilanciare Complicazioni e Sventure
-
-Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), mentre le Sventure devono sfidare l’eroe senza bloccarlo. Collabora con i giocatori per rendere le conseguenze significative ma non punitive.
+* **Cooperativa:** I giocatori sono in un unico gruppo. Tutti remano verso lo stesso obiettivo (es. un'avventura o un arco narrativo condiviso). Il pericolo è nel mondo, ma il peso emotivo cade sulle scelte collettive: usa le Complicazioni per creare dilemmi morali ("salviamo il villaggio o il carico?") più che PvP implicito.
+    
+* **A gruppi (fazioni / crew):** Due o più squadre che non si conoscono tra di loro. Tieni traccia di *timeline* e ganci separati per fazione: le scene parallele funzionano benissimo se chiudono su un punto di frizione comune.
+    
+* **Tutti contro tutti:** All'inizio della campagna, nessun giocatore sa dei personaggi altrui; vince chi sopravvive o chi centra per primo il proprio criterio (meglio con obiettivi vari, così non diventa solo una gara di logoramento). Dichiara in anticipo cosa significa un'Uscita di Scena per evitare eliminazioni premature troppo punitive.
+    
+* **Tutti contro uno:** Un gruppo di personaggi affronta un nemico. Questo antagonista è a sua volta un personaggio, ma ha a disposizione risorse superiori (anche un giocatore nel ruolo di Master/Boss). Bilancia con asimmetria di ritmo e obiettivi — più Slot Tempo o Eventi per l'Uno, ma Soglia Critica chiara e colpi di scena che non dipendano solo dai numeri.
 
 ---
 
-## I Tratti
+## La Creazione dei Personaggi
+
+
+#todo consiglio Peter: Lasciare i tratti che uno vuole, ma più rischio dell'endgame da parte del Narratore
 
 
 ### Tratti Negativi come Metodo di Bilanciamento
@@ -77,35 +65,83 @@ Ricorda, anche se sta a te decidere cos'è giusto e cosa è bilanciato, dai spaz
 
 ### Premiare i Tratti
 
-Abbiamo parlato di come punire quando i tratti vengono abusati. Vale anche il contrario; un giocatore potrebbe desiderare un tratto che però è molto situazionale. In quel caso hai diverse opzioni; puoi farlo cominciare con una Specializzazione invece di un Fondamentale, oppure puoi aggiungere farlo cominciare con ⚪ su quel tratto. In alternativa, lo fai cominciare con una Lezione che ridurrà la difficoltà della prova una volta per sessione. Premia i tratti dei giocatori che stanno creando un bel personaggio invece di guardare puramente all'ottimizzazione.
+Abbiamo parlato di come punire quando i tratti vengono abusati. Vale anche il contrario; un giocatore potrebbe desiderare un tratto che però è molto situazionale. In quel caso hai diverse opzioni; puoi farlo cominciare con una Specializzazione invece di un Fondamentale, oppure puoi farlo cominciare con un ⚪ già collocato su quel tratto. In alternativa, lo fai cominciare con una Lezione che ridurrà la difficoltà della prova una volta per sessione. Premia i tratti dei giocatori che stanno creando un bel personaggio invece di guardare puramente all'ottimizzazione.
+
+---
+
+## Bilanciare la Campagna
+
+
+#todo priority: consiglio di Peter: essere più cattivi con i giocatori per exploitare le loro debolezze. In questo modo, anche una build ottimale avrebbe problemi (non lasciare tutti fare quel che vogliono). Per esempio, contro uno carismatico lo mettiamo in guai con challenge fisiche, o ad uno buildato atletico lo sottoponi a difficoltà di legge.
+
+---
+
+### Impostare il Rischio
+
+Il Rischio (1–6) decide quanti **⚫** entrano di base nel sacchetto: ostilità, caos e pressione della scena.
+
+#todo espandi
+
+---
+
+### Impostare la Difficoltà
+
+La Difficoltà è il numero di ⚪ che servono per superare la prova (di base 1). Alza la soglia solo quando l’azione deve davvero “costare” un risultato forte. Non confonderla con il **Rischio** né con la **Soglia Critica**.
+
+#todo espandi
+
+---
+
+### Calibrare la Soglia Critica
+
+La Soglia Critica è il massimo di ⚫ che puoi estrarre senza subire un'Uscita di Scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.
+
+#todo espandi
+
+---
+
+### Lezioni
+
+Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo abusabili. 
+
+#todo Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).
+
+#todo espandi
+
+---
+
+### Bilanciare Complicazioni e Sventure
+
+Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), mentre le Sventure devono sfidare l’eroe senza bloccarlo. Collabora con i giocatori per rendere le conseguenze significative ma non punitive.
 
 ---
 
 ## Il Sistema di Eventi
 
 - **Non sovraccaricare**: 2-3 Eventi a giocatore per sessione sono sufficienti per dare ritmo senza appesantire.
+    
 - **Legali agli Slot Tempo**: Ogni Evento dovrebbe toccare un'area della vita del personaggio, rendendo le scelte significative.
+    
 - **Crea varietà**: Alterna Eventi positivi (opportunità, scoperte) e negativi (imprevisti, intrighi) per mantenere la tensione.
+    
 - **Lascia spazio alla scelta**: I giocatori dovrebbero poter decidere se affrontare un Evento, ignorarlo, o rimandarlo a più tardi.
+    
 - **Usa gli Eventi come gancio per trame future**: Un Evento risolto può aprirne altri, creando una rete di storie interconnesse.
 
----
-
-## Altro
-
-### Narrativa Condivisa
-
-Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena, ma mantieni l’ultima parola per coerenza.
-
----
-
-#todo Scopo del gioco: dichiarare esplicitamente se il gioco è cooperativo, competitivo o ibrido (allineare anche Vol 2 intro e README). (è ibrido, decidono i giocatori)
-
-#todo una prova per Tornare in scena? tornare in scena con un personaggio diverso?
-
-#todo specializzarsi prima e generalizzare dopo? incentivare uscire dalla comfort zone. Il DM ha il controllo sul generale tema delle prove
+#todo consiglio di Vito: spice things up, dai ai giocatori quello che loro piace
 
 #todo incentivare azioni ruolistiche che non hanno un impatto economico importante (tanto ti si possono anche ritorcere contro)
+
+---
+
+## Come Concludere una Campagna
+
+
+#todo consiglio di Vito: esempi di criteri multipli di vittoria, spingono alla varietà nei giocatori, obbiettivi personale, a punti, segreti
+
+---
+
+#todo una prova per Tornare in scena? tornare in scena con un personaggio diverso?
 
 ---
 

@@ -105,6 +105,24 @@ Ogni giocatore può puntare a uno o più di questi titoli.​ La tensione nasce 
 
 ---
 
+## Il Re Tiranno — Campagna Asimmetrica 1 vs Tutti
+
+Un sovrano avido e spietato che non si accontenta di spremere il popolo con le tasse: accumula **monete coniate, gioielli, perle, cammei, atti di proprietà, sigilli notarili e registri di debito** in un caveau che è insieme banca, archivio e arma politica. Il suo potere non è solo militare, ma burocratico-patrimoniale: finché il registro e i preziosi restano sotto il suo controllo, ogni terra, casa e debito appartiene a lui per legge.
+
+### Premessa e Setup Asimmetrico (1 vs N)
+
+- **Il Re Tiranno (PG antagonista):** Parte con più **PT**, un **Tratto extra** per ogni avversario oltre al primo (parità ideale nell'1v1) e, come da manuale, **1 Asset per ciascun Tratto** posseduto.
+    
+- **Il Gruppo (PG ribelli):** Giocano con la creazione standard, ma hanno il vantaggio del numero, dell'iniziativa su più fronti e della possibilità di colpire l'infrastruttura del trono invece di affrontarlo solo in campo aperto.
+
+### Criteri di Vittoria
+
+Dopo un numero predefinito di sessioni: 
+- il gruppo vince se riesce a rimuovere il re dal trono,
+- il re deve completare delle missioni date del Narratore, come racimolare una determinata quantità di monete, o mettere le grinfie su un'opera d'arte.
+
+---
+
 ## Il Collezionista delle Sette Reliquie
 
 - Un nobile straniero (o un ex-monaco corrotto) sta raccogliendo le **Sette Reliquie Sacre** dell'arcipelago,⁮ ciascuna protetta da un tempio,︉ una famiglia o una comunità diversa
@@ -176,17 +194,6 @@ Ogni giocatore può puntare a una o più di queste condizioni. La tensione nasce
 - **Slot Asset**: la nave; **Slot Tempo**: equipaggio, rotta, un affare a terra
 - obiettivo del mondo: ricomporre la flotta (o reclamare il titolo di ammiraglio)
 - sconfiggere i pirati / trovare l'isola del carico perso chiude la campagna
-
----
-
-## Il Carnevale che non Finisce
-- una città in maschera da tre mesi; nessuno mostra il volto, per decreto o per paura
-- campagna asincrona sociale: duelli di etichetta, favori, furti, amori sotto mentite spoglie
-- il fatto che i PC non si conoscano *è* la premessa, non un trucco del Narratore
-- il Carnevale finisce a una data nota; chi ha più influenza (o chi smaschera il Doge) vince
-- variante 1 v All: il *villain* è chi ha imposto il Carnevale, e gioca mascherato tra gli altri
-
- #todo remove?
 
 ---
 

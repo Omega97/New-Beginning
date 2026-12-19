@@ -43,10 +43,10 @@ Tanaka è un personaggio con **3 Fondamentali e 2 Abilità** iniziali. I Fondame
 |_Manualità_|Ha una predisposizione naturale per i lavori pratici e per la manipolazione degli oggetti.|+1⚪ quando deve intervenire manualmente su materiali e oggetti.|
 |_Perspicace_|Nota dettagli e segnali che gli altri tendono a trascurare.|+1⚪ quando deve cogliere particolari, intenzioni o opportunità nascoste.|
 
-|Abilità 🟩|Fondamentale collegato|Descrizione|Effetto|
-|---|---|---|---|
-|_Lavorazione del Legno_|_Manualità_|Sa piallare, intagliare e assemblare manufatti in legno, una competenza sviluppata inizialmente per le necessità dei campi e poi affinata con piccole commissioni.|+1⚪ quando costruisce, ripara o rifinisce oggetti in legno.|
-|_Leggere il Mercato_|_Perspicace_|Ha imparato a osservare i compratori, riconoscere le tendenze e intuire quando conviene vendere o acquistare.|+1⚪ quando valuta la domanda, individua opportunità commerciali o interpreta il comportamento dei clienti.|
+| Abilità 🟩              | Fondamentale collegato | Descrizione                                                                                                                                                        | Effetto                                                                                                    |
+| ----------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------- |
+| _Lavorazione del Legno_ | _Manualità_            | Sa piallare, intagliare e assemblare manufatti in legno, una competenza sviluppata inizialmente per le necessità dei campi e poi affinata con piccole commissioni. | +1⚪ quando costruisce, ripara o rifinisce oggetti in legno.                                                |
+| _Leggere il Mercato_    | _Perspicace_           | Ha imparato a osservare i compratori, riconoscere le tendenze e intuire quando conviene vendere o acquistare.                                                      | +1⚪ quando valuta la domanda, individua opportunità commerciali o interpreta il comportamento dei clienti. |
 
 **Nota sul conteggio dei bonus:** quando Tanaka utilizza _Lavorazione del Legno_, si attiva anche il Fondamentale _Manualità_. Il ramo fornisce quindi **+2⚪ complessivi**, non +1. L'Archetipo _Contadino Instancabile_ non si applica automaticamente: lavorare il legno non è, di per sé, un'attività agricola.
 

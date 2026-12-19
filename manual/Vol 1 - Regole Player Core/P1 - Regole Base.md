@@ -22,13 +22,13 @@ date: 2026-12-18
     
 3. Scheda personaggio, con il nome del personaggio, descrizione, possedimenti, **SVENTURE** e alcuni **TRATTI** iniziali, tra cui: 
      
-	- Un **ARCHETIPO**: definisce chi è il tuo eroe, e il suo ruolo nel mondo.  
+	- Un **ARCHETIPO** 🟥: definisce chi è il tuo eroe, e il suo ruolo nel mondo.  
 	    
-	- I **FONDAMENTALI**: descrivono le qualità personali, emotive o morali del personaggio. Di solito sono i tratti di partenza. Comincia con 3 Fondamentali (più o meno a seconda di quanto principiante o esperto è il tuo personaggio).
+	- I **FONDAMENTALI** 🟨: descrivono le qualità personali, emotive o morali del personaggio. Di solito sono i tratti di partenza. Comincia con 3 Fondamentali (più o meno a seconda di quanto principiante o esperto è il tuo personaggio).
 	    
-	- Le **ABILITÀ**: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio, comincia con una sola Abilità (o più, se il tuo personaggio è già esperto). Non preoccuparti -- avrai modo di aggiungerne altre durante la campagna.
+	- Le **ABILITÀ** 🟩: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio, comincia con una sola Abilità (o più, se il tuo personaggio è già esperto). Non preoccuparti -- avrai modo di aggiungerne altre durante la campagna.
 	    
-	- Le **SPECIALIZZAZIONI**: ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
+	- Le **SPECIALIZZAZIONI** 🟦: ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
 
 
 > **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi ***Evoluzione del personaggio: Abilità Speciali - Le Lezioni***.
@@ -54,7 +54,7 @@ I tratti si dividono in cinque tipi:
     
 - **Lezione**: un tratto speciale che ottieni a seguito di una Prova Cruciale. Non aggiunge 1⚪️ nel sacchetto, ma ha un effetto speciale che puoi usare una volta per sessione.
 
-I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti da 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti da 3⚪️ in totale). 
+I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti dà 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti dà 3⚪️ in totale). 
 Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perchè stai usando 3 tratti, non 4.
 L'**Archetipo** resta invece un tratto trasversale e generale, svincolato dalla gerarchia a rami.
 

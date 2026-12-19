@@ -26,9 +26,8 @@ date: 2026-11-18
         - Fondamentale _Empatico_: +1⚪.
             
         - Fondamentale _Carismatico_ → Abilità _Persuasivo_: +2⚪ complessivi.
-            
-    - L'Archetipo _Voce del Quartiere_ non viene conteggiato in questa prova: non è il suo contributo a convincere il Consiglio.
         
+    - L'Archetipo _Voce del Quartiere_ non viene conteggiato in questa prova: non è il suo contributo a convincere il Consiglio.
     
     **Sacchetto iniziale**: ⚪⚪⚪⚫⚫
     
@@ -39,7 +38,7 @@ date: 2026-11-18
     - 2⚪ → superi la PROVA.
         
     - 1⚫ → COMPLICAZIONE: il finanziamento arriva, ma il Consiglio impone un proprio ispettore al seguito della spedizione.
-        
+
 
 **Crescita (scegli una, in collaborazione con il Narratore):**
 

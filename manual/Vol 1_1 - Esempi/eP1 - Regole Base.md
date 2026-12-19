@@ -1,11 +1,11 @@
 ---
 tags:
   - esempi
-date: 2026-12-17
+date: 2026-12-18
 ---
 # Esempi sulle Regole Base
 
-> _In questo capitolo troverai esempi di Archetipi, Fondamentali, Abilità e Specializzazioni, oltre ad alcune schede personaggio complete e situazioni di gioco. L'obiettivo è mostrarti come costruire il tuo eroe e sfruttare i suoi tratti durante le prove._
+> _In questo capitolo troverai esempi di Tratti: Archetipi, Fondamentali, Abilità e Specializzazioni. Ci sono anche alcune schede personaggio complete e situazioni di gioco. L'obiettivo è mostrarti come costruire il tuo eroe e sfruttare i suoi tratti durante le prove._
 
 ---
 

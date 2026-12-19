@@ -8,17 +8,19 @@ date: 2026-12-14
 
 ### Salire di Tier dell'Asset - Il Negozio di Onigiri 
 
-**Nuovo asset:** Un personaggio vuole aprire un negozio di *onigiri*. Potresti farlo partire da un semplice *"Chiosco di onigiri I"*. In questo caso, una singola prova, magari un **evento** (tipo l'apertura del chiosco) ne deciderà la rendita, che sarà proporzionale sia ad un valore che stabilisci per un asset di questo tipo, che all'esito della prova stessa.
+Ad **inizio campagna**, un personaggio vuole aprire un negozio di *onigiri*. Potresti farlo partire da un semplice *"Chiosco di onigiri I"*. In questo caso, una singola prova, magari un **evento** (tipo *"L'Apertura del Chiosco"*) ne deciderà la rendita, che sarà proporzionale sia ad un valore che stabilisci per un asset di questo tipo, che all'esito della prova stessa.
 
-**Upgrade:** Quando il personaggio sarà pronto per un *upgrade*, un altro **evento** deciderà la qualità del nuovo asset. In questo caso, potresti proporre al personaggio di espandere lo staff, o di acquistare un locale. La prova avrà a che fare con questo cambiamento, e stabilirà la rendita del suo nuovo *"Negozio di Onigiri II"*.
+Quando il personaggio sarà pronto per un ***upgrade***, un altro **evento** deciderà la qualità del nuovo asset. In questo caso, potresti proporre al personaggio di espandere lo staff, o di acquistare un locale. La prova avrà a che fare con questo cambiamento, e stabilirà la rendita del suo nuovo *"Negozio di Onigiri II"*.
 
 **Altre Prove:** Un giocatore potrebbe essere soddisfatto dell'esito dell'ultima prova. Magari, l'upgrade del suo negozio è stato un gran successo, e riceve la visita di molti clienti ogni giorno. Se la situazione sembra un po' stagnante, ricorda che come narratore puoi sempre decidere di inventare una prova a riguardo. Puoi porre una difficoltà di fronte all'eroe, come per esempio un imprevisto. Per esempio, un altro negozio entra in competizione con lui, oppure il riso comincia a scarseggiare, e l'eroe dovrà trovare un modo alternativo di procurarsi il riso per i suoi deliziosi *onigiri*. Questo potrebbe spingerlo ad esplorare vie più rischiose ma interessanti.
+
+#todo esempio pratico con i PT
 
 ---
 
 ## Le Epoche
 
-In quanto *Narratore*, spetta a te scegliere quanto finemente vuoi dividere il progresso dei giocatori. Quelli che seguono sono solo degli esempi di come potrebbe svolgersi il progresso dei giocatori nel Giappone feudale in base all'archetipo che sceglieranno.
+In quanto *Narratore*, spetta a te scegliere quanto finemente vuoi suddividere il progresso dei giocatori. Quelli che seguono sono degli esempi di come potrebbe svolgersi il progresso dei giocatori nel *Giappone feudale* in base all'archetipo che sceglieranno:
 
 #### Mercante
 - **Epoca 1** - Carretto e cavallo. Sei povero, quindi lo guidi da solo.
@@ -47,5 +49,7 @@ In quanto *Narratore*, spetta a te scegliere quanto finemente vuoi dividere il p
 - **Epoca 3** - Hai una ciurma tutta tua. Decidi di nuovo tu cosa fare
 - **Epoca 4** - La tua ciurma è più numerosa, e hai reclutato guardie e mercenari sull'isola, che sono disposti a seguire i tuoi ordini alla lettera.
 - **Epoca 5** - Endgame: La tua influenza sulla situazione geo-politica dell'isola mette in dubbio le autorità locali--potresti perfino eseguire un colpo di stato!
+
+#todo altri esempi con più archetipi
 
 ---

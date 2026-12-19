@@ -3,10 +3,6 @@ tags:
   - storia
 date: 2026-12-18
 ---
-#todo highlights della campagna, con esempi di ciascuna meccanica del manuale
-
----
-
 ## I Personaggi
 
 #todo bilanciamento iniziale: quante qualità e quante abilità 
@@ -23,7 +19,7 @@ Per darle un buon margine di manovra iniziale, di investire in apparenze, favori
     
 * **🟨 Fondamentale**: *Fascino e Ascolto*
     
-	* **🟢 Abilità**: *Occhio da Bancone*
+	* **🟩 Abilità**: *Occhio da Bancone*
     
 * **🟨 Fondamentale**: *Ambizione Dorata*
 
@@ -39,7 +35,7 @@ Per darle un buon margine di manovra iniziale, di investire in apparenze, favori
 | *Fascino e Ascolto* | *Il portamento, il sorriso e la cura dei dettagli attirano sguardi e confidenze.* | +1⚪ nelle interazioni sociali in cui il fascino, l'ascolto o la buona impressione contano. |
 | *Ambizione Dorata* | *Ha gli occhi puntati in alto e non si accontenta delle briciole.* | +1⚪ quando agisci per scalare posizioni, curare la tua immagine o avvicinarti a persone influenti. |
 
-| **Abilità 🟢** | **Descrizione** | **Effetto** |
+| **Abilità 🟩** | **Descrizione** | **Effetto** |
 | --- | --- | --- |
 | *Occhio da Bancone* | *Riconosce al volo chi ha bevuto troppo, chi nasconde un segreto o chi finge ricchezza.* | +1⚪ (cumulativo con *Fascino e Ascolto* lungo il ramo) per valutare intenzioni, bugie e status sociale degli interlocutori. |
 
@@ -74,7 +70,7 @@ Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurat
     
 * **🟨 Fondamentale**: *Memoria e Sapienza Antica*
     
-	* **🟢 Abilità**: *Maestro di Sake*
+	* **🟩 Abilità**: *Maestro di Sake*
     
 * **🟨 Fondamentale**: *Disciplina e Sangue Freddo*
 
@@ -89,7 +85,7 @@ Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurat
 | *Memoria e Sapienza Antica*  | *Coltiva un interesse profondo per le tradizioni, le scritture e le radici storiche del mondo.*                    | +1⚪ nelle prove che fanno leva su tradizioni, memorie o sapienza tramandata.              |
 | *Disciplina e Sangue Freddo* | *Mantiene calma, misura e costanza anche quando la situazione si fa tesa.*                                         | +1⚪ quando affronti prove che richiedono pazienza, controllo o lucidità sotto pressione.  |
 
-| **Abilità 🟢**    | **Descrizione**                                                            | **Effetto**                     |
+| **Abilità 🟩**    | **Descrizione**                                                            | **Effetto**                     |
 | ----------------- | -------------------------------------------------------------------------- | ------------------------------- |
 | *Maestro di Sake* | *Conosce i tempi della fermentazione, e sa come produrre dell'ottimo sake* | +1⚪ quando produci o offri sake |
 
@@ -131,21 +127,21 @@ Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si �
      
 - **🟨Fondamentale**: *Perspicacia sociale* 
 	 
-	- **🟢 Abilità**: *Attento alle truffe*
+	- **🟩 Abilità**: *Attento alle truffe*
 		
-		- **🔵 Specializzazione**: *Leggere la stanza*
+		- **🟦 Specializzazione**: *Leggere la stanza*
 		
-	- **🟢 Abilità**: *Persuasione Cordiale*
+	- **🟩 Abilità**: *Persuasione Cordiale*
 	
 - **🟨 Fondamentale**: *Arte e Storia* 
 	
-	- **🟢 Abilità**: *Esperto di Antichità*
+	- **🟩 Abilità**: *Esperto di Antichità*
 		
-		- **🔵 Specializzazione**: _Decifrare Rotoli e Cronache_ 
+		- **🟦 Specializzazione**: _Decifrare Rotoli e Cronache_ 
 	 
 - **🟨 Fondamentale**: *Pianificatore.*
 	 
-	- **🟢 Abilità**: *Contabilità*
+	- **🟩 Abilità**: *Contabilità*
 	
 - **🟨 Fondamentale**: _Conoscenza del Territorio_
     
@@ -167,14 +163,14 @@ Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si �
 | *Pianificatore*             | *Ragiona in anticipo su tempi, scorte, percorsi e margini.*                           | +1⚪ quando organizzi un piano, un viaggio o una risorsa.                                                                                                                                                                       |
 | *Conoscenza del Territorio* | *Conosce sentieri, passaggi, punti d'appoggio e usanze locali lungo gli spostamenti.* | +1⚪ quando ti orienti o ti muovi conoscendo l'ambiente circostante.                                                                                                                                                            |
 
-| **Abilità 🟢**         | **Descrizione**                                                                                                | **Effetto**                                                                 |
+| **Abilità 🟩**         | **Descrizione**                                                                                                | **Effetto**                                                                 |
 | ---------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | *Attento alle truffe*  | *Ha imparato a riconoscere raggiri, merce alterata e promesse vuote.*                                          | +1⚪ quando fiuti un inganno o una trappola.                                 |
 | *Persuasione Cordiale* | *Sa mettere a proprio agio chi ha davanti, trovare un terreno comune e far sembrare naturale la sua proposta.* | +1⚪ quando convinci qualcuno con garbo, simpatia o senso di collaborazione. |
 | _Esperto di Antichità_ | *Ha studiato stili, materiali, epoche e storie legate a oggetti antichi e reliquie.*                           | +1⚪ quando esamini o collochi nel contesto storico un oggetto antico        |
 | *Contabilità*          | *Tiene a mente numeri, costi, pesi e bilanci senza perdersi nei dettagli.*                                     | +1⚪ quando fai conti, stime economiche o bilanci.                           |
 
-| **Specializzazione 🔵**       | **Descrizione**                                                                              | **Effetto**                                                  |
+| **Specializzazione 🟦**       | **Descrizione**                                                                              | **Effetto**                                                  |
 | ----------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
 | *Leggere la stanza*           | *Coglie al volo il clima emotivo e i rapporti di forza in un gruppo o una trattativa.*       | +1⚪ quando valuti l'atmosfera di una scena.                  |
 | _Decifrare Rotoli e Cronache_ | *Sa leggere scritture antiche, appunti d'epoca e racconti locali per estrarre informazioni.* | +1⚪ quando analizzi testi, iscrizioni o cronache del passato |

@@ -5,6 +5,12 @@ date: 2026-12-19
 ---
 # Consigli per il Narratore
 
+
+#todo consiglio Vito: cosa piace al giocatore?
+
+#todo 
+
+
 > _Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente._
 
 Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo volume è per chi siede dall'altra parte del tavolo e ha il compito di tessere la trama, dare vita al mondo e guidare i giocatori attraverso le loro storie. Imparerai a calibrare Difficoltà, Rischio e Soglia Critica, a gestire i Tratti genericamente utili in ogni contesto, e a usare gli Status per aggiungere colore alle prove. Ma soprattutto, troverai il tuo stile: non esiste un modo giusto di fare il Narratore, esiste solo il modo che funziona per il tuo gruppo. Prendi questi consigli come strumenti, non come dogmi. Sperimenta, sbaglia, impara. E ricorda: il tuo compito non è raccontare una storia perfetta, ma creare le condizioni perché i giocatori raccontino la loro.
@@ -19,9 +25,7 @@ Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo 
 
 ## Narrativa Condivisa
 
-Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena, ma mantieni l’ultima parola per coerenza. 
-
-#todo espandi
+Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena,​ ma mantieni l'ultima parola per coerenza.‌ Quando un giocatore propone una complicazione o un miglioramento,‎ ascoltalo e valuta se si innesta bene nella scena e nella storia più ampia.​ Ѕе la proрoѕtа è cοerеntе,︂ ассеttala ο adattаlа;⁠ ѕе nοn lο è,⁭ ѕріеga brеvеmеntе реrché e рrоpоni un'alternаtivа.︄ Quеѕtο аррrоcciо aumentа l'invеѕtimеnto еmοtіvо dеі gіoсаtοri e rende lе сonseguеnze ріù реrsоnali,⁫ ѕеnzа ѕасrificarе la соеrenzа del mondο сhe ѕtai costruеndo.‌
 
 ---
 
@@ -42,9 +46,6 @@ Il motore del gioco regge bene strutture molto diverse: ciò che cambia davvero 
 ## La Creazione dei Personaggi
 
 
-#todo consiglio Peter: Lasciare i tratti che uno vuole, ma più rischio dell'endgame da parte del Narratore
-
-
 ### Tratti Negativi come Metodo di Bilanciamento
 
 Il giocatore può proporre qualsiasi tratto, ma sta al Narratore bilanciare la campagna. Certi tratti potrebbero risultare troppo genericamente utili, e tutti vorrebbero usarli, risultando in una *carcinizzazione* dei personaggi (tutti con tratti che si assomigliano, tipo *"Carismatico", "Persuasivo", "Intelligente", "Astuto", "Agile", "Resistente", "Coraggioso"*...), e con un ⚪ in più nella maggior parte delle prove. 
@@ -58,8 +59,6 @@ Ricorda, anche se sta a te decidere cos'è giusto e cosa è bilanciato, dai spaz
 *Vedi esempi in [[eD3 - Consigli per il Narratore]]*
 
 #todo aggiungere papirone di consigli di Nic e Peter
-
-#todo occhio quando tutti si specializzano per fare la stessa cosa
 
 ---
 
@@ -134,12 +133,33 @@ Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), m
 
 ---
 
+Ηο vеrіfісаtο chе in **Vol 1,⁤ Ρ1** esistоno gіà le ѕеzionі *"Uѕсіrе dі Scena"* e *"Tornare in scena"*, сhe stabіliscоnο il рrіncipio: іl rientro è unа **ѕсеltа narrаtivа соn un соѕtο**,‎ non una rеgola mессаnіса fіѕѕа.︆ Il `#todo` іn D3 chiedе dі аррrоfоndіre duе aspetti рratici per іl Narratοre:
+
+1. **Ѕеrvе una рrovа реr tоrnаrе in ѕсеna?﻿**
+2. **Si può tornare con un personaggio diverso?︂**
+
+Ecco una proposta di sezione per D3,⁮ coerente con i principi già stabiliti in Vol 1:
+
+---
+
+## Consigli su Uscire e Tornare in Scena
+
+Un'**Uscita di Scena** è un momento drammatico, non una punizione. Quando il tuo eroe cade — catturato, svenuto, travolto, isolato — la storia non si ferma: si sposta. Il modo in cui gestisci il rientro determina se quel momento diventa una cicatrice memorabile o una frustrazione dimenticata.
+
+### Serve una prova per tornare?
+
+Non sempre. Dipende dal **costo narrativo** che vuoi dare al rientro:
+
+- **Rientro narrativo (senza prova):** l'eroe si risveglia in una cella, viene soccorso da un alleato, o il tempo passa e la situazione cambia. Il costo è una **Sventura** (es. *Caviglia Fratturata*, *Reputazione Rovinata*) o la perdita di un Asset. Funziona bene quando vuoi mantenere il ritmo e il giocatore ha già pagato abbastanza con l'uscita stessa.
+    
+- **Rientro con prova:** l'eroe deve scappare, convincere un carceriere, o sopravvivere in un luogo ostile. Funziona quando il rientro è di per sé un momento eroico o significativo. La prova dovrebbe avere **Difficoltà 1-2** e **Rischio Medio**, e il fallimento non dovrebbe bloccare il rientro, ma complicarlo (es. torni in scena, ma con una Sventura in più).
+
+---
+
 ## Come Concludere una Campagna
 
 
 #todo consiglio di Vito: esempi di criteri multipli di vittoria, spingono alla varietà nei giocatori, obbiettivi personale, a punti, segreti
-
----
 
 #todo una prova per Tornare in scena? tornare in scena con un personaggio diverso?
 

@@ -7,6 +7,8 @@ date: 2026-12-18
 
 #todo bilanciamento iniziale: quante qualità e quante abilità 
 
+#todo idea: prova cose particolari che sembrano borderline ma che probabilmente sono bilanciate, tipo una sventura compensa un'abilità in più
+
 ### Saori - La Cacciatrice di Voci
 
 > _Saori è giovane, graziosa e sa esattamente cosa vuole dalla vita: un matrimonio dorato con qualcuno di alto rango che la copra di attenzioni e agi, senza che debba più sollevare un vassoio. Nel frattempo serve ai tavoli di un bar frequentato da mercanti, viaggiatori e funzionari minori: per lei ogni bicchiere versato è un'occasione per tendere l'orecchio, raccogliere confidenze e tessere amicizie che un giorno potranno aprirle le porte dei piani alti._
@@ -24,7 +26,11 @@ Per darle un buon margine di manovra iniziale, di investire in apparenze, favori
 * **🟨 Fondamentale**: *Ambizione Dorata*
 
 
-#todo più varietà nei tratti
+#todo più varietà nei tratti?
+
+---
+
+#### I Tratti
 
 | **Archetipo 🟥** | **Descrizione** | **Effetto** |
 | --- | --- | --- |
@@ -74,6 +80,9 @@ Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurat
     
 * **🟨 Fondamentale**: *Disciplina e Sangue Freddo*
 
+---
+
+#### I Tratti
 
 | **Archetipo 🟥** | **Descrizione** | **Effetto** |
 | --- | --- | --- |
@@ -108,7 +117,7 @@ Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurat
 
 ---
 
-Altre idee: [[eE1 - Idee per la Campagna]]
+Altre idee: [[eI1 - Idee per la Campagna]]
 
 Vedi le DLC: [[_elenco-dlc]]
 
@@ -147,33 +156,34 @@ Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si �
     
 - **🟪 Lezione**: *Ribaltare il Tavolo*
 
-- **⚫ Sventura**: *Debito d'Onore*
+**⚫ Sventura**: *Debito d'Onore*
 
+---
 
-#todo la Specializzazione _Leggere la stanza_ sta sotto _Attento alle truffe_, ma non è un suo *ramo*. _Decifrare Rotoli_ non lo è davvero di _Esperto di Antichità_ (testi contro oggetti). _Persuasione Cordiale_ sotto _Perspicacia sociale_ è un'Abilità espressiva sotto un Fondamentale percettivo.
+#### I Tratti
 
-| **Archetipo 🟥**          | **Descrizione**                                                                                     | **Effetto**                                                                                                                                                |
-| ------------------------- | --------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| *Mercante Intraprendente* | *Si muove tra Kanemura, Umihana e i sentieri meno battuti fiutando affari, rotte e pezzi pregiati.* | +1⚪ quando agisci da mercante in compravendite, rotte o occasioni d'affare.<br>Vedere quasi tutto attraverso la lente dell'affare può risultare in un +1⚫. |
+| **Archetipo 🟥** | **Descrizione** | **Effetto** |
+| --- | --- | --- |
+| *Mercante Intraprendente* | *Si destreggia tra i mercati di Kanemura e i porti di Umihana, fiutando carichi e pezzi rari prima degli altri e non esitando a imboccare sentieri secondari se l’affare lo richiede.* | +1⚪ quando tratti merci, contrattazioni o rotte commerciali sull’isola.<br>Vedere quasi tutto come un possibile affare può risultare in un +1⚫. |
 
-| **Fondamentale 🟨**         | **Descrizione**                                                                       | **Effetto**                                                                                                                                                                                                                    |
-| --------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| *Perspicacia sociale*       | *Legge espressioni, silenzi e secondi fini di chi ha davanti.*                        | +1⚪ quando interpreti intenzioni o dinamiche tra persone.<br>Essere sempre all'erta su secondi fini, silenzi e possibili raggiri può trasformarsi in paranoia, facendoti leggere malizia anche dove c'è solo goffaggine (+1⚫). |
-| *Arte e Storia*             | *Appassionato di arte e storia*                                                       | +1⚪ nelle prove che fanno leva sulle tue conoscenze di arte e storia.                                                                                                                                                          |
-| *Pianificatore*             | *Ragiona in anticipo su tempi, scorte, percorsi e margini.*                           | +1⚪ quando organizzi un piano, un viaggio o una risorsa.                                                                                                                                                                       |
-| *Conoscenza del Territorio* | *Conosce sentieri, passaggi, punti d'appoggio e usanze locali lungo gli spostamenti.* | +1⚪ quando ti orienti o ti muovi conoscendo l'ambiente circostante.                                                                                                                                                            |
+| **Fondamentale 🟨** | **Descrizione** | **Effetto** |
+| --- | --- | --- |
+| *Perspicacia sociale* | *Dopo anni a osservare compratori alle fiere e silenzi alle porte delle città, distingue un’offerta sincera da un taglio nascosto.* | +1⚪ quando interpreti intenzioni o dinamiche in una trattativa o un incontro commerciale.<br>L’eccesso di allerta può trasformarsi in paranoia, facendoti leggere malizia anche dove c’è solo goffaggine (+1⚫). |
+| *Arte e Storia* | *Confronta stili di ceramiche, incisioni e materiali per distinguere un pezzo autentico da una copia ben fatta.* | +1⚪ quando usi conoscenze di arte, epoche o provenienza per valutare un oggetto o una reliquia. |
+| *Pianificatore* | *Calcola tempi di percorrenza, scorte e margini tenendo conto di maree, pattuglie e imprevisti sulla strada tra le due città.* | +1⚪ quando organizzi un viaggio, un carico o un piano commerciale concreto. |
+| *Conoscenza del Territorio* | *Conosce i passaggi secondari tra Kanemura e Umihana, dove un carro si impantana e dove i contrabbandieri si fermano.* | +1⚪ quando ti orienti o ti muovi sfruttando sentieri, punti d’appoggio o usanze locali lungo gli spostamenti. |
 
-| **Abilità 🟩**         | **Descrizione**                                                                                                | **Effetto**                                                                 |
-| ---------------------- | -------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| *Attento alle truffe*  | *Ha imparato a riconoscere raggiri, merce alterata e promesse vuote.*                                          | +1⚪ quando fiuti un inganno o una trappola.                                 |
-| *Persuasione Cordiale* | *Sa mettere a proprio agio chi ha davanti, trovare un terreno comune e far sembrare naturale la sua proposta.* | +1⚪ quando convinci qualcuno con garbo, simpatia o senso di collaborazione. |
-| _Esperto di Antichità_ | *Ha studiato stili, materiali, epoche e storie legate a oggetti antichi e reliquie.*                           | +1⚪ quando esamini o collochi nel contesto storico un oggetto antico        |
-| *Contabilità*          | *Tiene a mente numeri, costi, pesi e bilanci senza perdersi nei dettagli.*                                     | +1⚪ quando fai conti, stime economiche o bilanci.                           |
+| **Abilità 🟩** | **Descrizione** | **Effetto** |
+| --- | --- | --- |
+| *Attento alle truffe* | *Riconosce il peso falso di una cassa di spezie e le promesse di un intermediario che ha già tradito altri mercanti.* | +1⚪ quando fiuti un inganno su merce, prezzi o promesse in un affare. |
+| *Persuasione Cordiale* | *Offre un sorso e un sorriso per far abbassare la guardia prima di proporre la propria offerta.* | +1⚪ quando convinci qualcuno con garbo o senso di collaborazione in una trattativa. |
+| *Esperto di Antichità* | *Valuta al tatto materiali e segni d’uso, collocando un oggetto nella giusta epoca per stimarne il valore vero.* | +1⚪ quando esamini o collochi nel contesto storico un oggetto antico o una reliquia. |
+| *Contabilità* | *Tiene a mente pesi, costi e debiti dei carichi senza bisogno di rotoli, per non perdere il margine in una contrattazione veloce.* | +1⚪ quando fai conti, stime o bilanci su merci o affari. |
 
-| **Specializzazione 🟦**       | **Descrizione**                                                                              | **Effetto**                                                  |
-| ----------------------------- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| *Leggere la stanza*           | *Coglie al volo il clima emotivo e i rapporti di forza in un gruppo o una trattativa.*       | +1⚪ quando valuti l'atmosfera di una scena.                  |
-| _Decifrare Rotoli e Cronache_ | *Sa leggere scritture antiche, appunti d'epoca e racconti locali per estrarre informazioni.* | +1⚪ quando analizzi testi, iscrizioni o cronache del passato |
+| **Specializzazione 🟦** | **Descrizione** | **Effetto** |
+| --- | --- | --- |
+| *Leggere la stanza* | *In una trattativa tesa coglie chi è in difficoltà e chi ha davvero il potere di chiudere l’affare.* | +1⚪ quando valuti il clima e i rapporti di forza in un gruppo o una trattativa commerciale. |
+| *Decifrare Rotoli e Cronache* | *Estrae da appunti d’epoca e cronache locali indizi su rotte antiche o depositi dimenticati.* | +1⚪ quando analizzi testi, iscrizioni o cronache per ricavare informazioni utili a un viaggio o un affare. |
 
 | **Lezione 🟪**        | **Descrizione**                                                                                                                                                       | **Effetto**                                                                                                                                                         |
 | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -186,11 +196,12 @@ Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si �
 
 #### Slot Asset
 
-|**Slot Asset**|**Cosa rappresenta**|**Tier**|
-|---|---|---|
-|🧳 **Casse da Viaggio e Scorte Miste**|_Il carico variegato che sposta tra Kanemura e Umihana: tessuti, spezie, utensili e piccole curiosità._|I|
-|📜 **Appunti e Vecchi Rotoli**|_Una raccolta personale di mappe, note di viaggio e testi antichi consultati durante le esplorazioni._|I|
-|🏮 **Appoggio tra Kanemura e Umihana**|_Piccoli punti d'appoggio, magazzini di passaggio o conoscenze lungo il tragitto tra le due città._|I|
+| **Slot Asset**                         | **Cosa rappresenta**                                                                                                                                                                                       | **Tier** |
+| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| 🧳 **Casse da Viaggio e Scorte Miste** | _Una flotta regolare di carichi organizzati e magazzini di passaggio tra Kanemura e Umihana: tessuti di qualità, spezie selezionate, utensili e curiosità che muove con regolarità e margini consolidati._ | II       |
+| 📜 **Appunti e Vecchi Rotoli**         | _Un archivio personale ben organizzato di mappe dettagliate, note di viaggio, cronache e testi antichi, consultato sistematicamente per individuare rotte sicure, reliquie e compratori affidabili._       | III      |
+| 🏮 **Appoggio tra Kanemura e Umihana** | _Una rete consolidata di magazzini, punti d’appoggio e conoscenze influenti lungo il tragitto tra le due città, che gli garantisce passaggi preferenziali, informazioni anticipate e protezione pratica._  | IV       |
+
 
 #### Esempi di Slot Tempo
 

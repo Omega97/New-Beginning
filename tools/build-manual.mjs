@@ -53,7 +53,7 @@ const MANIFEST = [
       { file: 'manual/Vol 2_2 - Esempi/eD1 - Il Sistema di Eventi.md', title: 'eD1 — Il Sistema di Eventi' },
       { file: 'manual/Vol 2_2 - Esempi/eD2 - Il Sistema di Tier.md', title: 'eD2 — Il Sistema di Tier' },
       { file: 'manual/Vol 2_2 - Esempi/eD3 - Consigli per il Narratore.md', title: 'eD3 — Consigli per il Narratore' },
-      { file: 'manual/Vol 2_2 - Esempi/eE1 - Idee per la Campagna.md', title: 'eE1 — Idee per la Campagna' },
+      { file: 'manual/Vol 2_2 - Esempi/eI1 - Idee per la Campagna.md', title: 'eI1 — Idee per la Campagna' },
     ],
   },
   {
@@ -61,6 +61,7 @@ const MANIFEST = [
     title: 'Vol 3 — Adventure Path',
     chapters: [
       { file: 'manual/Vol 3 - Adventure Path/AP - Shimanami - Un\'Avventura nel Giappone Feudale.md', title: 'Shimanami — Un\'Avventura nel Giappone Feudale' },
+      { file: 'manual/Vol 3 - Adventure Path/eP - Esempi Personaggi.md', title: 'eP — Esempi Personaggi' },
     ],
   },
   {

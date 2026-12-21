@@ -295,6 +295,21 @@ function build() {
     }
   }
 
+  // ---- Ringraziamenti (in coda, fuori dai volumi) ----
+  const thanksPath = path.join(ROOT, 'manual', 'Ringraziamenti.md');
+  if (fs.existsSync(thanksPath)) {
+    const raw = fs.readFileSync(thanksPath, 'utf8');
+    const { body } = stripFrontmatter(raw);
+    const pre = preprocess(body, resolveLink);
+    let html = marked.parse(pre);
+    html = finalizeCallouts(html, marked);
+    html = rewriteMdLinks(html, linkMap);
+    chapterParts.push(`
+      <section class="chapter" id="ringraziamenti">
+        ${html}
+      </section>`);
+  }
+
   const template = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8');
   const out = template
     .replace('__MENU__', menuParts.join('\n'))

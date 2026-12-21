@@ -18,7 +18,7 @@ Tanaka comincia la campagna con **4 Punti Tesoro (🔹)**: una riserva discreta 
 
 Tanaka è un personaggio con **3 Fondamentali e 2 Abilità** iniziali. I Fondamentali descrivono le sue qualità innate; le Abilità rappresentano invece competenze che ha sviluppato attraverso l'esperienza.
 
-**Albero dei Tratti**
+#### Skill Tree
 
 - 🟥 **Archetipo**: _Contadino Instancabile_
     
@@ -32,6 +32,7 @@ Tanaka è un personaggio con **3 Fondamentali e 2 Abilità** iniziali. I Fondame
     
     - 🟩 **Abilità**: _Leggere il Mercato_
 
+#### I Tratti
 
 | Archetipo 🟥             | Descrizione                                                              | Effetto                                               |
 | ------------------------ | ------------------------------------------------------------------------ | ----------------------------------------------------- |
@@ -50,7 +51,7 @@ Tanaka è un personaggio con **3 Fondamentali e 2 Abilità** iniziali. I Fondame
 
 **Nota sul conteggio dei bonus:** quando Tanaka utilizza _Lavorazione del Legno_, si attiva anche il Fondamentale _Manualità_. Il ramo fornisce quindi **+2⚪ complessivi**, non +1. L'Archetipo _Contadino Instancabile_ non si applica automaticamente: lavorare il legno non è, di per sé, un'attività agricola.
 
-### Slot Asset
+#### Slot Asset
 
 |Slot Asset|Cosa rappresenta|Tier|
 |---|---|---|
@@ -59,15 +60,15 @@ Tanaka è un personaggio con **3 Fondamentali e 2 Abilità** iniziali. I Fondame
 |🐴 **Il Carro e il Cavallo**|Il mezzo con cui trasporta i raccolti e i manufatti fino a Takamura.|I|
 |🤝 **Il Favore del Mercante Ōba**|Anni fa Tanaka lo aiutò in un momento difficile. Ōba gli riserva un buon posto al mercato e condizioni oneste.|I|
 
-### Slot Tempo
+#### Slot Tempo
 
 Tanaka dispone di **3 Slot Tempo**, che rappresentano le attività principali a cui dedica le proprie giornate.
 
-| Slot Tempo                | Descrizione                                                                                             | Beneficio narrativo                                                                            |
-| ------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| 🌾 **Lavorare nel Campo** | Semina, cura e raccolto: il lavoro quotidiano.                                                          | Conosce ogni zolla e sa quando la terra è pronta.                                              |
-| 👨‍👩‍👧 **La Famiglia**  | Le serate insieme, i lavori domestici e il tempo dedicato ai figli.                                     | Un legame che gli dà forza, ma che può anche renderlo vulnerabile.                             |
-| 🐴 **Il Mercato**         | I viaggi a Takamura per vendere e comprare, le trattative e le ore dedicate alla lavorazione del legno. | Conosce i mercanti locali, raccoglie commissioni e mantiene attiva la propria rete di clienti. |
+| **Slot Tempo**                | **Descrizione**                                                                                                                                | **Beneficio narrativo**                                          |
+| :---------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------- |
+| 🌾 **Lavorare nel Campo**     | _Semina, cura, raccolto: il lavoro quotidiano._                                                                                                | Conosce ogni zolla e sa quando la terra è pronta.                |
+| 🐴 **Il Mercato di Takamura** | _I viaggi col carro per vendere e comprare, le trattative._                                                                                    | Sente le voci dei mercanti e conosce i prezzi prima degli altri. |
+| 🪵**La Bottega del Legno**    | *Le ore strappate tra una giornata nei campi e un viaggio al **Mercato di Takamura**, dedicate a pialla, scalpelli e piccole commesse locali.* | La gente pensa a te quando serve una mano.                       |
 
 ---
 
@@ -98,7 +99,6 @@ _«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni p
         - +1⚪ da _Manualità_;
             
         - +1⚪ da _Lavorazione del Legno_.
-            
     
     L'Archetipo _Contadino Instancabile_ non viene conteggiato, perché la prova riguarda l'avvio di un'attività artigianale, non il lavoro nei campi.
     
@@ -115,7 +115,6 @@ _«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni p
     - 2⚪ raggiungono la Difficoltà 2.
         
     - È stato estratto anche 1⚫.
-        
     
     **Esito: SUCCESSO PARZIALE.**
     
@@ -124,7 +123,6 @@ _«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni p
     - **2⚪** → Tanaka supera la prova e avvia la propria rendita artigianale.
         
     - **1⚫** → Complicazione: i primi clienti si aspettano prezzi bassi e consegne puntuali, anche quando il lavoro nei campi richiede la sua attenzione.
-        
 
 #### Rendita a sessione
 

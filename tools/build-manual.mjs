@@ -54,6 +54,7 @@ const MANIFEST = [
       { file: 'manual/Vol 2_2 - Esempi/eD2 - Il Sistema di Tier.md', title: 'eD2 — Il Sistema di Tier' },
       { file: 'manual/Vol 2_2 - Esempi/eD3 - Consigli per il Narratore.md', title: 'eD3 — Consigli per il Narratore' },
       { file: 'manual/Vol 2_2 - Esempi/eI1 - Idee per la Campagna.md', title: 'eI1 — Idee per la Campagna' },
+      { file: 'manual/Vol 2_2 - Esempi/eO - Esempi Oggetti.md', title: 'eO — Esempi Oggetti' },
     ],
   },
   {

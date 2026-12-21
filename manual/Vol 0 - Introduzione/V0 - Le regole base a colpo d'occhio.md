@@ -24,6 +24,7 @@ Poi, costruisci il sacchetto:
 **SPENDERE I TOKEN** — Se hai successo, spendi ⚪ pari alla Difficoltà per superare la prova. I ⚪ avanzati puoi:
 - **Migliorare la Scena** (1⚪ = un risvolto positivo inaspettato).
 - **Collocare** su un tratto (1⚪ = un futuro ⚪ in più in una prova che usa quel tratto).
+
 Poi, spendi i ⚫ che hai estratto (anche in caso di successo):
 - **Complicazioni** (1⚫ = un intoppo o imprevisto),
 - **Sventura** (fatti descrivere dal Narratore una sventura che il tuo personaggio dovrà risolvere).

@@ -68,11 +68,7 @@ Alla fine di ogni sessione, il Narratore dovrà tenere traccia dei profitti e de
 
 #todo quanto rende ogni asset? si decide quando lo ottieni, con una prova.
 
-#todo vedi Punti Tesoro secondo Nic e Peter
-
 #todo Peter: sborsare soldi per rispondere meglio agli imprevisti (al costo di rallentare la crescita)
-
-#todo decidere se va bene
 
 ---
 
@@ -88,7 +84,7 @@ Il Mondo Reagisce - Il bello di questo sistema è che **le azioni di un personag
 
 ## Time-skip tra Sessioni 🌅
 
-Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un battito di cuore. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un *time-skip* è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa.
+Il tempo non scorre uguale per tutti. Alcuni personaggi vivono mesi di attesa in pochi istanti, altri bruciano intere stagioni in un batter d'occhio. Ma anche quando le vostre strade non si incrociano, il mondo continua a girare. Un *time-skip* è il modo in cui il Narratore salta le parti di attesa, e vi porta direttamente dove la storia pulsa.
 
 In una campagna gestionale, la crescita economica e personale richiede **tempo**. Ma giocare ogni singolo giorno di attesa sarebbe noioso e dispersivo. Il **time-skip** è lo strumento che permette al Narratore di saltare direttamente da un **evento significativo** all'altro, evitando le parti di "attesa" e mantenendo il ritmo della storia.
 

@@ -5,14 +5,6 @@
 
 > Gli effetti di ciascun oggetto si attivano al più **una volta a sessione**!
 
-#todo stiamo attenti che gli asset *attivi* non stackino
-
-#todo Peter: gli asset si possono migliorare, ma i limiti sono dati dal Narratore. Per esempio, un contatto (con una persona) potrebbe non aver senso avere Tier II.
-
-#todo casa tier I = appartamento, II = casa, III = casa grande, IV = villa, impressiona gli ospiti
-
-#todo tier up persone? ha senso?  amica -> gf -> wife?
-
 ---
 
 ### Staffa Magica da Costruzione 🪄 
@@ -33,3 +25,11 @@
 
 ---
 
+
+#todo stiamo attenti che gli asset *attivi* non stackino
+
+#todo Peter: gli asset si possono migliorare, ma i limiti sono dati dal Narratore. Per esempio, un contatto (con una persona) potrebbe non aver senso avere Tier II.
+
+#todo casa tier I = appartamento, II = casa, III = casa grande, IV = villa, impressiona gli ospiti
+
+#todo tier up persone? ha senso?  amica -> gf -> wife?

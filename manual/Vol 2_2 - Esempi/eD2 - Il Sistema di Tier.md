@@ -37,7 +37,7 @@ In quanto *Narratore*, spetta a te scegliere quanto finemente vuoi suddividere i
 - **Epoca 5** - Endgame: hai spie ovunque; nobili, politici, ... Puoi manipolare, influenzare, e convincere praticamente chiunque (*organizzatore di eventi su un'isola*)
 
 #### Monaco Benefattore 
-- **Epoca 1** - Umile monaco, produci sake a scopo di beneficenza
+- **Epoca 1** - Umile monaco, produci sake a scopo di beneficenza, e studi per curiosità personale.
 - **Epoca 2** - Con un evento importante, porti l'attenzione delle masse sui conflitti interni religiosi dell'isola, e imbastisci un dialogo tra le fazioni
 - **Epoca 3** - Studiando la storia e i documenti, con il consenso del governo, risolvi i conflitti religiosi dell'isola
 - **Epoca 4** - Costruisci un sistema di assistenza per i bisognosi, in modo istituzionalizzato, con il riconoscimento della società 

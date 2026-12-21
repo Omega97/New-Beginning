@@ -13,13 +13,13 @@ date: 2026-11-18
 
 > **Giocatore**: _«Questa è una_ **_Prova Cruciale_**_: se convinco il Consiglio a finanziare la spedizione, Mira cambia per sempre — non è più la recluta, è chi ha spostato la città.»_
 > 
-> **Narratore**: _«D’accordo. Difficoltà 2 (Impegnativa). Rischio Medio (2⚫). Soglia Critica 4 (se estrai 5⚫ o più, sei fuori).»_
+> **Narratore**: _«D’accordo. Difficoltà 2 (Impegnativa). Rischio Basso (2⚫). Soglia Critica 1 (se estrai 2⚫, sei fuori).»_
 
 1. **Descrivi**: _«Parlo a cuore aperto: mostro le mappe, cito i morti di inverno, chiedo fiducia.»_
     
 2. **Costruisci il sacchetto**:
     
-    - 2⚫ dal Rischio Medio.
+    - 2⚫ dal Rischio Basso.
         
     - 3⚪ dai Tratti pertinenti:
         
@@ -57,13 +57,13 @@ date: 2026-11-18
 
 > **Giocatore**: _«Prova Cruciale: devo intercettare il contrabbando prima dell’alba. Se fallisco, non è solo un carico perso — è la fiducia che crolla.»_
 > 
-> **Narratore**: _«Difficoltà 2. Rischio Alto (3⚫). Soglia Critica 2.»_
+> **Narratore**: _«Difficoltà 2. Rischio Medio (3⚫). Soglia Critica 2.»_
 
 1. **Descrivi**: _«Mi nascondo tra le casse e spio i contatti.»_
     
 2. **Costruisci il sacchetto**:
     
-    - 3⚫ dal Rischio Alto.
+    - 3⚫ dal Rischio Medio.
         
     - 3⚪ dai Tratti pertinenti:
         
@@ -141,7 +141,7 @@ Gli esempi seguenti mostrano come una Lezione possa derivare da un'esperienza po
 |🟪 **Lezione — La Super-luna**|_«Solo durante una notte di luna piena...»_|Se la prova avviene nelle condizioni concordate, AGGIUNGI 2⚪ al sacchetto.|
 |🟪 **Lezione — Dream Team**|_«Hai imparato che il vero tesoro sono gli amici...»_|AGGIUNGI 1⚪ al sacchetto.|
 |🟪 **Lezione — Ordine**|_«Ti piace la routine, e tenere tutto ben in ordine.»_|Prima di estrarre, RIMUOVI 2⚪ e 1⚫ dal sacchetto.|
-|🟪 **Lezione — Dividi et Impera**|_«La tua ambizione è conquistare e controllare.»_|Dopo aver estratto, puoi scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma devi spendere anche i ⚫ che avevi estratto.|
+|🟪 **Lezione — Divide et Impera**|_«La tua ambizione è conquistare e controllare.»_|Dopo aver estratto, puoi scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma devi spendere anche i ⚫ che avevi estratto.|
 |🟪 **Lezione — Ultima Chance**|_«Hai imparato a non arrenderti davanti a un fallimento.»_|Se stai per fallire, puoi scegliere di estrarre un altro TOKEN.|
 |🟪 **Lezione — Veggente**|_«Alcuni la chiamano fortuna, ma tu sai che si sbagliano.»_|Prima di estrarre, dichiara quanti ⚪ stai per estrarre. Se indovini, i ⚪ successivi al primo possono essere spesi due volte.|
 |🟪 **Lezione — Luck in the End**|_«Quando le cose non vanno secondo i piani c'è sempre una lezione da imparare.»_|Se fallisci parzialmente, puoi comunque COLLOCARE 1⚪ su un tratto utilizzato nella prova.|
@@ -220,7 +220,7 @@ Tra una sessione e l'altra, Kael dedica uno Slot Tempo a lavorare con un fabbro.
 
 ## Migliorare un Tratto ✨
 
-In _New Beginning_, migliorare un tratto non significa assegnargli semplicemente +2⚪. La crescita meccanica avviene sviluppando lo **skill tree**:
+In _New Beginning_, migliorare un tratto ne cambia il significato, non il peso: dà sempre +1⚪. Per avere più ⚪ devi invece aggiungere nuovi tratti allo **skill tree**:
 
 `Fondamentale → Abilità → Specializzazione`
 
@@ -235,7 +235,7 @@ Ogni livello aggiunge il proprio contributo quando il ramo è pertinente alla pr
 
 Il Fondamentale genitore non viene mai conteggiato due volte. Il massimo contributo di un singolo ramo è quindi **+3⚪**.
 
-La crescita può anche avvenire attraverso l'**Evoluzione Narrativa**, che modifica il significato di un tratto senza necessariamente aumentarne il contributo meccanico.
+La crescita può anche avvenire attraverso l'**Evoluzione Narrativa**, che modifica il significato di un tratto senza aumentarne il contributo meccanico.
 
 ### Evoluzione Narrativa (in bene o in male)
 

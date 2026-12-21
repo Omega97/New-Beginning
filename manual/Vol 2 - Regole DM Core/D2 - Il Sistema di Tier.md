@@ -14,9 +14,9 @@ Come vedrai in seguito, questo metodo ti permetterà di quantificare il progress
 
 ## Salire di Tier dell'Asset ⬆️
 
-Gli asset che possiedi possono essere di varia qualità. A discrezione del Narratore e dell'epoca (vedi *Le Epoche*), puoi salire di *Tier* spendendo un certo numero di Punti Tesoro (🔹). Questo meccanismo lascia ai giocatori la libertà di fare un po' quel che vogliono, ma impedisce loro di concentrarsi su un singolo aspetto del personaggio per l'intera campagna. 
+Gli asset dei personaggi possono essere di varia qualità. A tua discrezione, e in base all'epoca (vedi *Le Epoche*), un giocatore può farli salire di *Tier* spendendo un certo numero di Punti Tesoro (🔹). Questo meccanismo lascia ai giocatori la libertà di fare un po' quel che vogliono, ma impedisce loro di concentrarsi su un singolo aspetto del personaggio per l'intera campagna. 
 
-Per esempio, hai deciso di acquistare un carro per trasportare merci tra due città, O magari hai deciso di investire nel tuo campo di grano. Chiedi al Narratore di sottoporti ad una prova. Spendi i 🔹 richiesti, e affronta la prova. A seconda del grado di successo, avrai vari possibili esiti:
+Per esempio, un giocatore ha deciso di acquistare un carro per trasportare merci tra due città, o magari di investire nel suo campo di grano. Fagli spendere i 🔹 richiesti, e sottoponilo ad una prova. A seconda del grado di successo, ci sono vari possibili esiti:
 
 - Successo Totale: l'asset sale di *Tier*, e diventa molto più produttivo!
     

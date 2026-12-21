@@ -8,7 +8,7 @@ date: 2026-12-18
 
 > *Per campagne orientate alla crescita del business e alla gestione di risorse.*
 
-Questo capitolo spiega come funziona una campagna **gestionale asincrona** — uno stile di gioco che prevede che le sessioni con il Narratore si svolgono con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in genere **i giocatori non sanno quali personaggi appartengono agli altri giocatori**. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.
+Questo capitolo spiega come funziona una campagna **gestionale asincrona** — uno stile di gioco che prevede che le sessioni con il Narratore si svolgano con un giocatore alla volta, invece che con tutti assieme. La peculiarità di questo sistema, dunque, è che in genere **i giocatori non sanno quali personaggi appartengono agli altri giocatori**. Tramite le loro azioni, però, non solo hanno un impatto diretto sul mondo, ma si influenzano anche a vicenda.
 
 In questo capitolo vedremo come gestire le attività che i personaggi vogliono svolgere e i possedimenti che vogliono accumulare. Troverai anche dei consigli su come controllare il tempo *in-game* trascorso tra le sessioni della tua campagna.
 

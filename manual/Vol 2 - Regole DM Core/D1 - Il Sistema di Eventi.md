@@ -6,9 +6,9 @@ date: 2026-12-18
 ---
 # Sistema di Eventi
 
-> *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui il tu -- il Narratore -- dai respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
+> *Il mondo non si ferma mai. Mentre il tuo eroe insegue i propri obiettivi, la vita intorno a lui pulsa, si muove, cambia. Un festival, una tempesta, un segreto svelato, una nuova alleanza… Gli **Eventi** sono il modo in cui tu — il Narratore — dai respiro e imprevedibilità alla storia, trasformando il mondo in un palcoscenico vivo.*
 
-Gli **Eventi** sono una meccanica per **discretizzare** il flusso degli avvenimenti: invece di raccontare ogni singolo giorno, il Narratore può offrire ai giocatori una serie di **svolte narrative** che scandiscono il ritmo della campagna. Ogni Evento è un'opportunità per progredire, reagire, cambiare.
+Gli **Eventi** sono una meccanica per **discretizzare** il flusso degli avvenimenti: invece di raccontare ogni singolo giorno, puoi offrire ai giocatori una serie di **svolte narrative** che scandiscono il ritmo della campagna. Ogni Evento è un'opportunità per progredire, reagire, cambiare.
 
 > *Un Evento non è solo un "cosa succede". È un **invito a fare una scelta**. Ogni Evento che accetti apre una porta: a volte verso una ricompensa, a volte verso una complicazione, ma sempre verso una storia più ricca.*
 
@@ -16,7 +16,7 @@ Gli **Eventi** sono una meccanica per **discretizzare** il flusso degli avvenime
 
 ## Come funzionano gli Eventi 🎉
 
-Il **NARRATORE** prepara una lista di Eventi prima della sessione, legati al contesto della campagna e alle attività dei giocatori. Durante il gioco, **propone** questi Eventi ai giocatori, che decidono se e come reagire.
+Prepara una lista di Eventi prima della sessione, legati al contesto della campagna e alle attività dei giocatori. Durante il gioco, **proponi** questi Eventi ai giocatori, che decidono se e come reagire.
 
 Un Evento può essere:
 
@@ -48,9 +48,9 @@ Un Evento può essere:
 
 ## Preparazione degli Eventi
 
-Prima della sessione, il **NARRATORE** prepara una lista di Eventi da proporre. Gli Eventi possono essere:
+Prima della sessione, prepara una lista di Eventi da proporre. Gli Eventi possono essere:
 
-- **Legati agli Slot Tempo**: Se un giocatore ha investito tempo nella sua bottega, il Narratore può creare un Evento che coinvolga il commercio.
+- **Legati agli Slot Tempo**: Se un giocatore ha investito tempo nella sua bottega, puoi creare un Evento che coinvolga il commercio.
 - **Legati al mondo**: Un Evento può essere una reazione a ciò che sta accadendo nella campagna (es. una guerra, una carestia, un festival).
 - **Legati ai personaggi**: Un Evento può essere attivato da un tratto, una Sventura o una Lezione del personaggio.
 
@@ -61,7 +61,7 @@ In una sessione tipica, punta a concedere 2 o 3 Eventi a ciascun giocatore, spar
 
 ## Risolvere un Evento
 
-Quando un Evento viene proposto, il giocatore decide come reagire. Il **NARRATORE** fissa una **PROVA** (come descritto nel Vol 1), con **Difficoltà** e **Rischio** adeguati al contesto.
+Quando un Evento viene proposto, il giocatore decide come reagire. Fissa una **PROVA** (come descritto nel Vol 1), con **Difficoltà** e **Rischio** adeguati al contesto.
 
 **Fasi della risoluzione:**
 

@@ -35,7 +35,7 @@ Musashi è un personaggio relativamente esperto, ma ancora lontano dal realizzar
 
 | **Archetipo** 🟥             | Descrizione                                                                    | Effetto                                               |
 | ---------------------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------- |
-| *Aspirante Signore dei Mari* | *Ha il sale nelle vene e l'ambizione di guidare un giorno una propria ciurma.* | +1⚪ quando entrano in gioco le sue doti da contadino. |
+| *Aspirante Signore dei Mari* | *Ha il sale nelle vene e l'ambizione di guidare un giorno una propria ciurma.* | +1⚪ quando naviga, pesca o guida una ciurma. |
 
 | **Fondamentale** 🟨      | Descrizione                                                                                         | Effetto |
 | ------------------------ | --------------------------------------------------------------------------------------------------- | ------- |

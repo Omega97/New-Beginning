@@ -33,7 +33,7 @@ In quanto *Narratore*, spetta a te scegliere quanto finemente vuoi suddividere i
 - **Epoca 1** - Sei da solo, cerchi informazioni sui mercanti nelle taverne
 - **Epoca 2** - Azienda di copertura, contatti, spie collaboratori
 - **Epoca 3** - Hai accesso a luoghi più esclusivi/critici, tipo hai contatti nel palazzo Imperiale
-- **Epoca 4** - Influenzi pezzi grosso nel governo, che può assumerti per ruoli importanti, e pensano alla tua protezione (tipo *Alice Huang*)
+- **Epoca 4** - Influenzi pezzi grossi nel governo, che può assumerti per ruoli importanti, e pensano alla tua protezione (tipo *Alice Huang*)
 - **Epoca 5** - Endgame: hai spie ovunque; nobili, politici, ... Puoi manipolare, influenzare, e convincere praticamente chiunque (*organizzatore di eventi su un'isola*)
 
 #### Monaco Benefattore 

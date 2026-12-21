@@ -7,9 +7,9 @@
 
 ---
 
-### Staffa Magica da Costruzione 🪄 
+### Bastone Magico da Costruzione 🪄 
 
-> *L'uprade di questa staffa rappresenta il livello di prodezza del mago che la brandisce.*
+> *L'upgrade di questo bastone rappresenta il livello di abilità del mago che lo brandisce.*
 
 1. Solo flavor, ti permette di fare magie
 2. *"Unlocked magical power"*: +1⚪ per una prova di costruzione di **abitazioni**

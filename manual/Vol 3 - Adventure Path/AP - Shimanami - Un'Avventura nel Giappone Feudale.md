@@ -64,7 +64,7 @@ Per darle un buon margine di manovra iniziale, di investire in apparenze, favori
 
 ### Tadano - il Monaco Benefattore
 
-> _Tadato è un monaco benefattore che vive in un monastero a Takamura, dividendo le sue giornate tra la fermentazione del sake, lo studio di testi antichi e l'allenamento costante nel tiro con l'arco. Dietro la sua routine tranquilla arde un'ambizione profonda e luminosa: riunificare le tre religioni delle città e riportare l'armonia su tutta l'isola._
+> _Tadano è un monaco benefattore che vive in un monastero a Takamura, dividendo le sue giornate tra la fermentazione del sake, lo studio di testi antichi e l'allenamento costante nel tiro con l'arco. Dietro la sua routine tranquilla arde un'ambizione profonda e luminosa: riunificare le tre religioni delle città e riportare l'armonia su tutta l'isola._
 
 Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurata ma utile per sostenere le offerte del monastero, procurarsi materiali per il sake, o offrire piccoli gesti di ospitalità e mediazione tra le comunità.
 
@@ -116,10 +116,6 @@ Può partire con **2 Punti Tesoro (🔹)** a inizio campagna: una scorta misurat
 
 
 ---
-
-Altre idee: [[eI1 - Idee per la Campagna]]
-
-Vedi le DLC: [[_elenco-dlc]]
 
 ### Taichi - Il Mercante Intraprendente
 
@@ -212,4 +208,8 @@ Nell'arco della sua avventura, *Taichi* ha espanso la sua rete di contatti, si �
 | 📚 **Studio delle Cronache Antiche**     | _Lettura e confronto di testi antichi per scovare indizi su antichi traffici o luoghi dimenticati._ | Collega vecchie storie a luoghi o oggetti concreti dell'isola.                     |
 
 ---
+
+Altre idee: [[eI1 - Idee per la Campagna]]
+
+Vedi le DLC: [[_elenco-dlc]]
 

@@ -101,7 +101,7 @@ La Soglia Critica è il massimo di ⚫ che puoi estrarre senza subire un'Uscita 
 
 ### Lezioni
 
-Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo. o che sono troppo abusabili. 
+Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo, o che sono troppo abusabili. 
 
 #todo Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).
 
@@ -133,18 +133,9 @@ Le Complicazioni dovrebbero spingere la storia avanti (es. un nuovo ostacolo), m
 
 ---
 
-Ηο vеrіfісаtο chе in **Vol 1,⁤ Ρ1** esistоno gіà le ѕеzionі *"Uѕсіrе dі Scena"* e *"Tornare in scena"*, сhe stabіliscоnο il рrіncipio: іl rientro è unа **ѕсеltа narrаtivа соn un соѕtο**,‎ non una rеgola mессаnіса fіѕѕа.︆ Il `#todo` іn D3 chiedе dі аррrоfоndіre duе aspetti рratici per іl Narratοre:
-
-1. **Ѕеrvе una рrovа реr tоrnаrе in ѕсеna?﻿**
-2. **Si può tornare con un personaggio diverso?︂**
-
-Ecco una proposta di sezione per D3,⁮ coerente con i principi già stabiliti in Vol 1:
-
----
-
 ## Consigli su Uscire e Tornare in Scena
 
-Un'**Uscita di Scena** è un momento drammatico, non una punizione. Quando il tuo eroe cade — catturato, svenuto, travolto, isolato — la storia non si ferma: si sposta. Il modo in cui gestisci il rientro determina se quel momento diventa una cicatrice memorabile o una frustrazione dimenticata.
+Un'**Uscita di Scena** è un momento drammatico, non una punizione. Quando un eroe cade — catturato, svenuto, travolto, isolato — la storia non si ferma: si sposta. Il modo in cui gestisci il rientro determina se quel momento diventa una cicatrice memorabile o una frustrazione dimenticata.
 
 ### Serve una prova per tornare?
 

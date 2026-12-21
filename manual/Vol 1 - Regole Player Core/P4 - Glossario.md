@@ -29,7 +29,7 @@ date: 2026-12-18
 
 - **Sventura**: Una penalità narrativa causata dalla spesa di uno o più ⚫, che aggiunge ⚫ extra a **Prove** future in contesti specifici. Può essere risolta con un’azione narrativa o una **Prova**. Non è un Tratto.
 
-- **Status Tematico**: Un modificatore applicato dal Narratore prima di una **Prova**, che altera le regole di estrazione per riflettere lo stato mentale o l’ambiente dell’eroe (es. **Ottimismo**, **Paura**, **Confusione**, **Distrazione**, e **Fatica**).
+- **Status Tematico**: Un modificatore applicato dal Narratore prima di una **Prova**, che altera le regole di estrazione per riflettere lo stato mentale o l’ambiente dell’eroe (es. **Ottimismo**, **Paura**, **Cautela**, **Distrazione** e **Fatica**).
 
 - **Token**: I gettoni bianchi (⚪) e neri (⚫) estratti dal sacchetto per determinare l’esito di una **Prova**. I ⚪ rappresentano il potenziale dell’eroe, i ⚫ gli ostacoli.
 

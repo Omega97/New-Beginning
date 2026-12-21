@@ -68,7 +68,7 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
 2. **Movimento token** (`da → a`) 
     - **Sacchetto**,
     - **Estratti**, 
-    - **Scartati**, 
+    - **Bruciati**, 
     - **Collocati** (*su un tratto che hai usato durante la prova*)
     
 3. **Bersaglio**: 
@@ -91,7 +91,7 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
 
 > **📌 NOTA**: Collabora con il narratore per creare lezioni che arricchiscano la narrazione, facendo attenzione di **evitare effetti che garantiscono un successo**. Una Lezione nata da un fallimento potrebbe avere un costo (es. un ⚫ extra), mentre una da un successo dovrebbe esaltare il tuo eroe. Usa le Lezioni per dare profondità al tuo personaggio, non solo per vincere.
 
-> **📌 NOTA**: La lezione conta come tratto, ma non ti da il solito +1⚪ che ti danno gli altri tratti.
+> **📌 NOTA**: La lezione conta come tratto, ma non ti dà il solito +1⚪ che ti danno gli altri tratti.
 
 ---
 ## Aggiungere un Tratto 🌱

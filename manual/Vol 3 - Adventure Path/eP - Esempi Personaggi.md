@@ -3,8 +3,7 @@ tags:
   - esempi
 date: 2026-12-20
 ---
-
-## Esempi di Personaggi
+# Esempi di Personaggi
 
 > Questo capitolo contiene qualche esempio di personaggio, ciascuno ambientato in un tipo di campagna diverso.
 
@@ -58,7 +57,7 @@ date: 2026-12-20
 | *Dominio della Terra* | *Sposta e modella la terra attorno a te con la magia. ✨ **"Dominio della Terra"** (solleva, compatta o sposta terra e roccia per creare fondamenta, argini o sentieri).*                          | +1⚪ quando manipoli terra, roccia o terreno per costruire o difendere.                       |
 | *Urbanista*           | *Pensi in termini di città intera: flussi di persone, difese, materiali e crescita nel tempo. ✨ **"Piano Urbano"** (visualizzi come un nuovo intervento si inserisce nel tessuto della colonia).* | +1⚪ quando progetti o coordini opere che riguardano più strutture o l’assetto della colonia. |
 | *Istruzione*          | *Hai studiato a fondo i principi che stanno dietro alle costruzioni e alla magia applicata. ✨ **"Lezione sul Campo"** (spieghi a operai o apprendisti come eseguire un lavoro correttamente).*    | +1⚪ quando insegni, consulti testi o applichi conoscenze teoriche a un problema pratico.     |
-| *Prestidigitazione*   | *Muovi oggetti e materiali a distanza con la forza del pensiero, utile per posizionare travi, blocchi o tubature senza toccarli. ✨ **"Prestidigitazione"**.*                                      | +1⚪ quando sposti o posizioni materiali e componenti di costruzione a distanza.              |
+| *Telecinesi*   | *Muovi oggetti e materiali a distanza con la forza del pensiero, utile per posizionare travi, blocchi o tubature senza toccarli. ✨ **"Telecinesi"**.*                                      | +1⚪ quando sposti o posizioni materiali e componenti di costruzione a distanza.              |
 
 | **Abilità 🟩**                 | **Descrizione**                                                                                                                                                                                                                                                                                                  | **Effetto**                                                                                 |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
@@ -82,7 +81,7 @@ date: 2026-12-20
 
 | **Slot Asset**                        | **Cosa rappresenta**                                                                                                                                                       | **Tier** |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 🪄 Equipaggiamento                    | *Staffa magica*<br>"*Greater magical power*": +1⚪ per una prova di costruzione di **abitazioni e fortificazioni**                                                          | III      |
+| 🪄 Equipaggiamento                    | *Bastone magico*<br>"*Greater magical power*": +1⚪ per una prova di costruzione di **abitazioni e fortificazioni**                                                          | III      |
 | 🏛️ **La Casa senza Porta**           | _L’abitazione personale di Pedro nella colonia: muri che solo lui può aprire e richiudere a piacere, usata anche come laboratorio e deposito di materiali._                | III      |
 | 🪨 **Cava e Terreni di Cantiere**     | _Una cava controllata e diversi appezzamenti di terra lungo la costa, da cui estrae e modella suolo e pietra per fondamenta e argini._                                     | IV       |
 | 🌊 **Rete di Scarichi e Canali**      | _Il sistema idraulico e fognario della colonia che ha progettato e mantiene: canali, sifoni e scarichi che può deviare o pressurizzare a volontà._                         | III      |

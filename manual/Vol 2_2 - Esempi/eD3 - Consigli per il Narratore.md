@@ -9,11 +9,11 @@ date: 2026-12-18
 
 ---
 
-## Aggiustare la Difficoltà delle Prove
+## Aggiustare il Rischio delle Prove
 
 #todo modulare difficoltà (magari va a 0, successo garantito, trivial challenge)
 
-Un fattore sul quale hai sempre controllo come Narratore è la Difficoltà della prova. Se ritieni che un tratto sia usato troppo da un giocatore, puoi aumentare la difficoltà delle prove simili aggiungendo un ⚫ al sacchetto quando quel tratto viene utilizzato, in modo da scoraggiare quel tipo di gameplay.
+Un fattore sul quale hai sempre controllo come Narratore è il Rischio della prova. Se ritieni che un tratto sia usato troppo da un giocatore, puoi alzare il Rischio delle prove simili aggiungendo un ⚫ al sacchetto quando quel tratto viene utilizzato, in modo da scoraggiare quel tipo di gameplay.
 
 Viceversa, puoi incoraggiare l'uso di tratti poco utilizzati aggiungendo un ⚪ al sacchetto, in modo da incentivare strategie più creative.
 

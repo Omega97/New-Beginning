@@ -72,7 +72,7 @@ Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Li
 
 > **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
 
-> **📌 NOTA**: i tratti possono anche cambiare, e salire di livello (vedi P3 - Evoluzione del Personaggio). 
+> **📌 NOTA**: i tratti possono anche cambiare significato, e puoi aggiungerne di nuovi (vedi P3 - Evoluzione del Personaggio). 
 
 ---
 
@@ -131,7 +131,7 @@ Il **RISCHIO** è il numero da **1 a 6** che il Narratore assegna alla scena per
 | Impostazione               | Il NARRATORE fissa **DIFFICOLTÀ** (di base 1), **RISCHIO**, e **Soglia Critica** (opzionale)                                  |
 | Costruire <br>il Sacchetto | Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del **RISCHIO**, dei tratti sfavorevoli e delle Sventure.  |
 | Estrazione                 | Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.                                                              |
-| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non contano**.                                 |
+| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non si spendono**.                                 |
 | Controllo del sacchetto    | Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.                             |
 | Descrizione dell'Esito     | Il NARRATORE descrive l'esito della scena, e collabora su complicazioni e sventure.                                           |
 
@@ -181,22 +181,22 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 
 Dopo l’estrazione, leggi i risultati **in quest’ordine**:
 
-1. Se i **⚪ estratti** sono **≥ alla DIFFICOLTÀ**:
-    
-	- **SUCCESSO TOTALE ⭐️** — hai estratto **solo ⚪**. Nessun risvolto negativo dall’estrazione; premio massimo per l’eroe.
+1. Se i **⚪ estratti** sono **≥ alla DIFFICOLTÀ**, e **non hai estratto tutti i ⚫** del sacchetto: 
+     
+	- **SUCCESSO TOTALE ⭐** — hai estratto **solo ⚪**. Nessun risvolto negativo dall'estrazione; premio massimo per l'eroe.
 	  
-	- **SUCCESSO PARZIALE ✅** — hai i ⚪ sufficienti **e** almeno un ⚫. L’azione riesce, con più o meno risvolti in base a quanti ⚪ e ⚫ hai in mano.
+	- **SUCCESSO PARZIALE ✅** — hai estratto anche almeno un ⚫. L'azione riesce, con più o meno risvolti in base a quanti ⚪ e ⚫ hai in mano.
 	  
 2. **Altrimenti, fallimento**:
-    
-	- **FALLIMENTO PARZIALE 🔻** — fallisci, ma la scena può lasciare un appiglio (non puoi spendere i ⚪ che hai estratto, ma raccontano comunque un fallimento un po' più positivo e “interessante”).
-	  
-	- **FALLIMENTO TOTALE ❌** — non hai estratto **alcun ⚪** (solo ⚫). Fallimento netto. Devi accettarlo e andare avanti... 
+     
+	- **FALLIMENTO PARZIALE 🔻** — hai estratto **almeno un ⚪**, ma non bastano, oppure hai pescato tutti i ⚫. Bruci tutti i ⚪ che ti ritrovi in mano, che però raccontano un fallimento un po' più positivo e "interessante".
+	
+	- **FALLIMENTO TOTALE ❌** — hai estratto **solo ⚫**. Fallimento netto. Devi accettarlo e andare avanti...
 
 La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono rimasti.
 
 
-> 📌 **NOTA:** Puoi scegliere di pescare tutti i token del sacchetto. Ha senso se ti serve ogni ⚪ possibile, o se un’abilità speciale lo rende interessante.
+> 📌 **NOTA:** Se peschi tutti i token del sacchetto, peschi anche tutti i ⚫, e quindi fallisci. Ha senso solo se un’abilità speciale lo rende interessante.
 
 ---
 
@@ -218,9 +218,9 @@ La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono r
 
 #todo nota rimando a token collocati
 
-> **📌 NOTA**: In caso di **FALLIMENTO**, hai speso tutti i ⚪, ma non hai superato la prova. I ⚫ si spendono in complicazioni e sventure.
+> **📌 NOTA**: In caso di **FALLIMENTO**, bruci tutti i ⚪ che hai estratto. I ⚫ si spendono comunque in complicazioni e sventure.
 
-> **📌 NOTA — Token non estratti:** Contano **solo** i token che hai **estratto**. Quelli rimasti nel sacchetto **non** influenzano esito, spese, miglioramenti, complicazioni o sventure. Alla fine della prova (dopo l’estrazione e le spese), **svuota e mostra** il resto del sacchetto: è un controllo pratico per assicurarsi che i numeri tornino e che non manchino token sul tavolo.
+> **📌 NOTA — Token non estratti:** Contano **solo** i token che hai **estratto**. Quelli rimasti nel sacchetto **non** influenzano spese, miglioramenti, complicazioni o sventure. Per l'esito, controlla solo che sia rimasto almeno un ⚫: se li hai pescati tutti, hai fallito. Alla fine della prova (dopo l’estrazione e le spese), **svuota e mostra** il resto del sacchetto: è un controllo pratico per assicurarsi che i numeri tornino e che non manchino token sul tavolo.
 
 ---
 
@@ -304,7 +304,7 @@ Regole:
     
 - Una volta estratto, il **TOKEN** collocato **non ritorna automaticamente** sul Tratto: se vuoi ricollocarlo, devi farlo nuovamente spendendo un ⚪ dopo un successo.
 
-Per esempio, in una prova hai usato *Tiro con l'Arco* e *Tiro con l'Arco Agonistico*, un'abilità che ti da un bonus specificatamente durante una competizione. Se hai successo, e ti avanzano ⚪, puoi collocarli su uno del due tratti, tipo su *Tiro con l'Arco*. La prossima volta che userai quel tratto, puoi aggiungere il ⚪ al sacchetto per una maggiore probabilità di successo.
+Per esempio, in una prova hai usato *Tiro con l'Arco* e *Tiro con l'Arco Agonistico*, una Specializzazione che ti dà un bonus specificatamente durante una competizione. Se hai successo, e ti avanzano ⚪, puoi collocarli su uno dei due tratti, tipo su *Tiro con l'Arco*. La prossima volta che userai quel tratto, puoi aggiungere il ⚪ al sacchetto per una maggiore probabilità di successo.
 
 > **📌 NOTA**: A discrezione del Narratore, se un giocatore può usare un Token collocato, deve usarlo (fino a un massimo di uno per prova), per evitare l'accumulo eccessivo.
 

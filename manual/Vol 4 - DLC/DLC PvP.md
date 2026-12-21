@@ -32,7 +32,7 @@ Ecco come si svolge la prova:
     
 3. Si aggiungono i ⚫ del **RISCHIO** fissato dal **NARRATORE**, più **1⚫** per ogni collaboratore oltre il primo.
     
-4. Il leader **ESTRAE** i **TOKEN** e spende i ⚪; i ⚫ si applicano a tutto il gruppo o a un singolo membro, a discrezione del **NARRATORE**. I token **non estratti non contano** per l'esito: a fine prova si mostrano per controllare i conti (come in **Vol 1**).
+4. Il leader **ESTRAE** i **TOKEN** e spende i ⚪; i ⚫ si applicano a tutto il gruppo o a un singolo membro, a discrezione del **NARRATORE**. I token **non estratti** si mostrano a fine prova, per controllare i conti e che sia rimasto almeno un ⚫ (come in **Vol 1**).
 
 ---
 

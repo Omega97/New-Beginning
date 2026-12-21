@@ -82,7 +82,7 @@ Quando un personaggio avvia o consolida un'attività collegata a un Asset o a un
 _«Finora ho lavorato il legno solo per il campo e per casa, ma al Mercato di Takamura la gente chiede cassette robuste, taglieri e piccoli arredi. Vorrei provare a farne una rendita regolare: se va bene, potrei guadagnarci qualche PT a sessione.»_
 
 **Narratore:**  
-_«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni potrebbe rendere fino a 3 PT a sessione. Facciamo una prova con Difficoltà 2, Rischio Medio (2⚫) e Soglia Critica 5.»_
+_«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni potrebbe rendere fino a 3 PT a sessione. Facciamo una prova con Difficoltà 2, Rischio Basso (2⚫) e Soglia Critica 1.»_
 
 #### La Prova di Avviamento
 
@@ -92,7 +92,7 @@ _«Ci sta. Non è ancora una grande bottega, ma un piccolo giro di commissioni p
     
 2. **Costruzione del sacchetto**
     
-    - **2⚫** dal Rischio Medio.
+    - **2⚫** dal Rischio Basso.
         
     - **2⚪** dal ramo _Manualità → Lavorazione del Legno_:
         

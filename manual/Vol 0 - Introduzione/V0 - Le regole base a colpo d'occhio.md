@@ -16,7 +16,7 @@ Poi, costruisci il sacchetto:
 3. **Scegli quanti token estrarre**, poi estrai.
 
 **ESITO** — Dopo l'estrazione:
-- Se i **⚪ estratti** ≥ **Difficoltà** → **Successo** (Totale se hai estratto solo ⚪, Parziale se c'è almeno 1⚫).
+- Se i **⚪ estratti** ≥ **Difficoltà**, e **non** hai estratto **tutti** i ⚫ del sacchetto → **Successo** (Totale se hai estratto solo ⚪, Parziale se c'è almeno 1⚫).
 - Altrimenti → **Fallimento** (Parziale se c'è almeno 1⚪, Totale se solo ⚫).
 
 **Soglia Critica** (opzionale) — Se i **⚫ estratti** superano la Soglia Critica, il personaggio subisce un'**Uscita di Scena**.

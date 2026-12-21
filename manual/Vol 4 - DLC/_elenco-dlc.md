@@ -12,7 +12,7 @@ Le regole **Gestionali** e quelle di **Evoluzione del Personaggio** fanno parte 
 
 |File|Descrizione|
 |---|---|
-|[**DLC PvP**](DLC%20PvP.md)|Regole opzionali per conflitti diretti tra personaggi: **Prova di Gruppo**, Punti Vita, **Combattimento** e **Prova Contrapposta**.|
+|[**DLC PvP**](DLC%20PvP.md)|Regole opzionali per conflitti diretti tra personaggi: **Prova di Gruppo**, **Prova Contrapposta** e **Conflitto Diretto**.|
 |[**Adattare New Beginning per Altri Giochi**](Adattare%20New%20Beginning%20per%20Altri%20Giochi.md)|Indicazioni per utilizzare il sistema in ambientazioni e giochi di ruolo differenti.|
 
 ---

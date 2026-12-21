@@ -2,7 +2,7 @@
 tags: [esempi]
 date: 2026-12-14
 ---
-# **Idee per la mia Campagna**
+# Idee per la Campagna
 
 > *Per stimolare la tua curiosità e la creatività ...*
 

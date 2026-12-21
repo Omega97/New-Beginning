@@ -74,6 +74,13 @@ const MANIFEST = [
       { file: 'manual/Vol 4 - DLC/DLC PvP.md', title: 'DLC PvP' },
     ],
   },
+  {
+    id: 'vol-ringraziamenti',
+    title: 'Ringraziamenti',
+    chapters: [
+      { file: 'manual/Ringraziamenti.md', title: 'Ringraziamenti' },
+    ],
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -293,21 +300,6 @@ function build() {
           ${html}
         </section>`);
     }
-  }
-
-  // ---- Ringraziamenti (in coda, fuori dai volumi) ----
-  const thanksPath = path.join(ROOT, 'manual', 'Ringraziamenti.md');
-  if (fs.existsSync(thanksPath)) {
-    const raw = fs.readFileSync(thanksPath, 'utf8');
-    const { body } = stripFrontmatter(raw);
-    const pre = preprocess(body, resolveLink);
-    let html = marked.parse(pre);
-    html = finalizeCallouts(html, marked);
-    html = rewriteMdLinks(html, linkMap);
-    chapterParts.push(`
-      <section class="chapter" id="ringraziamenti">
-        ${html}
-      </section>`);
   }
 
   const template = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8');

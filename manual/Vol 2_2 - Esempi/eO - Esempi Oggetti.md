@@ -22,7 +22,7 @@ date: 2026-12-22
 
 > *L'upgrade di questo bastone rappresenta il livello di abilità del mago che lo brandisce.*
 
-Come da manuale, il Tier dell'oggetto arriva fino al livello dell'Epoca. Pu
+Come da manuale, il Tier dell'oggetto arriva fino al livello dell'Epoca. Puoi migliore il Tier con una Prova.
 
 Tier:
 1. Solo flavor, ti permette di fare magie

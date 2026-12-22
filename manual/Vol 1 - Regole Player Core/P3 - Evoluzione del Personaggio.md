@@ -85,7 +85,7 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
     - *Altro...*
 
 
-> **📌 NOTA per il bilanciamento:** Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
+> **📌 NOTA per il bilanciamento:** Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, ma **una sola per prova**.
 
 #todo check bilanciamento
 

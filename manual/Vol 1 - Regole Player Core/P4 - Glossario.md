@@ -49,7 +49,7 @@ date: 2026-12-18
     
 - **Specializzazione**: Un'expertise mirata e molto specifica, collegata a un'**Abilità** (che a sua volta appartiene a un **Fondamentale**, formando il ramo completo dello _skill tree_). Attivare una Specializzazione coinvolge l'intero ramo fino al Fondamentale (fino a **+3⚪** massimi sul singolo ramo, senza doppio conteggio del padre; di norma si attiva **una sola Specializzazione per prova**).
     
-- **Lezione**: Un'abilità speciale o intuizione sbloccata (spesso a seguito di una _Prova Cruciale_ o di un momento significativo) che opera sui movimenti dei **Token** o sulla dinamica della prova in contesti specifici. Non fa parte dei tre livelli standard dell'albero di tratti, quindi non aggiunge automaticamente **+1⚪** al sacchetto. Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, anche durante la stessa prova.
+- **Lezione**: Un'abilità speciale o intuizione sbloccata (spesso a seguito di una _Prova Cruciale_ o di un momento significativo) che opera sui movimenti dei **Token** o sulla dinamica della prova in contesti specifici. Non fa parte dei tre livelli standard dell'albero di tratti, quindi non aggiunge automaticamente **+1⚪** al sacchetto. Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, ma **una sola per prova**.
 
 ---
 

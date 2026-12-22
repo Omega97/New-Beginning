@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-18
+date: 2026-12-22
 ---
 # New Beginning
 
@@ -358,8 +358,8 @@ Il **NARRATORE** si può sbizzarrire con gli status, ma ecco alcuni esempi:
 | **DISTRAZIONE** 👀 | Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato                                                   | _Hai la **testa tra le nuvole**... Alcuni inconvenienti sfuggono al tuo controllo._                        |
 | **FATICA** 😮‍💨   | In questa prova puoi usare al più 3 **TRATTI** .                                                         | _Qualcosa ti sta **provando** fisicamente, rendendo difficile sfruttare tutte le tue capacità._            |
 | **ADRENALINA** ❗️  | **ESTRAI** tutti i **TOKEN** tranne uno.                                                                 | *Le tue decisioni sono offuscate. In un momento concitato, non hai il tempo di pensare...*                 |
-| **CAUTELA** ⚠️     | Estrai un **TOKEN** alla volta finché non peschi un ⚫ (Non scegli tu quanti **TOKEN** estrarre).         | *Sei **spaventato**! Estrai i token con estrema cautela.*<br>                                              |
-| **PAURA** 😨       | **ESTRAI** solo un **TOKEN**                                                                             | *Temi le conseguenze delle tue azioni...*                                                                  |
+| **CAUTELA** ⚠️     | Estrai un **TOKEN** alla volta finché non peschi un ⚫ (Non scegli tu quanti **TOKEN** estrarre).         | *Estrai i token con estrema cautela...*<br>                                                                |
+| **PAURA** 😨       | **ESTRAI** solo un **TOKEN**                                                                             | *Sei **spaventato**! *Temi le conseguenze delle tue azioni.*                                               |
 
 
 > **📌Nota:** *Questa lista non è restrittiva. In quanto Narratore, puoi aggiungere nuovi status tematici, se lo ritieni opportuno.*

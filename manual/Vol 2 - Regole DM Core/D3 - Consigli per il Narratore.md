@@ -8,8 +8,6 @@ date: 2026-12-19
 
 #todo consiglio Vito: cosa piace al giocatore?
 
-#todo 
-
 
 > _Il Narratore è il regista della storia, responsabile di bilanciare rischio, dramma e ricompensa per creare un’esperienza coinvolgente._
 
@@ -101,7 +99,10 @@ La Soglia Critica è il massimo di ⚫ che puoi estrarre senza subire un'Uscita 
 
 ### Lezioni
 
-Come narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo, o che sono troppo abusabili. 
+Come Narratore, è tuo compito rigettare Lezioni che **garantiscono** il successo, o che sono troppo forti. 
+
+Cerca di fare in modo che ogni lezione si attivi in un contesto diverso, in modo che durante ogni prova al più una lezione sia usabile. 
+
 
 #todo Lezioni – bilanciamento: guida per il Narratore su come valutare e bilanciare le Lezioni (evitare successo garantito o formulazioni troppo generiche).
 

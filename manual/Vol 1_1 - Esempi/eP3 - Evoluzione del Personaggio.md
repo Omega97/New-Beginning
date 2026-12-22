@@ -108,17 +108,17 @@ date: 2026-11-18
 
 Una **Lezione** è un tratto speciale ottenuto a seguito di una **Prova Cruciale**. Non è un Fondamentale, un'Abilità o una Specializzazione e, soprattutto, **non aggiunge automaticamente +1⚪ al sacchetto**.
 
-Ogni Lezione rappresenta un insegnamento concreto derivato dall'esperienza. Il suo effetto manipola i TOKEN durante una prova pertinente al contesto in cui è stata acquisita.
+Ogni Lezione rappresenta un insegnamento concreto derivato dall'esperienza. Il suo effetto manipola i TOKEN durante una prova pertinente al contesto in cui è stata acquisita. 
 
 ### Come si ottiene e si usa una Lezione
 
 1. Dopo una **Prova Cruciale**, il giocatore può proporre una Lezione coerente con l'esperienza vissuta.
     
-2. Il Narratore concorda con il giocatore un nome, un contesto di attivazione e un effetto speciale.
+2. Il Narratore concorda con il giocatore un nome, un contesto di attivazione e un effetto speciale bilanciato e onesto, che ricordi in qualche modo la lezione imparata.
     
 3. La Lezione viene annotata sulla scheda come tratto speciale: 🟪 **Lezione — Nome**.
     
-4. Può essere utilizzata **una volta per sessione**, esclusivamente in una prova pertinente al suo contesto.
+4. Puoi usare **una sola Lezione per prova**, e ciascuna Lezione una volta per sessione.
     
 
 Una Lezione non è quindi un bonus permanente: il suo valore dipende dall'effetto specifico e dalle condizioni necessarie per attivarlo.
@@ -136,35 +136,34 @@ Una Lezione non è quindi un bonus permanente: il suo valore dipende dall'effett
 
 Gli esempi seguenti mostrano come una Lezione possa derivare da un'esperienza positiva o negativa. Il nome non determina l'effetto: ogni Lezione deve avere un trigger e un effetto concordati con il Narratore.
 
-|Lezione|Contesto e flavor|Effetto|
-|---|---|---|
-|🟪 **Lezione — La Super-luna**|_«Solo durante una notte di luna piena...»_|Se la prova avviene nelle condizioni concordate, AGGIUNGI 2⚪ al sacchetto.|
-|🟪 **Lezione — Dream Team**|_«Hai imparato che il vero tesoro sono gli amici...»_|AGGIUNGI 1⚪ al sacchetto.|
-|🟪 **Lezione — Ordine**|_«Ti piace la routine, e tenere tutto ben in ordine.»_|Prima di estrarre, RIMUOVI 2⚪ e 1⚫ dal sacchetto.|
-|🟪 **Lezione — Divide et Impera**|_«La tua ambizione è conquistare e controllare.»_|Dopo aver estratto, puoi scambiare i TOKEN estratti con quelli ancora nel sacchetto, ma devi spendere anche i ⚫ che avevi estratto.|
-|🟪 **Lezione — Ultima Chance**|_«Hai imparato a non arrenderti davanti a un fallimento.»_|Se stai per fallire, puoi scegliere di estrarre un altro TOKEN.|
-|🟪 **Lezione — Veggente**|_«Alcuni la chiamano fortuna, ma tu sai che si sbagliano.»_|Prima di estrarre, dichiara quanti ⚪ stai per estrarre. Se indovini, i ⚪ successivi al primo possono essere spesi due volte.|
-|🟪 **Lezione — Luck in the End**|_«Quando le cose non vanno secondo i piani c'è sempre una lezione da imparare.»_|Se fallisci parzialmente, puoi comunque COLLOCARE 1⚪ su un tratto utilizzato nella prova.|
+| Lezione                           | Contesto e flavor                                                                | Effetto                                                                                                                                                             |
+| --------------------------------- | -------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🟪 **Lezione — La Super-luna**    | _«Solo durante una notte di luna piena...»_                                      | Se la prova avviene nelle condizioni concordate, AGGIUNGI 2⚪ al sacchetto.                                                                                          |
+| 🟪 **Lezione — Dream Team**       | _«Hai imparato che il vero tesoro sono gli amici...»_                            | Se vieni aiutato da un amico, AGGIUNGI 1⚪ in più al sacchetto.                                                                                                      |
+| 🟪 **Lezione — Ordine**           | _«Ti piace la routine, e tenere tutto ben in ordine.»_                           | Quando lavori in un luogo che hai organizzato tu, prima di estrarre, "RIMUOVI 1⚪ dal sacchetto. Se superi la prova, BRUCIA fino a 2⚫ estratti."                     |
+| 🟪 **Lezione — Divide et Impera** | _«La tua ambizione è conquistare e controllare.»_                                | Quando metti due persone o fazioni l'una contro l'altra, dopo aver verificato l'esito puoi spendere i ⚫ rimasti nel sacchetto invece di quelli estratti (almeno 1). |
+| 🟪 **Lezione — Ultima Chance**    | _«Hai imparato a non arrenderti davanti a un fallimento.»_                       | Quando rischi di perdere qualcosa che non potrai recuperare, e stai per fallire, puoi scegliere di estrarre un altro TOKEN.                                         |
+| 🟪 **Lezione — Veggente**         | _«Alcuni la chiamano fortuna, ma tu sai che si sbagliano.»_                      | Quando scommetti o segui un presagio, prima di estrarre, dichiara quanti ⚪ stai per estrarre. Se indovini, i ⚪ successivi al primo possono essere spesi due volte.  |
+| 🟪 **Lezione — Luck in the End**  | _«Quando le cose non vanno secondo i piani c'è sempre una lezione da imparare.»_ | Quando tenti qualcosa per la prima volta e fallisci parzialmente, puoi comunque COLLOCARE 1⚪ su un tratto utilizzato nella prova.                                   |
 
 ### Lezioni nate da un fallimento
 
 Una Prova Cruciale fallita può lasciare un insegnamento più amaro. Il vantaggio della Lezione dovrebbe riflettere il costo, il rischio o la difficoltà dell'esperienza.
 
-|Lezione|Contesto e flavor|Effetto|
-|---|---|---|
-|🟪 **Lezione — Parsimonia**|_«Ogni centesimo conta, e tu li custodisci con cura.»_|Prima di estrarre, RIMUOVI un TOKEN dal sacchetto per COLLOCARLO su un tratto a tua scelta.|
-|🟪 **Lezione — Perseverante**|_«Non ti dai mai per vinto... MAI.»_|RIMETTI nel sacchetto 1⚫ estratto, poi estrai un altro TOKEN.|
-|🟪 **Lezione — Pensare in fretta**|_«Non c'è tempo da perdere: prendi una decisione senza pensarci due volte.»_|Puoi ritentare l'estrazione, ma, a meno di un successo totale, ricevi 1⚫ in più.|
-|🟪 **Lezione — Esagerato**|_«Strafare non è un difetto, è il tuo marchio di fabbrica.»_|Estrai tutti i TOKEN tranne uno. Se fallisci, rimetti nel sacchetto 1⚫ e 1⚪, poi estrai ancora un TOKEN.|
-|🟪 **Lezione — Coriaceo**|_«Hai ottenuto saggezza e una nuova prospettiva sulla vita.»_|Se FALLISCI una PROVA, puoi spendere 1⚫ per COLLOCARLO su un tratto utilizzato.|
-|🟪 **Lezione — Cauto**|_«Dopo l'ultima volta, non correrai mai più rischi inutili...»_|Dopo aver verificato l'esito, BRUCIA tutti i ⚪ estratti e tutti i ⚫ tranne uno.|
-|🟪 **Lezione — Maniaco del controllo**|_«Adori dare ordini, e gli altri faranno meglio a seguirli...»_|Se superi la prova, spendi un ulteriore ⚪; puoi COLLOCARE quanti più ⚪ e ⚫ possibili sui tratti utilizzati, al massimo uno per ciascun tratto.|
-
-**📌 Uso:** ciascuna Lezione può essere utilizzata al massimo **una volta per sessione**, in una prova legata al suo contesto.
+| Lezione                      | Effetto                                                                                                                                                                                        |
+| ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🟪 **Parsimonia**            | Quando compri, vendi o gestisci risorse scarse, prima di estrarre RIMUOVI un TOKEN dal sacchetto per COLLOCARLO su un tratto a tua scelta. Deve restare almeno un ⚫.                           |
+| 🟪 **Perseverante**          | Quando ritenti qualcosa in cui hai già fallito, RIMESCOLA nel sacchetto 1⚫ estratto, poi estrai un altro TOKEN.                                                                                |
+| 🟪 **Pensare in fretta**     | Quando hai solo pochi istanti per reagire a un imprevisto, puoi ritentare l'estrazione ma, a meno di un successo totale, ricevi 1⚫ in più.                                                     |
+| 🟪 **Esagerato**             | Quando hai un pubblico da impressionare, estrai tutti i TOKEN tranne uno. Se fallisci, RIMESCOLA nel sacchetto 1⚫ e 1⚪, poi estrai ancora un TOKEN.                                            |
+| 🟪 **Coriaceo**              | Quando affronti una prova con una Sventura che ti ostacola, e FALLISCI, puoi spendere 1⚫ per COLLOCARLO su un tratto utilizzato.                                                               |
+| 🟪 **Cauto**                 | Quando affronti un pericolo che ti ha già fatto uscire di scena, dopo aver verificato l'esito BRUCIA tutti i ⚪ estratti e tutti i ⚫ tranne uno.                                                |
+| 🟪 **Maniaco del controllo** | Quando guidi persone che eseguono i tuoi ordini, e superi la prova, spendi un ulteriore ⚪; puoi COLLOCARE quanti più ⚪ e ⚫ possibili sui tratti utilizzati, al massimo uno per ciascun tratto. |
 
 ---
 
 ## Aggiungere un Tratto 🌱
+
 
 ### Dopo Prova Cruciale (successo) – **La Bottega Sotto Casa**
 

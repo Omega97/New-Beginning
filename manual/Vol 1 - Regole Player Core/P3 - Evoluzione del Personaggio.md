@@ -46,7 +46,7 @@ A **discrezione del Narratore**, la sconfitta può segnarti in uno o più di que
 
 > _Ogni Prova Cruciale è un crocevia, un momento che segna il tuo eroe per sempre. Che tu trionfi o cada, ciò che apprendi ti rende diverso, più saggio, più forte… o più segnato. Una **Lezione** è il frutto di queste esperienze, un dono narrativo che arricchisce il tuo cammino._
 
-Quando affronti una **Prova Cruciale**, il tuo personaggio ha l’opportunità di imparare una **Lezione**, una competenza o un’intuizione che riflette l’esperienza vissuta. Le Lezioni non sono semplici abilità: sono frammenti della tua storia, momenti che definiscono chi sei e come affronti il mondo. Ogni Lezione è unica e si applica in contesti specifici, dando un vantaggio narrativo o meccanico.
+Quando affronti una **Prova Cruciale**, il tuo personaggio ha l’opportunità di imparare una **Lezione**, una competenza o un’intuizione che riflette l’esperienza vissuta. Le Lezioni non sono semplici abilità: sono frammenti della tua storia, momenti che definiscono chi sei e come affronti il mondo. Ogni Lezione è unica e si applica in contesti specifici, dando un vantaggio narrativo o meccanico. Puoi usare **una sola Lezione per prova**, e ciascuna Lezione una volta per sessione.
 
 #### Come funziona una Lezione?
 

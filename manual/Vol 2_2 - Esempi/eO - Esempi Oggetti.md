@@ -1,5 +1,8 @@
-
-
+---
+tags:
+  - esempi
+date: 2026-12-22
+---
 ## Esempi Oggetti
 
 
@@ -28,7 +31,7 @@ Tier:
 
 ---
 
-### Amuleto Demoniaco
+### Amuleto Demoniaco 😈
 
 > *Vuoi davvero invocare il potere del demone sigillato?*
 
@@ -48,16 +51,63 @@ Tier:
 
 > _La prima coppa scioglie la lingua. La seconda scioglie la tua._
 
-- +2⚪ in una prova sociale, se bevi insieme a qualcuno. Subisci però lo status **Distrazione** (*Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato*).
+- +2⚪ in una prova sociale, se bevi insieme a qualcuno. Subisci però lo status **Distrazione** *(Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato)*.
 - La bottiglia basta per tre prove.
 
 ---
 
+### Tè delle Stelle Cadenti 🍵
 
-#todo stiamo attenti che gli asset *attivi* non siano troppo forti e che non stackino
+> _La mercante sorride. «È solo tè.»_
 
-#todo Peter: gli asset si possono migliorare, ma i limiti sono dati dal Narratore. Per esempio, un contatto (con una persona) potrebbe non aver senso avere Tier II.
+- Prima di una prova, bevilo e ottieni lo status **Ottimismo** *(Se scegli di estrarre un solo token e hai estratto un ⚫, rimettilo nel sacchetto ed estrai di nuovo.)*.
+- Nella prova successiva hai **Distrazione** *(Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato)*.
 
-#todo casa tier I = appartamento, II = casa, III = casa grande, IV = villa, impressiona gli ospiti
+---
 
-#todo tier up persone? ha senso?  amica -> gf -> wife?
+### Freccia con Messaggio 🏹
+
+> _Il modo più romantico di consegnare una lettera. Anche il più frainteso._
+
+- Fai arrivare il messaggio al destinatario senza che sappia chi l'ha mandato per ottenere 1⚪ collocato su un tratto pertinente.
+
+---
+
+### Ventaglio dei Diciassette Articoli 🪭
+
+> _Ogni stecca, una legge._
+
+- In una prova di legge o di etichetta, dopo aver verificato l'esito, BRUCIA 1⚫ estratto. Per il resto della scena non puoi mentire.
+
+---
+
+### Abito con Tasche Nascoste 🥋
+
+> _Seta nera, taglio perfetto, dodici tasche. Il sarto ne ammette otto._
+
+- Dichiara che avevi con te un piccolo oggetto comune. Paga 1🔹 (*Punto Tesoro*); ce l'avevi già con te.
+
+---
+
+### Portafortuna del Tempio 🎐
+
+> _Cinque monete. Il monaco non fa sconti, ma ti augura di non averne bisogno._
+
+- Trasforma un **Fallimento Totale** in un **Fallimento Parziale**. Poi si spezza.
+
+---
+
+### Corvo del Tempio 🐦‍⬛
+
+> _Non è tuo. Ma continua a tornare, e ogni volta con qualcosa di rubato._
+
+1. Ti segue ovunque. Ruba cibo e oggetti luccicanti.
+2. _"Si fida di te"_: +1⚪ quando segui una traccia o cerchi qualcosa di nascosto.
+3. _"Ti protegge"_: dopo aver verificato l'esito di una prova, BRUCIA 1⚫ estratto. Il corvo si spaventa e sparisce fino alla prossima sessione.
+
+_Sale di Tier con cibo e pazienza, non con i 🔹._
+
+---
+
+
+#nota stiamo attenti che gli asset *attivi* non siano troppo forti e che non stackino

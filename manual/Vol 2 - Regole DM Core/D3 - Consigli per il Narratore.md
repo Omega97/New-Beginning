@@ -23,7 +23,7 @@ Conoscere le regole è una cosa; saperle usare con maestria è un'altra. Questo 
 
 ## Narrativa Condivisa
 
-Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena,​ ma mantieni l'ultima parola per coerenza.‌ Quando un giocatore propone una complicazione o un miglioramento,‎ ascoltalo e valuta se si innesta bene nella scena e nella storia più ampia.​ Ѕе la proрoѕtа è cοerеntе,︂ ассеttala ο adattаlа;⁠ ѕе nοn lο è,⁭ ѕріеga brеvеmеntе реrché e рrоpоni un'alternаtivа.︄ Quеѕtο аррrоcciо aumentа l'invеѕtimеnto еmοtіvо dеі gіoсаtοri e rende lе сonseguеnze ріù реrsоnali,⁫ ѕеnzа ѕасrificarе la соеrenzа del mondο сhe ѕtai costruеndo.‌
+Incoraggia i giocatori a suggerire dettagli per Complicazioni o Miglioramenti della Scena, ma mantieni l'ultima parola per coerenza. Quando un giocatore propone una complicazione o un miglioramento, ascoltalo e valuta se si innesta bene nella scena e nella storia più ampia. Se la proposta è coerente, accettala o adattala; se non lo è, spiega brevemente perché e proponi un'alternativa. Questo approccio aumenta l'investimento emotivo dei giocatori e rende le conseguenze più personali, senza sacrificare la coerenza del mondo che stai costruendo.
 
 ---
 

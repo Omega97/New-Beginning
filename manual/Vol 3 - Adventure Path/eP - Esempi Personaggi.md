@@ -11,11 +11,10 @@ date: 2026-12-20
 
 ## Campagna
 
+
 ### Pedro del Castillo — Mago Ingegnere Civile della Colonia Costiera
 
 > Pedro vive in una colonia recente affacciata sul mare. La sua magia è pratica: serve a costruire, mantenere e adattare le infrastrutture, non a lanciare fulmini spettacolari. Le “spell” sono indicate nei commenti delle descrizioni come manifestazioni tipiche del tratto (non sono effetti meccanici extra, solo flavor coerente con il sistema).
-
-#todo cambiare nome e flavor
 
 
 ### Skill Tree (Endgame)
@@ -81,7 +80,7 @@ date: 2026-12-20
 
 | **Slot Asset**                        | **Cosa rappresenta**                                                                                                                                                       | **Tier** |
 | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
-| 🪄 Equipaggiamento                    | *Bastone magico*<br>"*Greater magical power*": +1⚪ per una prova di costruzione di **abitazioni e fortificazioni**                                                          | III      |
+| 🪄 Equipaggiamento                    | *Bastone magico*<br>"*Greater magical power*": +1⚪ per una prova di costruzione di **abitazioni e fortificazioni**                                                         | III      |
 | 🏛️ **La Casa senza Porta**           | _L’abitazione personale di Pedro nella colonia: muri che solo lui può aprire e richiudere a piacere, usata anche come laboratorio e deposito di materiali._                | III      |
 | 🪨 **Cava e Terreni di Cantiere**     | _Una cava controllata e diversi appezzamenti di terra lungo la costa, da cui estrae e modella suolo e pietra per fondamenta e argini._                                     | IV       |
 | 🌊 **Rete di Scarichi e Canali**      | _Il sistema idraulico e fognario della colonia che ha progettato e mantiene: canali, sifoni e scarichi che può deviare o pressurizzare a volontà._                         | III      |

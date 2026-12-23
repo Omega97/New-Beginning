@@ -152,7 +152,7 @@ Una Prova Cruciale fallita può lasciare un insegnamento più amaro. Il vantaggi
 
 | Lezione                      | Effetto                                                                                                                                                                                        |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 🟪 **Parsimonia**            | Quando compri, vendi o gestisci risorse scarse, prima di estrarre RIMUOVI un TOKEN dal sacchetto per COLLOCARLO su un tratto a tua scelta. Deve restare almeno un ⚫.                           |
+| 🟪 **Parsimonia**            | Quando compri, vendi o gestisci risorse scarse, prima di estrarre PREDISPONI un TOKEN dal sacchetto su un tratto a tua scelta. Deve restare almeno un ⚫.                           |
 | 🟪 **Perseverante**          | Quando ritenti qualcosa in cui hai già fallito, RIMESCOLA nel sacchetto 1⚫ estratto, poi estrai un altro TOKEN.                                                                                |
 | 🟪 **Pensare in fretta**     | Quando hai solo pochi istanti per reagire a un imprevisto, puoi ritentare l'estrazione ma, a meno di un successo totale, ricevi 1⚫ in più.                                                     |
 | 🟪 **Esagerato**             | Quando hai un pubblico da impressionare, estrai tutti i TOKEN tranne uno. Se fallisci, RIMESCOLA nel sacchetto 1⚫ e 1⚪, poi estrai ancora un TOKEN.                                            |

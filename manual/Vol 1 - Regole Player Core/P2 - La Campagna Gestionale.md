@@ -94,6 +94,8 @@ Anche durante una sessione, il Narratore può dichiarare un **time-skip** per sa
 
 Il concetto più importante è questo: Alla fine del giro di sessioni, **tutti i giocatori si trovano nello stesso momento in-game**, anche se giocano in sessioni separate. Questo è il cuore della campagna asincrona.
 
+![Due giri di campagna asincrona: esempio con due gruppi](../../assets/diagrams/Esempio-campagna-asincrona.png)
+
 Come Narratore, usa i *time-skip* non solo per avanzare il tempo, ma anche per far emergere drammi personali e far evolvere il mondo indipendentemente dalle azioni dirette dei giocatori.
 
 | Fase                               | Cosa succede                                                                                                                                                                                                                    |

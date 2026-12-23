@@ -55,14 +55,18 @@ date: 2026-12-18
 
 ### Muovere i Token
 
-Al di là di aggiungere/rimuovere i Token dal sacchetto, ci sono ben 12 modi di spostare i Token durante una prova, ti proponiamo la seguente tabellina per definire in modo inequivocabile la nomenclatura dei movimenti per quando crei una nuova Lezione.
+Al di là di aggiungere Token al sacchetto, ci sono ben 12 modi di spostare i Token durante una prova, ti proponiamo la seguente tabellina per definire in modo inequivocabile la nomenclatura dei movimenti per quando crei una nuova Lezione.
 
 | **Da \ A**    | **Sacchetto** | **Estratti** | **Bruciati** | **Collocati** |
 | ------------- | ------------- | ------------ | ------------ | ------------- |
-| **Sacchetto** | —             | Estrarre     | Scartare     | Predisporre   |
+| **Sacchetto** | —             | Estrarre     | Rimuovere    | Predisporre   |
 | **Estratti**  | Rimescolare   | —            | Bruciare     | Collocare     |
 | **Bruciati**  | Recuperare    | Riprendere   | —            | Incastonare   |
 | **Collocati** | Liberare      | Riscuotere   | Consumare    | —             |
+
+![Muovere i token: schema dei movimenti tra sacchetto, estratti, bruciati e collocati](../../assets/diagrams/Muovere_i_token.png)
+
+Lo schema mostra i movimenti più comuni; per tutti gli altri vedi la tabella.
 
 ---
 

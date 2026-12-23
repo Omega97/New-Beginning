@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-22
+date: 2026-12-23
 ---
 # New Beginning
 
@@ -89,6 +89,7 @@ Il numero di tratti che hai (archetipo e lezioni inclusi), va a definire il **Li
     
 5. **Estrai** e determina l’**esito** (vedi sotto); poi **spendili** per raccontare la scena.
 
+![Costruire il sacchetto: due esempi](../../assets/diagrams/Costruire_il_sacchetto.png)
 
 ### Difficoltà ⚪
 
@@ -183,6 +184,8 @@ Dopo l’estrazione, leggi i risultati **in quest’ordine**:
 	- **FALLIMENTO TOTALE ❌** — hai estratto **solo ⚫**. Fallimento netto. Devi accettarlo e andare avanti...
 
 La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono rimasti.
+
+![Costruire il sacchetto: due esempi](../../assets/diagrams/Esito_prova.png)
 
 
 > 📌 **NOTA:** Se peschi tutti i token del sacchetto, peschi anche tutti i ⚫, e quindi fallisci. Ha senso solo se un’abilità speciale lo rende interessante.

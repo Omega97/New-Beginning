@@ -229,7 +229,7 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 .doc th{background:var(--bg-elev);color:#fff;font-weight:600}
 .doc tr:nth-child(even) td{background:rgba(255,255,255,.02)}
 .doc hr{border:0;border-top:1px solid var(--border);margin:2.4em 0}
-.doc img{max-width:100%;border-radius:10px}
+.doc img{display:block;margin:1.2em auto;max-width:100%;border-radius:10px}
 
 /* ---------- Chapters / volume dividers ---------- */
 .chapter{border-top:2px solid var(--border);padding-top:2.2em;margin-top:2.2em}
@@ -409,7 +409,7 @@ var BG_IMAGES = __ASSETS__;
     });
   }
 
-  // --- Sfondo per capitolo (indice -> assets/i.<ext>, crossfade) ---
+  // --- Sfondo per capitolo (indice -> assets/backgrounds/i.<ext>, crossfade) ---
   function setBg(chapterEl){
     if(!bgLayer || !bgImgA || !bgImgB) return;
     var idx = chapterEl ? parseInt(chapterEl.getAttribute('data-bg'), 10) : NaN;

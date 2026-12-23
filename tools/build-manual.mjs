@@ -198,6 +198,24 @@ function rewriteMdLinks(html, linkMap) {
 }
 
 // ---------------------------------------------------------------------------
+// Riscrive i percorsi relativi delle immagini: nel markdown partono dalla
+// cartella del capitolo, in index.html devono partire dalla radice.
+// ---------------------------------------------------------------------------
+function rewriteImagePaths(html, chapterFile) {
+  return html.replace(/(<img\b[^>]*?\ssrc=")([^"]+)"/gi, (all, pre, src) => {
+    if (/^([a-z][a-z0-9+.-]*:|\/|#)/i.test(src)) return all; // URL o percorso assoluto
+    const rel = path.posix.join(path.posix.dirname(chapterFile), src);
+    let file = rel;
+    try { file = decodeURIComponent(rel); } catch (_) {}
+    if (!fs.existsSync(path.join(ROOT, file))) {
+      console.warn(`  ATTENZIONE: immagine mancante "${src}" in ${chapterFile}`);
+    }
+    // encodeURI sulla versione decodificata: la cartella del capitolo può contenere spazi
+    return `${pre}${encodeURI(file)}"`;
+  });
+}
+
+// ---------------------------------------------------------------------------
 // Costruzione della mappa nome -> id per la risoluzione dei wiki-link.
 // ---------------------------------------------------------------------------
 function buildLinkMap() {
@@ -221,13 +239,13 @@ function buildLinkMap() {
 
 // ---------------------------------------------------------------------------
 // Immagini di sfondo indicizzate per capitolo: l'indice i (0 = introduzione,
-// 1 = P1, 2 = P2, ...) corrisponde al file "assets/i.<ext>". I buchi (es. un
+// 1 = P1, 2 = P2, ...) corrisponde al file "assets/backgrounds/i.<ext>". I buchi (es. un
 // "2.jpg" mancante) restano null -> quel capitolo non mostra immagine.
 // ---------------------------------------------------------------------------
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg', '.avif', '.bmp']);
 
 function listAssets() {
-  const dir = path.join(ROOT, 'assets');
+  const dir = path.join(ROOT, 'assets', 'backgrounds');
   const result = [];
   if (!fs.existsSync(dir)) return result;
   for (const f of fs.readdirSync(dir)) {
@@ -235,9 +253,9 @@ function listAssets() {
     if (!IMAGE_EXT.has(ext)) continue;
     const idx = parseInt(path.basename(f, ext), 10);
     if (Number.isNaN(idx) || idx < 0) continue;
-    result[idx] = 'assets/' + f;
+    result[idx] = 'assets/backgrounds/' + f;
   }
-  return result; // array sparso: result[i] = "assets/i.ext" oppure undefined
+  return result; // array sparso: result[i] = "assets/backgrounds/i.ext" oppure undefined
 }
 
 // ---------------------------------------------------------------------------
@@ -246,7 +264,7 @@ function listAssets() {
 function build() {
   const marked = loadMarked();
   const linkMap = buildLinkMap();
-  const sparseAssets = listAssets();      // sparseAssets[i] = "assets/i.ext" | undefined
+  const sparseAssets = listAssets();      // sparseAssets[i] = "assets/backgrounds/i.ext" | undefined
   const available = sparseAssets.filter(Boolean); // immagini effettivamente presenti, in ordine
   const bgMap = [];                       // bgMap[i] = file risolto per il capitolo i (mai undefined se available non è vuoto)
 
@@ -277,7 +295,7 @@ function build() {
     chapterParts.push(`
       <div class="vol-divider" id="vol-divider-${vol.id}">
         <span class="vol-title">${escapeHtml(vol.title)}</span>
-        <div class="vol-count">${chapterCount} capitolo${chapterCount === 1 ? '' : 'i'}</div>
+        <div class="vol-count">${chapterCount} ${chapterCount === 1 ? 'capitolo' : 'capitoli'}</div>
       </div>`);
 
     for (const ch of vol.chapters) {
@@ -289,6 +307,7 @@ function build() {
       let html = marked.parse(pre);
       html = finalizeCallouts(html, marked);
       html = rewriteMdLinks(html, linkMap);
+      html = rewriteImagePaths(html, ch.file);
 
       chapterIndex += 1;
       const bgIdx = chapterIndex - 1; // 0 = introduzione, 1 = P1, 2 = P2, ...

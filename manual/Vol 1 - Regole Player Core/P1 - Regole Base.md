@@ -20,18 +20,10 @@ date: 2026-12-22
     
 2. Un sacchetto per **ESTRARRE** i **TOKEN**.
     
-3. Scheda personaggio, con il nome del personaggio, descrizione, possedimenti, eventuali **SVENTURE** e alcuni **TRATTI** iniziali, tra cui: 
-     
-	- Un **ARCHETIPO** 🟥: definisce chi è il tuo eroe, e il suo ruolo nel mondo.  
-	    
-	- I **FONDAMENTALI** 🟨: descrivono le qualità personali, emotive o morali del personaggio. Di solito sono i tratti di partenza. Comincia con 3 Fondamentali (più o meno a seconda di quanto principiante o esperto è il tuo personaggio).
-	    
-	- Le **ABILITÀ** 🟩: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio, comincia con una sola Abilità (o più, se il tuo personaggio è già esperto). Non preoccuparti — avrai modo di aggiungerne altre durante la campagna.
-	    
-	- Le **SPECIALIZZAZIONI** 🟦: più specifiche di un'abilità; sono ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
+3. Scheda personaggio, con il nome del personaggio, descrizione, possedimenti, eventuali **SVENTURE** e alcuni **TRATTI** iniziali, tra cui: un **ARCHETIPO**, alcuni tratti **FONDAMENTALI**, qualche **ABILITÀ**, ed eventualmente qualche **SPECIALIZZAZIONE**.
 
 
-> **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi ***Evoluzione del personaggio: Abilità Speciali - Le Lezioni***.
+> **📌 NOTA:** Le Lezioni sono dei tratti con abilità speciali. Vedi _P3 - Evoluzione del Personaggio_, sezione _Le Lezioni_.
 
 ---
 
@@ -44,23 +36,21 @@ Userai i **TRATTI** del tuo personaggio per superare le prove. Assicurati di des
 
 I tratti si dividono in cinque tipi:
 
-- **Archetipo**: questo tratto unico rappresenta la tua identità; ti descrive in poche parole.
+- L'**ARCHETIPO** 🟥: questo tratto unico rappresenta la tua identità; definisce chi è il tuo eroe, e il suo ruolo nel mondo.  
+	
+- I **FONDAMENTALI** 🟨: come ti descriverebbero gli altri? Questo tipo di tratto descrive le qualità personali, emotive o morali del personaggio. Di solito sono i tratti di partenza. Comincia con 3 Fondamentali (più o meno a seconda di quanto principiante o esperto è il tuo personaggio).
+	
+- Le **ABILITÀ** 🟩: rappresentano ciò che il personaggio ha *imparato* nel corso della vita (competenze pratiche, tecniche o professionali). All’inizio, comincia con una sola Abilità (o più, se il tuo personaggio è già esperto). Non preoccuparti — avrai modo di aggiungerne altre durante la campagna.
+	
+- Le **SPECIALIZZAZIONI** 🟦: più specifiche di un'abilità; sono ciò in cui il tuo personaggio è esperto. Di solito, cominci la campagna senza queste, ma tieni bene a mente le ambizioni del tuo personaggio!
     
-- **Fondamentale**: come ti descriverebbero gli altri? Quali qualità ha il tuo personaggio? Di solito, questi tratti molto generici e diversi tra loro sono quelli con cui inizi l'avventura, ma puoi anche ottenerne di nuovi nel corso della campagna.
-    
-- **Abilità**: cosa hai imparato nel corso della tua esistenza? Quando l’eroe impara qualcosa di nuovo, di solito è un’Abilità. Ogni Abilità è collegata ad un Fondamentale, che si attiva assieme ad essa.
-    
-- **Specializzazione**: se hai imparato qualcosa di molto specifico, e sei esperto di qualche campo, hai una Specializzazione. Ogni Specializzazione è collegata ad un'Abilità, e si attiva assieme ad essa. Essendo dei tratti molto specifici, di solito ne userai solo uno per prova.
-    
-- **Lezione**: un tratto speciale che ottieni a seguito di una Prova Cruciale. Non aggiunge 1⚪️ nel sacchetto, ma ha un effetto speciale che puoi usare una volta per sessione.
+- Le **LEZIONI 🟪**: un tipo speciale di tratto che ottieni a seguito di una Prova Cruciale. Non aggiunge 1⚪️ nel sacchetto, ma ha un effetto speciale che puoi usare una volta per sessione.
 
-I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). In questo senso, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti dà 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti dà 3⚪️ in totale). 
-Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perchè stai usando 3 tratti, non 4.
-L'**Archetipo** resta invece un tratto trasversale e generale, svincolato dalla gerarchia a rami.
+I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). **Quando usi un tratto, si attivano anche quelli da cui dipende**: un'Abilità attiva il suo Fondamentale, una Specializzazione attiva tutto il suo ramo. Di solito, userai una sola Specializzazione per prova. Quindi, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti dà 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti dà 3⚪️ in totale). Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perché stai usando 3 tratti, non 4. L'**Archetipo** e le **Lezioni** restano invece trasversali, svincolati dalla gerarchia a rami.
 
 #todo disegnare schema esplicativo
 
-Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Livello del tuo Personaggio**.
+Il numero di tratti che hai (archetipo e lezioni inclusi), va a definire il **Livello del tuo Personaggio**.
 
 | Fase                        | Cosa fanno Giocatore e Narratore                                                                                                                                                                                                            |
 | --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -72,7 +62,7 @@ Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Li
 
 > **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.
 
-> **📌 NOTA**: i tratti possono anche cambiare significato, e puoi aggiungerne di nuovi (vedi P3 - Evoluzione del Personaggio). 
+> **📌 NOTA**: nel corso della campagna, i tratti possono anche cambiare significato, e puoi aggiungerne di nuovi (vedi P3 - Evoluzione del Personaggio). 
 
 ---
 
@@ -84,7 +74,7 @@ Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Li
     
 2. Il **NARRATORE** decide:
     
-	- il **RISCHIO** della scena (di base da 1 a 6, più eventuali modificatori): determina quanti **⚫** finiscono di base nel sacchetto;
+	- il **RISCHIO** della scena (da 1 a 6, più eventuali modificatori): determina quanti **⚫** finiscono di base nel sacchetto;
 	    
 	- eventualmente, la **DIFFICOLTÀ** della prova: il numero **minimo di ⚪** da estrarre per avere successo (**di base 1**);
     
@@ -93,6 +83,7 @@ Il numero di tratti che hai (archetipo e lezioni incluse), va a definire il **Li
 	- aggiungi **1⚪** per ogni **TRATTO** favorevole che metti in gioco;
 	- aggiungi i **⚫** pari al **RISCHIO** stabilito dal **NARRATORE**;
 	- eventualmente, aggiungi **1⚫** per ogni **TRATTO** che influisce negativamente, e i ⚫ delle **SVENTURE** rilevanti.
+	- aggiungi anche gli eventuali **TOKEN collocati** sui tratti che usi (vedi _Collocare i Token su un Tratto_).
     
 4. **Decidi** quanti **TOKEN** estrarre (tutti insieme, alla cieca).
     
@@ -125,15 +116,15 @@ Il **RISCHIO** è il numero da **1 a 6** che il Narratore assegna alla scena per
 
 > **📌 NOTA:** Se il rischio è 1, assicurati che la prova sia davvero necessaria (spesso basta la narrazione).
 
-| Fasi della Prova           | Azioni possibili                                                                                                              |
-| -------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| Descrizione                | Descrivi la PROVA che stai cercando di affrontare.                                                                            |
-| Impostazione               | Il NARRATORE fissa **DIFFICOLTÀ** (di base 1), **RISCHIO**, e **Soglia Critica** (opzionale)                                  |
-| Costruire <br>il Sacchetto | Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del **RISCHIO**, dei tratti sfavorevoli e delle Sventure.  |
-| Estrazione                 | Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.                                                              |
-| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non si spendono**.                                 |
-| Controllo del sacchetto    | Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.                             |
-| Descrizione dell'Esito     | Il NARRATORE descrive l'esito della scena, e collabora su complicazioni e sventure.                                           |
+| Fasi della Prova           | Azioni possibili                                                                                                                         |
+| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Descrizione                | Descrivi la PROVA che stai cercando di affrontare.                                                                                       |
+| Impostazione               | Il NARRATORE fissa **DIFFICOLTÀ** (di base 1), **RISCHIO**, e **Soglia Critica** (opzionale)                                             |
+| Costruire <br>il Sacchetto | Il giocatore aggiunge ⚪ per i TRATTI favorevoli; si aggiungono i ⚫ del **RISCHIO**, dei tratti sfavorevoli, Sventure, e Token collocati. |
+| Estrazione                 | Estrai tanti TOKEN quanti desideri dal sacchetto, tutti insieme.                                                                         |
+| Spendere i Token           | Il giocatore decide come spendere i TOKEN **estratti**. I token **non estratti non si spendono**.                                        |
+| Controllo del sacchetto    | Mostra i token rimasti nel sacchetto per verificare che i conti tornino e che non manchino token.                                        |
+| Descrizione dell'Esito     | Il NARRATORE descrive l'esito della scena, e collabora su complicazioni e sventure.                                                      |
 
 
 > **📌 NOTA BENE: La Storia è di Tutti**: In certi tipi di campagna, puoi sperimentare lasciando ai giocatori la libertà di _proporre_ le complicazioni e le sventure che vogliono subire, entro i limiti e il buon senso stabilito dal narratore. Questo approccio aumenta l’investimento emotivo e rende le conseguenze ancora più personali e significative.
@@ -155,7 +146,7 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
     
 2. Affronti la **PROVA** normalmente: costruisci il sacchetto ed estrai.
     
-3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**!. **Non si valuta il successo** della prova.
+3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**! **Non si valuta il successo** della prova.
     
 4. Se sei ancora in scena, valuta l'esito della prova (vedi *§ Successo e Fallimento*).
 
@@ -167,9 +158,7 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 | ...            | ...                                                    |
 
 
-> **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (Rischio Alto, Difficoltà 1, Soglia 1), o il contrario (Difficoltà 3, Rischio Basso, Soglia 5).
-
-#todo esempio disinnescare una bomba
+> **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (tipo disinnescare una bomba per un esperto artificiere).
 
 > **📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite da non superare**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
 
@@ -216,7 +205,6 @@ La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono r
 	    
 	* 1 o più ⚫ per farti infliggere una **SVENTURA** dal **NARRATORE**. L'impatto è diretto sull'**EROE**, a lungo termine, ed ha effetto sulle **PROVE** che affronti finché non vi poni rimedio, o gli effetti si esauriscono.
 
-#todo nota rimando a token collocati
 
 > **📌 NOTA**: In caso di **FALLIMENTO**, bruci tutti i ⚪ che hai estratto. I ⚫ si spendono comunque in complicazioni e sventure.
 
@@ -291,14 +279,14 @@ Quando hai **SUCCESSO** o **FALLIMENTO**, **devi spendere tutti i ⚫ che hai es
 
 > Quando superi una **PROVA** con **successo**, hai la possibilità di **COLLOCARE** uno o più ⚪ appena estratti sui **TRATTI** che hai messo in gioco durante quella **PROVA**. Questo gesto rappresenta un investimento nel tuo personaggio: stai “fissando” una parte del tuo successo in quel **TRATTO**, per poterlo richiamare in futuro.
 
-Collocare un ⚪ è una risorsa preziosa, ma limitata. Richiede un successo, un tratto rilevante e una scelta consapevole. Usala con saggezza: quei token “risparmiati” possono fare la differenza quando tutto sembra perduto.
+Un ⚪ collocato è una risorsa preziosa, ma limitata. Richiede un successo, un tratto rilevante e una scelta consapevole. Usala con saggezza: quei token “risparmiati” possono fare la differenza quando tutto sembra perduto.
 
 Usare un Token collocato vuol dire aggiungerlo al sacchetto prima dell'estrazione. Che tu lo estragga o no, il Token non torna sul tratto.
 
 Regole:
 - Puoi **COLLOCARE** **al massimo un solo ⚪ per TRATTO**.
     
-- Di base non puoi COLLOCARE i ⚫, ma alcune regole (come le Lezioni) ti permettono di farlo. Non c'è un limite ai ⚫ su un tratto.
+- Normalmente non puoi COLLOCARE i ⚫, ma alcune regole (come le Lezioni) ti permettono di farlo. Non c'è un limite ai ⚫ su un tratto.
     
 - In una qualsiasi **PROVA**, puoi usare **al più un ⚪** collocato sui tratti in gioco.
     
@@ -357,11 +345,11 @@ Il **NARRATORE** si può sbizzarrire con gli status, ma ecco alcuni esempi:
 | Status             | Effetto                                                                                                  | Flavour                                                                                                    |
 | ------------------ | -------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
 | **OTTIMISMO** 😃   | Se scegli di estrarre un solo **TOKEN** e hai estratto un ⚫, rimettilo nel sacchetto ed estrai di nuovo. | *La prova è poco rischiosa, e sei molto **sicuro di te**.* (utile per rendere ancora più facile una prova) |
-| **DISTRAZIONE** 👀 | Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai pescato                                                   | _Hai la **testa tra le nuvole**... Alcuni inconvenienti sfuggono al tuo controllo._                        |
-| **FATICA** 😮‍💨   | In questa prova puoi usare al più 3 **TRATTI** .                                                         | _Qualcosa ti sta **provando** fisicamente, rendendo difficile sfruttare tutte le tue capacità._            |
+| **DISTRAZIONE** 👀 | Aggiungi 2⚫ al sacchetto, ma brucia 1⚫ che hai estratto (prima di valutare l'esito).                     | _Hai la **testa tra le nuvole**... Alcuni inconvenienti sfuggono al tuo controllo._                        |
+| **FATICA** 😮‍💨   | In questa prova puoi usare al più 3 **TRATTI**.                                                          | _Qualcosa ti sta **provando** fisicamente, rendendo difficile sfruttare tutte le tue capacità._            |
 | **ADRENALINA** ❗️  | **ESTRAI** tutti i **TOKEN** tranne uno.                                                                 | *Le tue decisioni sono offuscate. In un momento concitato, non hai il tempo di pensare...*                 |
 | **CAUTELA** ⚠️     | Estrai un **TOKEN** alla volta finché non peschi un ⚫ (Non scegli tu quanti **TOKEN** estrarre).         | *Estrai i token con estrema cautela...*<br>                                                                |
-| **PAURA** 😨       | **ESTRAI** solo un **TOKEN**                                                                             | *Sei **spaventato**! *Temi le conseguenze delle tue azioni.*                                               |
+| **PAURA** 😨       | **ESTRAI** solo un **TOKEN**                                                                             | *Sei **spaventato**! Temi le conseguenze delle tue azioni.*                                                |
 
 
 > **📌Nota:** *Questa lista non è restrittiva. In quanto Narratore, puoi aggiungere nuovi status tematici, se lo ritieni opportuno.*

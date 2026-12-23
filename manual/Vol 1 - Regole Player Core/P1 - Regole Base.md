@@ -293,20 +293,22 @@ Quando hai **SUCCESSO** o **FALLIMENTO**, **devi spendere tutti i ⚫ che hai es
 
 Collocare un ⚪ è una risorsa preziosa, ma limitata. Richiede un successo, un tratto rilevante e una scelta consapevole. Usala con saggezza: quei token “risparmiati” possono fare la differenza quando tutto sembra perduto.
 
-Quando svolgi una **PROVA** che coinvolge almeno un tratto con un **TOKEN** collocato, **devi spendere** uno dei **TOKEN** aggiungendolo al sacchetto prima dell’estrazione, come se fosse un ⚪ normale.
+Usare un Token collocato vuol dire aggiungerlo al sacchetto prima dell'estrazione. Che tu lo estragga o no, il Token non torna sul tratto.
 
 Regole:
-- Di base non puoi COLLOCARE i ⚫, ma alcune regole (come le Lezioni) ti permettono di farlo.
+- Puoi **COLLOCARE** **al massimo un solo ⚪ per TRATTO**.
     
-- Puoi **COLLOCARE** **al massimo un solo** **⚪ e un** ⚫ **per TRATTO**.
+- Di base non puoi COLLOCARE i ⚫, ma alcune regole (come le Lezioni) ti permettono di farlo. Non c'è un limite ai ⚫ su un tratto.
     
-- In una qualsiasi **PROVA** futura, puoi **usare al più uno dei TOKEN collocati**.
+- In una qualsiasi **PROVA**, puoi usare **al più un ⚪** collocato sui tratti in gioco.
     
-- Una volta estratto, il **TOKEN** collocato **non ritorna automaticamente** sul Tratto: se vuoi ricollocarlo, devi farlo nuovamente spendendo un ⚪ dopo un successo.
+- In una qualsiasi **PROVA**, se uno dei tratti in gioco ha un ⚫ collocato, **devi** usarne **uno** (e uno solo, a tua scelta).
+
+Può quindi capitare di aggiungere al sacchetto sia un ⚪ che un ⚫.
 
 Per esempio, in una prova hai usato *Tiro con l'Arco* e *Tiro con l'Arco Agonistico*, una Specializzazione che ti dà un bonus specificatamente durante una competizione. Se hai successo, e ti avanzano ⚪, puoi collocarli su uno dei due tratti, tipo su *Tiro con l'Arco*. La prossima volta che userai quel tratto, puoi aggiungere il ⚪ al sacchetto per una maggiore probabilità di successo.
 
-> **📌 NOTA**: A discrezione del Narratore, se un giocatore può usare un Token collocato, deve usarlo (fino a un massimo di uno per prova), per evitare l'accumulo eccessivo.
+> **📌 NOTA**: A discrezione del Narratore, se un giocatore può usare un ⚪ collocato, deve usarlo, per evitare l'accumulo eccessivo.
 
 ---
 

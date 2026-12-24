@@ -107,10 +107,9 @@ Il Narratore racconta:
 
 ## Archetipi 🟥
 
-L'Archetipo rappresenta il ruolo, la vocazione o l'identità generale del personaggio. È un tratto trasversale, indipendente dallo skill tree.
+L'Archetipo rappresenta il ruolo, la vocazione o l'identità generale del personaggio. È un tratto trasversale, indipendente dallo skill tree. Aggiunge **+1⚪** quando il contesto della prova rispecchia il ruolo o l'identità del personaggio. 
 
-Aggiunge **+1⚪** quando il contesto della prova rispecchia il ruolo o l'identità del personaggio.
-
+La seguente lista contiene solo degli esempi, ma siete liberi di sbizzarrirvi, e creare tutti i tratti che desiderate!
 
 _Il Guerriero Errante_
 	Un combattente senza patria, alla ricerca di un nuovo scopo o di redenzione. Porta con sé le cicatrici di battaglie passate.
@@ -134,10 +133,9 @@ _Il Medico Errante_
 
 ## Fondamentali 🟨
 
-I Fondamentali rappresentano qualità, talenti o interessi innati. Sono la base dello skill tree e devono essere sufficientemente distinti tra loro, senza sovrapporsi.
+I Fondamentali rappresentano qualità, talenti o interessi innati. Sono la base dello skill tree e devono essere sufficientemente distinti tra loro, senza sovrapporsi. Un Fondamentale aggiunge **+1⚪** quando è pertinente alla prova. Quando viene attivata una sua Abilità o Specializzazione, contribuisce al bonus complessivo del ramo. 
 
-Un Fondamentale aggiunge **+1⚪** quando è pertinente alla prova. Quando viene attivata una sua Abilità o Specializzazione, contribuisce al bonus complessivo del ramo.
-
+Ecco alcuni esempi:
 
 _Astuto_
 	Sei abile a trovare soluzioni indirette, a ingannare o a usare l'ambiente a tuo vantaggio. Non sempre vinci con la forza, ma con la mente.
@@ -173,10 +171,9 @@ _Ingenuo_
 
 ## Abilità 🟩
 
-Le Abilità rappresentano competenze apprese o sviluppate nel corso della vita. Ogni Abilità deve essere collegata a un Fondamentale che ne costituisce il ramo superiore.
+Le Abilità rappresentano competenze apprese o sviluppate nel corso della vita. Ogni Abilità deve essere collegata a un Fondamentale che ne costituisce il ramo superiore. Attivare un'Abilità aggiunge **+1⚪** per l'Abilità e **+1⚪** per il suo Fondamentale.
 
-Attivare un'Abilità aggiunge **+1⚪** per l'Abilità e **+1⚪** per il suo Fondamentale.
-
+Nota come questi sono tratti che il personaggio ha acquisito nel tempo, non qualità innate. Seguono alcuni esempi:
 
 _Furtività_ — _(sotto Astuto)_
 	Sai muoverti nell'ombra, evitare guardie e rubare senza farti notare. Il tuo corpo è un'arma silenziosa.
@@ -203,12 +200,11 @@ _Addestratore_ — _(sotto Empatico)_
 
 ## Specializzazioni 🟦
 
-Le Specializzazioni rappresentano un'expertise mirata e molto specifica. Ogni Specializzazione è collegata a un'Abilità, e quindi anche al Fondamentale da cui deriva.
+Le Specializzazioni rappresentano un'*expertise* mirata e molto specifica. Ogni Specializzazione è collegata a un'Abilità, e quindi anche al Fondamentale da cui deriva.
 
-Attivare una Specializzazione aggiunge **+1⚪** per la Specializzazione, **+1⚪** per la sua Abilità e **+1⚪** per il Fondamentale.
+Attivare una Specializzazione aggiunge **+1⚪** per la Specializzazione, **+1⚪** per la sua Abilità e **+1⚪** per il Fondamentale. Di solito, si attiva una sola Specializzazione per prova.
 
-Di solito, si attiva una sola Specializzazione per prova.
-
+Osserva come questi tratti sono molto specifici—si tratta di capacità che il personaggio ha acquisito dopo molta esperienza. Questa è una lista con alcuni esempi:
 
 _Leggere la Stanza_ — _(sotto una Abilità di osservazione sociale)_
 	Cogli al volo il clima emotivo, le tensioni nascoste e i rapporti di forza in un gruppo o una trattativa, individuando chi comanda davvero prima che qualcuno parli.

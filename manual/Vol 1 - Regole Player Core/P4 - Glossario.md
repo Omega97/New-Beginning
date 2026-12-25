@@ -68,6 +68,8 @@ Al di là di aggiungere Token al sacchetto, ci sono ben 12 modi di spostare i To
 
 Lo schema mostra i movimenti più comuni; per tutti gli altri vedi la tabella.
 
+#todo forse Liberare -> Usare ?
+
 ---
 
 Prossimo capitolo: Vol 2 - [[D1 - Il Sistema di Eventi]]

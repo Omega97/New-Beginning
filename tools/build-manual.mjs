@@ -322,10 +322,12 @@ function build() {
   }
 
   const template = fs.readFileSync(path.join(__dirname, 'template.html'), 'utf8');
+  const sacchetto = fs.readFileSync(path.join(__dirname, 'sacchetto.js'), 'utf8').trim(); // simulatore <nb-sacchetto>
   const out = template
     .replace('__MENU__', menuParts.join('\n'))
     .replace('__CHAPTERS__', chapterParts.join('\n'))
-    .replace('__ASSETS__', JSON.stringify(bgMap));
+    .replace('__ASSETS__', JSON.stringify(bgMap))
+    .replace('__SACCHETTO__', () => sacchetto);
 
   fs.writeFileSync(path.join(ROOT, 'index.html'), out, 'utf8');
   const missing = [];

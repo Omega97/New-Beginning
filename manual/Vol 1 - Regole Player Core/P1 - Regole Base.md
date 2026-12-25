@@ -143,11 +143,11 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 
 **Come funziona la Soglia Critica?**
 
-1. Dopo aver annunciato **Rischio** e **Difficoltà**, il **NARRATORE** dichiara opzionalmente anche la **Soglia Critica**; 
+1. Dopo aver annunciato **Rischio** e **Difficoltà**, il **NARRATORE** dichiara opzionalmente anche la **Soglia Critica**;
     
 2. Affronti la **PROVA** normalmente: costruisci il sacchetto ed estrai.
     
-3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**! **Non si valuta il successo** della prova.
+3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**! Prende il posto del normale esito della prova: **bruci tutti i token estratti**, e non valuti successo o fallimento.
     
 4. Se sei ancora in scena, valuta l'esito della prova (vedi *§ Successo e Fallimento*).
 
@@ -158,6 +158,7 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 | 2              | Margine stretto, tolleri al più due ⚫                  |
 | ...            | ...                                                    |
 
+> **📌 NOTA**: Se senza la Soglia Critica avresti avuto **successo**, il Narratore può concederti di riuscire un attimo prima di uscire di scena, se ha senso nella storia. Disinneschi la bomba, e poi svieni. Raccontatelo assieme: esci di scena lo stesso, ma non invano.
 
 > **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (tipo disinnescare una bomba per un esperto artificiere).
 
@@ -185,10 +186,11 @@ Dopo l’estrazione, leggi i risultati **in quest’ordine**:
 
 La sezione successiva ti spiegherà cosa puoi fare con i **TOKEN** che ti sono rimasti.
 
+> 📌 **NOTA:** Se peschi tutti i token del sacchetto, peschi anche tutti i ⚫, e quindi fallisci. Ha senso solo se un’abilità speciale lo rende interessante.
+
 ![Costruire il sacchetto: due esempi](../../assets/diagrams/Esito_prova.png)
 
-
-> 📌 **NOTA:** Se peschi tutti i token del sacchetto, peschi anche tutti i ⚫, e quindi fallisci. Ha senso solo se un’abilità speciale lo rende interessante.
+<nb-sacchetto></nb-sacchetto>
 
 ---
 

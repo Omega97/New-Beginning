@@ -60,11 +60,36 @@ body{
   width:320px;
   min-width:320px;
   height:100vh;
-  overflow-y:auto;
+  display:flex;
+  flex-direction:column;
   background:var(--bg-panel);
   border-right:1px solid var(--border);
-  padding:20px 16px 48px;
 }
+#sidebar-scroll{flex:1;min-height:0;overflow-y:auto;padding:20px 16px 48px}
+
+/* Barra dei widget: un bottone per widget, data-widget = selettore CSS */
+#widget-bar{
+  flex:0 0 auto;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:10px 16px;
+  background:var(--bg-elev);
+  border-bottom:1px solid var(--border);
+}
+#widget-bar button{
+  background:transparent;
+  border:1px solid var(--border);
+  color:var(--text);
+  border-radius:8px;
+  padding:6px 12px;
+  font:inherit;
+  font-size:.85rem;
+  cursor:pointer;
+  transition:background .15s ease,border-color .15s ease;
+}
+#widget-bar button:hover{background:var(--accent-soft);border-color:var(--accent)}
+nb-sacchetto{scroll-margin-top:24px}
 #sidebar .brand{
   font-size:1.05rem;
   font-weight:700;
@@ -310,6 +335,8 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
   }
   #sidebar.open{transform:translateX(0)}
   #toggle-menu{display:block}
+  #widget-bar{padding:12px 16px 12px 108px} /* spazio per il bottone Menu */
+  nb-sacchetto{scroll-margin-top:60px}
   .doc{padding:56px 20px 30vh}
 }
 </style>
@@ -323,6 +350,10 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 <div id="app">
   <button id="toggle-menu" aria-label="Apri menu">☰ Menu</button>
   <nav id="sidebar">
+    <div id="widget-bar" role="group" aria-label="Vai ai widget">
+      <button type="button" data-widget="nb-sacchetto" title="Vai al simulatore del sacchetto">⚪⚫ Sacchetto</button>
+    </div>
+    <div id="sidebar-scroll">
     <div class="sidebar-top">
       <div class="brand">
         New Beginning
@@ -420,6 +451,7 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
         </button>
         <ul class="vol-list"><li><a href="#cap-ringraziamenti">Ringraziamenti</a></li></ul>
       </div>
+    </div>
     </div>
   </nav>
   <main id="content">
@@ -688,11 +720,11 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 <p>La <strong>Soglia Critica</strong> è il numero <strong>massimo di ⚫</strong> che puoi estrarre <strong>senza</strong> subire un’<strong>Uscita di Scena</strong>. Una soglia critica bassa rappresenta un <strong>alto livello di pericolo</strong>. Superare questa soglia significa che il personaggio è fuori gioco, almeno temporaneamente.</p>
 <p><strong>Come funziona la Soglia Critica?</strong></p>
 <ol>
-<li><p>Dopo aver annunciato <strong>Rischio</strong> e <strong>Difficoltà</strong>, il <strong>NARRATORE</strong> dichiara opzionalmente anche la <strong>Soglia Critica</strong>; </p>
+<li><p>Dopo aver annunciato <strong>Rischio</strong> e <strong>Difficoltà</strong>, il <strong>NARRATORE</strong> dichiara opzionalmente anche la <strong>Soglia Critica</strong>;</p>
 </li>
 <li><p>Affronti la <strong>PROVA</strong> normalmente: costruisci il sacchetto ed estrai.</p>
 </li>
-<li><p>Se il numero di <strong>⚫ estratti</strong> è <strong>strettamente superiore</strong> alla <strong>Soglia Critica</strong> → scatta l’<strong>USCITA DI SCENA</strong>! <strong>Non si valuta il successo</strong> della prova.</p>
+<li><p>Se il numero di <strong>⚫ estratti</strong> è <strong>strettamente superiore</strong> alla <strong>Soglia Critica</strong> → scatta l’<strong>USCITA DI SCENA</strong>! Prende il posto del normale esito della prova: <strong>bruci tutti i token estratti</strong>, e non valuti successo o fallimento.</p>
 </li>
 <li><p>Se sei ancora in scena, valuta l&#39;esito della prova (vedi <em>§ Successo e Fallimento</em>).</p>
 </li>
@@ -721,6 +753,9 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 <td>...</td>
 </tr>
 </tbody></table>
+<blockquote>
+<p><strong>📌 NOTA</strong>: Se senza la Soglia Critica avresti avuto <strong>successo</strong>, il Narratore può concederti di riuscire un attimo prima di uscire di scena, se ha senso nella storia. Disinneschi la bomba, e poi svieni. Raccontatelo assieme: esci di scena lo stesso, ma non invano.</p>
+</blockquote>
 <blockquote>
 <p><strong>📌 NOTA:</strong> La <strong>Soglia Critica</strong> è indipendente dalla <strong>Difficoltà</strong> (soglia di ⚪) e dal <strong>Rischio</strong> (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (tipo disinnescare una bomba per un esperto artificiere).</p>
 </blockquote>
@@ -752,10 +787,10 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 </li>
 </ol>
 <p>La sezione successiva ti spiegherà cosa puoi fare con i <strong>TOKEN</strong> che ti sono rimasti.</p>
-<p><img src="assets/diagrams/Esito_prova.png" alt="Costruire il sacchetto: due esempi"></p>
 <blockquote>
 <p>📌 <strong>NOTA:</strong> Se peschi tutti i token del sacchetto, peschi anche tutti i ⚫, e quindi fallisci. Ha senso solo se un’abilità speciale lo rende interessante.</p>
 </blockquote>
+<p><img src="assets/diagrams/Esito_prova.png" alt="Costruire il sacchetto: due esempi"></p>
 <p><nb-sacchetto></nb-sacchetto></p>
 <hr>
 <h2>Spendere i Token 💸</h2>
@@ -4483,6 +4518,16 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
     if(el){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
     history.replaceState(null,'','#'+id);
     setActive(id);
+  });
+
+  // Barra dei widget: porta la visuale al widget indicato da data-widget
+  document.getElementById('widget-bar').addEventListener('click', function(e){
+    var btn = e.target.closest('button[data-widget]');
+    if(!btn) return;
+    var el = content.querySelector(btn.getAttribute('data-widget'));
+    if(!el) return;
+    sidebar.classList.remove('open');
+    el.scrollIntoView({behavior:'smooth', block:'start'});
   });
 
   toggle.addEventListener('click', function(){

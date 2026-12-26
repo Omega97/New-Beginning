@@ -29,27 +29,27 @@
   };
 
   const CSS = `
-  :host{display:block;max-width:660px;margin:1.5rem auto;padding:1rem 1.2rem 1.2rem;text-shadow:none;
+  :host{display:block;max-width:660px;margin:1.5rem auto;padding:.75rem 1.2rem .85rem;text-shadow:none;
     background:var(--bg-elev,#1b222d);color:var(--text,#e6e1d5);border:1px solid var(--border,#262e3a);border-radius:12px}
   *{box-sizing:border-box}
   .tit{font-weight:700;text-align:center}
-  .campo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.6rem 2rem;margin-top:.4rem}
+  .campo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.4rem 2rem;margin-top:.1rem}
   svg{display:block;flex:0 1 250px;min-width:0;height:auto}
   .tk{stroke:#8d8d8d;stroke-width:2}
   .w{fill:#fff}.b{fill:#1d1d1f}
-  .righe{flex:1 1 270px;display:grid;gap:.45rem}
+  .righe{flex:1 1 270px;display:grid;gap:.25rem}
   .riga{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
   .cmd{display:flex;align-items:center;gap:.3rem}
   .cmd output{min-width:2.2ch;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
   button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
   button:focus-visible{outline:3px solid var(--link,#7fb6ff);outline-offset:2px}
-  .pm{width:42px;height:42px;border:1px solid #8888;border-radius:10px;background:none;font-size:1.3em;line-height:1}
+  .pm{width:42px;height:36px;padding:0;border:1px solid #8888;border-radius:10px;background:none;font-size:1.3em;line-height:1}
   .pm:hover{border-color:var(--accent,#e8b84b)}
   [aria-disabled=true]{opacity:.35;cursor:default}
-  .vai,.ris{width:100%;max-width:420px;margin:.9rem auto 0}
-  .vai{display:block;min-height:48px;border:0;border-radius:12px;background:var(--accent,#e8b84b);color:#1b1605;font-weight:700}
+  .vai,.ris{width:100%;max-width:420px;margin:.6rem auto 0}
+  .vai{display:block;min-height:40px;border:0;border-radius:12px;background:var(--accent,#e8b84b);color:#1b1605;font-weight:700}
   .vai:hover{filter:brightness(1.08)}
-  .ris{min-height:6.4em;padding:.6rem 1rem;border-radius:12px;border:2px solid #8884;text-align:center;line-height:1.45;display:flex;flex-direction:column;justify-content:center}
+  .ris{min-height:5.4em;padding:.25rem 1rem;border-radius:12px;border:2px solid #8884;text-align:center;line-height:1.45;display:flex;flex-direction:column;justify-content:center}
   .ris b{font-size:1.15em}
   .st{border-color:#3c9a4b;background:#3c9a4b22}.sp{border-color:#93a81e;background:#93a81e22}
   .fp{border-color:#e08a2b;background:#e08a2b22}.ft{border-color:#d64541;background:#d6454122}
@@ -73,11 +73,11 @@
       const r = this.r = this.attachShadow({ mode: 'open' });
       r.innerHTML = `<style>${CSS}</style>
         <div class="tit">Prova il sacchetto</div>
-        <div class="campo"><svg viewBox="64 0 292 316" role="img" aria-label="Il sacchetto e i token estratti">
+        <div class="campo"><svg viewBox="64 0 292 253" role="img" aria-label="Il sacchetto e i token estratti">
           <g class="sacco" fill="#f3e6d3" stroke="#8a6239" stroke-width="3" stroke-linejoin="round">
-            <path d="M158 142C60 190 60 300 122 306H298C360 300 360 190 262 142Z"/>
-            <path d="M158 142L142 114Q176 128 210 116Q244 128 278 114L262 142Z"/>
-            <path d="M154 142H266" stroke-width="7" stroke-linecap="round"/>
+            <path d="M158 114C60 152 60 240 122 245H298C360 240 360 152 262 114Z"/>
+            <path d="M158 114L142 91Q176 102 210 93Q244 102 278 91L262 114Z"/>
+            <path d="M154 114H266" stroke-width="7" stroke-linecap="round"/>
           </g><g class="token"></g></svg>
         <div class="righe">${riga('bianchi', '⚪ nel sacchetto')}${riga('neri', '⚫ nel sacchetto')}
           ${riga('estrai', 'Token da estrarre')}${riga('difficolta', 'Difficoltà')}${riga('soglia', 'Soglia Critica')}</div></div>
@@ -136,8 +136,8 @@
       return out;
     }
     get fitto() { return this.s.bianchi + this.s.neri > 24; }
-    nelSacco(n) { return this.fitto ? this.posti(n, 10, 21, 232) : this.posti(n, 8, 26, 232); }
-    inMano(n) { return this.fitto ? this.posti(n, 12, 22, 50) : this.posti(n, 8, 28, 50); }
+    nelSacco(n) { return this.fitto ? this.posti(n, 10, 21, 187) : this.posti(n, 8, 26, 187); }
+    inMano(n) { return this.fitto ? this.posti(n, 12, 22, 44) : this.posti(n, 8, 28, 44); }
 
     disegna() {
       const { bianchi, neri } = this.s, col = [...Array(bianchi).fill('w'), ...Array(neri).fill('b')];
@@ -164,7 +164,7 @@
 
       if (!fermo) {
         tutti.forEach(e => { e.animate([{ opacity: 1 }, { opacity: 0 }], 140); e.style.opacity = 0; });
-        const sacco = this.r.querySelector('.sacco'); sacco.style.transformOrigin = '210px 306px';
+        const sacco = this.r.querySelector('.sacco'); sacco.style.transformOrigin = '210px 245px';
         sacco.animate([0, -5, 5, -4, 4, -2, 0].map(a => ({ transform: `rotate(${a}deg)` })), { duration: 480, easing: 'ease-in-out' });
         await pausa(500);
       }
@@ -172,8 +172,8 @@
       presi.forEach((e, i) => {
         this.metti(e, mano[i]);
         if (!fermo) e.animate([
-          { transform: 'translate(210px,128px) scale(.6)', opacity: 0 },
-          { transform: 'translate(210px,100px) scale(1)', opacity: 1, offset: .35 },
+          { transform: 'translate(210px,102px) scale(.6)', opacity: 0 },
+          { transform: 'translate(210px,80px) scale(1)', opacity: 1, offset: .35 },
           { transform: `translate(${mano[i][0]}px,${mano[i][1]}px) scale(1)`, opacity: 1 }
         ], { duration: 420, delay: i * passo, easing: 'cubic-bezier(.2,.8,.3,1)', fill: 'backwards' });
       });

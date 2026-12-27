@@ -93,6 +93,8 @@ La Difficoltà è il numero di ⚪ che servono per superare la prova (di base 1)
 
 La Soglia Critica è il massimo di ⚫ che puoi estrarre senza subire un'Uscita di Scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.
 
+L'Uscita di Scena non annulla l'esito della prova: un giocatore può scegliere di rischiarla pur di riuscire. Perché questa scelta esista davvero, la Soglia deve essere **almeno 2 in meno** dei ⚫ nel sacchetto. Altrimenti, chi la supera ha pescato tutti i ⚫, e fallisce sempre.
+
 #todo espandi
 
 ---

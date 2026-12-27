@@ -481,7 +481,7 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 <li>Se i <strong>⚪ estratti</strong> ≥ <strong>Difficoltà</strong>, e <strong>non</strong> hai estratto <strong>tutti</strong> i ⚫ del sacchetto → <strong>Successo</strong> (Totale se hai estratto solo ⚪, Parziale se c&#39;è almeno 1⚫).</li>
 <li>Altrimenti → <strong>Fallimento</strong> (Parziale se c&#39;è almeno 1⚪, Totale se solo ⚫).</li>
 </ul>
-<p><strong>Soglia Critica</strong> (opzionale) — Se i <strong>⚫ estratti</strong> superano la Soglia Critica, il personaggio subisce un&#39;<strong>Uscita di Scena</strong>.</p>
+<p><strong>Soglia Critica</strong> (opzionale) — Se i <strong>⚫ estratti</strong> superano la Soglia Critica, il personaggio subisce anche un&#39;<strong>Uscita di Scena</strong>. L&#39;esito della prova resta valido: puoi riuscire, e poi crollare.</p>
 <p><strong>SPENDERE I TOKEN</strong> — Se hai successo, spendi ⚪ pari alla Difficoltà per superare la prova. I ⚪ avanzati puoi:</p>
 <ul>
 <li><strong>Migliorare la Scena</strong> (1⚪ = un risvolto positivo inaspettato).</li>
@@ -724,9 +724,15 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 </li>
 <li><p>Affronti la <strong>PROVA</strong> normalmente: costruisci il sacchetto ed estrai.</p>
 </li>
-<li><p>Se il numero di <strong>⚫ estratti</strong> è <strong>strettamente superiore</strong> alla <strong>Soglia Critica</strong> → scatta l’<strong>USCITA DI SCENA</strong>! Prende il posto del normale esito della prova: <strong>bruci tutti i token estratti</strong>, e non valuti successo o fallimento.</p>
+<li><p>Valuta l&#39;esito della prova, come sempre (vedi <em>§ Successo e Fallimento</em>).</p>
 </li>
-<li><p>Se sei ancora in scena, valuta l&#39;esito della prova (vedi <em>§ Successo e Fallimento</em>).</p>
+<li><p>Se il numero di <strong>⚫ estratti</strong> è <strong>strettamente superiore</strong> alla <strong>Soglia Critica</strong> → scatta anche l’<strong>USCITA DI SCENA</strong>! L&#39;esito resta valido, ma ne paghi il prezzo:</p>
+<ul>
+<li><strong>con un successo</strong>, riesci un attimo prima di crollare (disinneschi la bomba, e poi svieni);</li>
+<li><strong>con un fallimento</strong>, va tutto storto (la bomba esplode).</li>
+</ul>
+</li>
+<li><p>Spendi i <strong>TOKEN</strong> normalmente. I ⚫ raccontano come esci di scena, e cosa ti porti dietro quando rientri.</p>
 </li>
 </ol>
 <table>
@@ -754,13 +760,10 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 </tr>
 </tbody></table>
 <blockquote>
-<p><strong>📌 NOTA</strong>: Se senza la Soglia Critica avresti avuto <strong>successo</strong>, il Narratore può concederti di riuscire un attimo prima di uscire di scena, se ha senso nella storia. Disinneschi la bomba, e poi svieni. Raccontatelo assieme: esci di scena lo stesso, ma non invano.</p>
-</blockquote>
-<blockquote>
 <p><strong>📌 NOTA:</strong> La <strong>Soglia Critica</strong> è indipendente dalla <strong>Difficoltà</strong> (soglia di ⚪) e dal <strong>Rischio</strong> (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (tipo disinnescare una bomba per un esperto artificiere).</p>
 </blockquote>
 <blockquote>
-<p><strong>📌 NOTA BENE:</strong> La <strong>Soglia Critica</strong> non è un obiettivo da raggiungere, ma un <strong>limite da non superare</strong>. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.</p>
+<p><strong>📌 NOTA BENE:</strong> La <strong>Soglia Critica</strong> non è un obiettivo da raggiungere, ma un <strong>limite che si paga caro</strong>. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.</p>
 </blockquote>
 <hr>
 <h3>Successo e Fallimento 🎭</h3>
@@ -924,14 +927,14 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
 <div class="callout callout-todo"><span class="callout-label">Da fare</span>serve esempio?</div>
 <hr>
 <h2>Uscire di Scena 🚪</h2>
-<p>Un’<strong>USCITA DI SCENA</strong> è un momento drammatico in cui il tuo eroe viene messo fuori gioco durante una <strong>PROVA</strong>, perché hai estratto un numero di <strong>⚫ superiore alla Soglia Critica</strong> fissata dal <strong>NARRATORE</strong>. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è necessariamente una sconfitta definitiva: magari, rientri nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo. Collabora con il <strong>NARRATORE</strong> per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.</p>
+<p>Un’<strong>USCITA DI SCENA</strong> è un momento drammatico in cui il tuo eroe viene messo fuori gioco durante una <strong>PROVA</strong>, perché hai estratto un numero di <strong>⚫ superiore alla Soglia Critica</strong> fissata dal <strong>NARRATORE</strong>. L&#39;esito della prova resta valido: puoi uscire di scena anche dopo un successo. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è necessariamente una sconfitta definitiva: magari, rientri nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo. Collabora con il <strong>NARRATORE</strong> per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.</p>
 <blockquote>
 <p><strong>📌 NOTA BENE</strong>: <strong>Calibrare la Soglia Critica</strong>: Il Narratore dovrebbe abbassare la Soglia Critica con parsimonia, riservando le soglie basse (0–2) a momenti cruciali o ad alta tensione. Evita esiti letali a meno che non siano concordati con i giocatori. Una soglia bassa non è una punizione, ma un invito a rendere la storia più intensa.</p>
 </blockquote>
 <hr>
 <h2>Tornare in scena 🔙</h2>
 <blockquote>
-<p><em>Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al Narratore decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L&#39;unico principio guida è che <strong>rientrare in scena dovrebbe avere un costo</strong>, per mantenere il peso delle scelte fatte.</em></p>
+<p><em>Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al Narratore decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L&#39;unico principio guida è che <strong>rientrare in scena deve avere un costo</strong>, per mantenere il peso delle scelte fatte.</em></p>
 </blockquote>
 <p>Tornare in scena è un&#39;opportunità drammatica per aggiungere colore alla storia. Il giocatore è invitato a collaborare con il Narratore, proponendo idee su come il suo eroe si rialza e cosa ha imparato dalla sconfitta. Forse si risveglia in una cella e deve scappare, o forse il momento di debolezza lo ha reso più determinato. L&#39;importante è che il rientro sia <strong>significativo, non frustrante</strong>: un&#39;uscita di scena ben gestita può trasformare un momento di debolezza in un momento eroico, e il ritorno è il primo passo di quella trasformazione.</p>
 <hr>
@@ -1313,7 +1316,7 @@ Prossimo capitolo: <a href="#cap-p4-glossario">P4 - Glossario</a></p>
 </li>
 <li><p><strong>Rischio</strong>: Valore da <strong>1 a 6</strong> che il Narratore assegna alla scena: determina quanti <strong>⚫</strong> entrano di base nel sacchetto. Rappresenta ostilità, caos e pressione della scena — non quanti ⚪ servono per farcela.</p>
 </li>
-<li><p><strong>Soglia Critica</strong>: Numero <strong>massimo di ⚫</strong> che puoi estrarre <strong>senza</strong> subire un’<strong>Uscita di Scena</strong>. Se i ⚫ estratti sono <strong>superiori</strong> alla Soglia, l’eroe esce di scena. Più è alta, più sei al sicuro (non è un obiettivo da raggiungere).</p>
+<li><p><strong>Soglia Critica</strong>: Numero <strong>massimo di ⚫</strong> che puoi estrarre <strong>senza</strong> subire un’<strong>Uscita di Scena</strong>. Se i ⚫ estratti sono <strong>superiori</strong> alla Soglia, l’eroe esce di scena, ma l&#39;esito della prova resta valido. Più è alta, più sei al sicuro (non è un obiettivo da raggiungere).</p>
 </li>
 <li><p><strong>Sventura</strong>: Una penalità narrativa causata dalla spesa di uno o più ⚫, che aggiunge ⚫ extra a <strong>Prove</strong> future in contesti specifici. Può essere risolta con un’azione narrativa o una <strong>Prova</strong>. Non è un Tratto.</p>
 </li>
@@ -1321,7 +1324,7 @@ Prossimo capitolo: <a href="#cap-p4-glossario">P4 - Glossario</a></p>
 </li>
 <li><p><strong>Token</strong>: I gettoni bianchi (⚪) e neri (⚫) estratti dal sacchetto per determinare l’esito di una <strong>Prova</strong>. I ⚪ rappresentano il potenziale dell’eroe, i ⚫ gli ostacoli.</p>
 </li>
-<li><p><strong>Uscita di Scena</strong>: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i <strong>⚫ estratti</strong> superano la <strong>Soglia Critica</strong> (es. cattura, svenimento). L’eroe rientra nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo.</p>
+<li><p><strong>Uscita di Scena</strong>: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i <strong>⚫ estratti</strong> superano la <strong>Soglia Critica</strong> (es. cattura, svenimento). Si aggiunge all&#39;esito della prova, senza annullarlo. L’eroe rientra nella scena successiva, spesso con una <strong>Sventura</strong> o un nuovo spunto narrativo.</p>
 </li>
 </ul>
 <hr>
@@ -1896,13 +1899,16 @@ Prossimo capitolo: <a href="#cap-p4-glossario">P4 - Glossario</a></p>
 </li>
 <li><p><strong>Estrai</strong> 3 TOKEN: ⚪⚫⚫.</p>
 </li>
-<li><p><strong>Esito</strong>: 2⚫ &gt; Soglia Critica 1 → <strong>USCITA DI SCENA</strong> 🚪.</p>
+<li><p><strong>Esito</strong>: 1⚪ ≥ Difficoltà 1, e nel sacchetto è rimasto un ⚫ → <strong>SUCCESSO PARZIALE</strong> ✅. Però 2⚫ &gt; Soglia Critica 1 → anche <strong>USCITA DI SCENA</strong> 🚪.</p>
+</li>
+<li><p><strong>Spendi i TOKEN</strong>: 1⚪ per superare la prova, e 2⚫ per raccontare come esci di scena.</p>
 </li>
 </ol>
-<p>Non resti in scena: non si valuta il successo e non spendi ⚪ per superare la prova.</p>
+<p>Riesci a entrare nel maniero, ma ne paghi il prezzo.</p>
 <blockquote>
-<p><strong>Narratore</strong>: <em>«La grondaia si spezza sotto il tuo peso. Cadi nel cortile con un tonfo. Le guardie ti circondano: “Prendetelo!” Ti risvegli in una cella… ma la storia continua nella prossima scena.»</em></p>
+<p><strong>Narratore</strong>: <em>«Arrivi in cima, forzi la finestra e salti dentro: nessuno ti ha visto. Ma il pavimento è bagnato: scivoli, batti la testa, e tutto diventa buio. Ti risvegli in una stanza che non conosci… ma la storia continua nella prossima scena.»</em></p>
 </blockquote>
+<p>Se avessi estratto ⚫⚫, saresti uscito di scena con un <strong>FALLIMENTO TOTALE</strong>: la grondaia si spezza, cadi nel cortile, e ti risvegli in una cella.</p>
 <p>Se avessi estratto, ad esempio, ⚪⚪⚫: 1⚫ ≤ Soglia 1 → resti in scena; 2⚪ ≥ Difficoltà 1 e c&#39;è un ⚫ → <strong>SUCCESSO PARZIALE</strong>.</p>
 <p>Spendi 1⚪ per superare la prova e 1⚫ in una complicazione o Sventura.</p>
 <hr>
@@ -2758,6 +2764,7 @@ Prossimo capitolo: <a href="#cap-d3-consigli-per-il-narratore">D3 - Consigli per
 <hr>
 <h3>Calibrare la Soglia Critica</h3>
 <p>La Soglia Critica è il massimo di ⚫ che puoi estrarre senza subire un&#39;Uscita di Scena (alto = sicuro, basso = pericoloso). Usala per la tensione fisica o drammatica, e dichiara in anticipo cosa significa l’uscita. Evita esiti letali a meno che non siano coerenti con la storia.</p>
+<p>L&#39;Uscita di Scena non annulla l&#39;esito della prova: un giocatore può scegliere di rischiarla pur di riuscire. Perché questa scelta esista davvero, la Soglia deve essere <strong>almeno 2 in meno</strong> dei ⚫ nel sacchetto. Altrimenti, chi la supera ha pescato tutti i ⚫, e fallisce sempre.</p>
 <div class="callout callout-todo"><span class="callout-label">Da fare</span>espandi</div>
 <hr>
 <h3>Lezioni</h3>
@@ -3638,7 +3645,7 @@ Gli agenti sanno di lavorare per la stessa Organizzazione, ma <strong>non sanno 
 <tbody><tr>
 <td><em>Filo Rosso, Filo Blu</em></td>
 <td><em>Il suo maestro gli ha insegnato tutto, tranne quale filo tagliare. Quel giorno Pim ha scelto quello giusto al secondo tentativo. Il maestro, al primo.</em></td>
-<td>Quando disinneschi un esplosivo o una magia esplosiva, e <strong>la tua vita è in gioco</strong>: se superi la <strong>Soglia Critica</strong>, puoi RIMESCOLARE nel sacchetto tutti i TOKEN estratti, e ripetere l&#39;estrazione. Il secondo risultato è definitivo.</td>
+<td>Quando disinneschi un esplosivo o una magia esplosiva, e <strong>la tua vita è in gioco</strong>: se superi la <strong>Soglia Critica</strong>, puoi RIMESCOLARE nel sacchetto tutti i TOKEN estratti, e ripetere l&#39;estrazione, estraendo lo stesso numero di TOKEN. Il secondo risultato è definitivo.</td>
 </tr>
 </tbody></table>
 <h4>Slot Asset</h4>
@@ -4796,9 +4803,8 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
   };
   const conta = (n, uno, tanti) => `${n} ${n === 1 ? uno : tanti}`;
 
-  // Regole di P1: prima "Soglia Critica", poi "Successo e Fallimento"
-  const esito = (w, b, { neri, difficolta, soglia }) => {
-    if (b > soglia) return ['us', 'Uscita di Scena 💀', `Hai superato la Soglia Critica (${soglia}): il successo non si valuta.`];
+  // Regole di P1, "Successo e Fallimento"
+  const esito = (w, b, { neri, difficolta }) => {
     if (w >= difficolta && b < neri) return b === 0
       ? ['st', 'Successo Totale ⭐', 'Hai estratto solo ⚪.']
       : ['sp', 'Successo Parziale ✅', `Riesci, ma hai ${b} ⚫ da spendere.`];
@@ -4807,6 +4813,10 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
       ? 'I ⚪ bastavano, ma hai pescato tutti i ⚫ del sacchetto.'
       : `I ⚪ non bastano: ne servivano ${difficolta}.`];
   };
+  // Regole di P1, "Soglia Critica": l'Uscita di Scena si aggiunge all'esito, non lo sostituisce
+  const conSoglia = ([cl, titolo, testo], b, soglia) => b > soglia
+    ? [cl + ' us', titolo + ' e Uscita di Scena 💀', `${testo} Superi la Soglia Critica (${soglia}): esci di scena.`]
+    : [cl, titolo, testo];
 
   const CSS = `
   :host{display:block;max-width:660px;margin:1.5rem auto;padding:.75rem 1.2rem .85rem;text-shadow:none;
@@ -4833,7 +4843,7 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
   .ris b{font-size:1.15em}
   .st{border-color:#3c9a4b;background:#3c9a4b22}.sp{border-color:#93a81e;background:#93a81e22}
   .fp{border-color:#e08a2b;background:#e08a2b22}.ft{border-color:#d64541;background:#d6454122}
-  .us{border-color:#a566d6;background:#a566d622}`;
+  .us{border-color:#a566d6}`;
 
   class Sacchetto extends HTMLElement {
     connectedCallback() {
@@ -4961,7 +4971,7 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
       resto.forEach((e, i) => { this.metti(e, dentro[i]); if (!fermo) e.animate([{ opacity: 0 }, { opacity: 1 }], 200); });
 
       const w = presi.filter(e => e.c === 'w').length, b = n - w;
-      const [cl, titolo, testo] = esito(w, b, this.s);
+      const [cl, titolo, testo] = conSoglia(esito(w, b, this.s), b, this.s.soglia);
       this.ris.className = 'ris ' + cl;
       const t = document.createElement('b'); t.textContent = titolo;
       const d = document.createElement('span'); d.textContent = `${conta(w, 'bianco', 'bianchi')}, ${conta(b, 'nero', 'neri')}. ${testo}`;

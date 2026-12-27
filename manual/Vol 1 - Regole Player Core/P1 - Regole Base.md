@@ -147,9 +147,13 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
     
 2. Affronti la **PROVA** normalmente: costruisci il sacchetto ed estrai.
     
-3. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta l’**USCITA DI SCENA**! Prende il posto del normale esito della prova: **bruci tutti i token estratti**, e non valuti successo o fallimento.
+3. Valuta l'esito della prova, come sempre (vedi *§ Successo e Fallimento*).
     
-4. Se sei ancora in scena, valuta l'esito della prova (vedi *§ Successo e Fallimento*).
+4. Se il numero di **⚫ estratti** è **strettamente superiore** alla **Soglia Critica** → scatta anche l’**USCITA DI SCENA**! L'esito resta valido, ma ne paghi il prezzo:
+	- **con un successo**, riesci un attimo prima di crollare (disinneschi la bomba, e poi svieni);
+	- **con un fallimento**, va tutto storto (la bomba esplode).
+    
+5. Spendi i **TOKEN** normalmente. I ⚫ raccontano come esci di scena, e cosa ti porti dietro quando rientri.
 
 | Soglia Critica | Sensazione al tavolo                                   |
 | -------------- | ------------------------------------------------------ |
@@ -158,11 +162,9 @@ La **Soglia Critica** è il numero **massimo di ⚫** che puoi estrarre **senza*
 | 2              | Margine stretto, tolleri al più due ⚫                  |
 | ...            | ...                                                    |
 
-> **📌 NOTA**: Se senza la Soglia Critica avresti avuto **successo**, il Narratore può concederti di riuscire un attimo prima di uscire di scena, se ha senso nella storia. Disinneschi la bomba, e poi svieni. Raccontatelo assieme: esci di scena lo stesso, ma non invano.
-
 > **📌 NOTA:** La **Soglia Critica** è indipendente dalla **Difficoltà** (soglia di ⚪) e dal **Rischio** (⚫ di base nel sacchetto). Puoi avere una prova facile da “far riuscire” ma mortalmente pericolosa (tipo disinnescare una bomba per un esperto artificiere).
 
-> **📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite da non superare**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
+> **📌 NOTA BENE:** La **Soglia Critica** non è un obiettivo da raggiungere, ma un **limite che si paga caro**. Più è alta, più sei al sicuro. Una scena “tranquilla” può avere Soglia 5–6; una situazione mortale può avere Soglia 0 o 1.
 
 ---
 
@@ -325,7 +327,7 @@ Segui i seguenti passaggi:
 
 ## Uscire di Scena 🚪
 
-Un’**USCITA DI SCENA** è un momento drammatico in cui il tuo eroe viene messo fuori gioco durante una **PROVA**, perché hai estratto un numero di **⚫ superiore alla Soglia Critica** fissata dal **NARRATORE**. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è necessariamente una sconfitta definitiva: magari, rientri nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo. Collabora con il **NARRATORE** per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.
+Un’**USCITA DI SCENA** è un momento drammatico in cui il tuo eroe viene messo fuori gioco durante una **PROVA**, perché hai estratto un numero di **⚫ superiore alla Soglia Critica** fissata dal **NARRATORE**. L'esito della prova resta valido: puoi uscire di scena anche dopo un successo. Potresti perdere conoscenza, essere catturato o affrontare un ostacolo insormontabile. Non è necessariamente una sconfitta definitiva: magari, rientri nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo. Collabora con il **NARRATORE** per rendere questo evento un’occasione per arricchire la tua storia, trasformando il rischio in un nuovo inizio.
 
 > **📌 NOTA BENE**: **Calibrare la Soglia Critica**: Il Narratore dovrebbe abbassare la Soglia Critica con parsimonia, riservando le soglie basse (0–2) a momenti cruciali o ad alta tensione. Evita esiti letali a meno che non siano concordati con i giocatori. Una soglia bassa non è una punizione, ma un invito a rendere la storia più intensa.
 
@@ -333,7 +335,7 @@ Un’**USCITA DI SCENA** è un momento drammatico in cui il tuo eroe viene messo
 
 ## Tornare in scena 🔙
 
-> *Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al Narratore decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L'unico principio guida è che **rientrare in scena dovrebbe avere un costo**, per mantenere il peso delle scelte fatte.*
+> *Il tuo eroe è fuori gioco, ma la storia continua. Il momento del rientro non è una regola, ma una scelta narrativa. Sta al Narratore decidere quando e come il personaggio riappare, basandosi sul ritmo della storia e sulla tensione del momento. L'unico principio guida è che **rientrare in scena deve avere un costo**, per mantenere il peso delle scelte fatte.*
 
 Tornare in scena è un'opportunità drammatica per aggiungere colore alla storia. Il giocatore è invitato a collaborare con il Narratore, proponendo idee su come il suo eroe si rialza e cosa ha imparato dalla sconfitta. Forse si risveglia in una cella e deve scappare, o forse il momento di debolezza lo ha reso più determinato. L'importante è che il rientro sia **significativo, non frustrante**: un'uscita di scena ben gestita può trasformare un momento di debolezza in un momento eroico, e il ritorno è il primo passo di quella trasformazione.
 

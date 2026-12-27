@@ -16,9 +16,8 @@
   };
   const conta = (n, uno, tanti) => `${n} ${n === 1 ? uno : tanti}`;
 
-  // Regole di P1: prima "Soglia Critica", poi "Successo e Fallimento"
-  const esito = (w, b, { neri, difficolta, soglia }) => {
-    if (b > soglia) return ['us', 'Uscita di Scena 💀', `Hai superato la Soglia Critica (${soglia}): il successo non si valuta.`];
+  // Regole di P1, "Successo e Fallimento"
+  const esito = (w, b, { neri, difficolta }) => {
     if (w >= difficolta && b < neri) return b === 0
       ? ['st', 'Successo Totale ⭐', 'Hai estratto solo ⚪.']
       : ['sp', 'Successo Parziale ✅', `Riesci, ma hai ${b} ⚫ da spendere.`];
@@ -27,6 +26,10 @@
       ? 'I ⚪ bastavano, ma hai pescato tutti i ⚫ del sacchetto.'
       : `I ⚪ non bastano: ne servivano ${difficolta}.`];
   };
+  // Regole di P1, "Soglia Critica": l'Uscita di Scena si aggiunge all'esito, non lo sostituisce
+  const conSoglia = ([cl, titolo, testo], b, soglia) => b > soglia
+    ? [cl + ' us', titolo + ' e Uscita di Scena 💀', `${testo} Superi la Soglia Critica (${soglia}): esci di scena.`]
+    : [cl, titolo, testo];
 
   const CSS = `
   :host{display:block;max-width:660px;margin:1.5rem auto;padding:.75rem 1.2rem .85rem;text-shadow:none;
@@ -53,7 +56,7 @@
   .ris b{font-size:1.15em}
   .st{border-color:#3c9a4b;background:#3c9a4b22}.sp{border-color:#93a81e;background:#93a81e22}
   .fp{border-color:#e08a2b;background:#e08a2b22}.ft{border-color:#d64541;background:#d6454122}
-  .us{border-color:#a566d6;background:#a566d622}`;
+  .us{border-color:#a566d6}`;
 
   class Sacchetto extends HTMLElement {
     connectedCallback() {
@@ -181,7 +184,7 @@
       resto.forEach((e, i) => { this.metti(e, dentro[i]); if (!fermo) e.animate([{ opacity: 0 }, { opacity: 1 }], 200); });
 
       const w = presi.filter(e => e.c === 'w').length, b = n - w;
-      const [cl, titolo, testo] = esito(w, b, this.s);
+      const [cl, titolo, testo] = conSoglia(esito(w, b, this.s), b, this.s.soglia);
       this.ris.className = 'ris ' + cl;
       const t = document.createElement('b'); t.textContent = titolo;
       const d = document.createElement('span'); d.textContent = `${conta(w, 'bianco', 'bianchi')}, ${conta(b, 'nero', 'neri')}. ${testo}`;

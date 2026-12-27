@@ -25,7 +25,7 @@ date: 2026-12-18
 
 - **Rischio**: Valore da **1 a 6** che il Narratore assegna alla scena: determina quanti **⚫** entrano di base nel sacchetto. Rappresenta ostilità, caos e pressione della scena — non quanti ⚪ servono per farcela.
 
-- **Soglia Critica**: Numero **massimo di ⚫** che puoi estrarre **senza** subire un’**Uscita di Scena**. Se i ⚫ estratti sono **superiori** alla Soglia, l’eroe esce di scena. Più è alta, più sei al sicuro (non è un obiettivo da raggiungere).
+- **Soglia Critica**: Numero **massimo di ⚫** che puoi estrarre **senza** subire un’**Uscita di Scena**. Se i ⚫ estratti sono **superiori** alla Soglia, l’eroe esce di scena, ma l'esito della prova resta valido. Più è alta, più sei al sicuro (non è un obiettivo da raggiungere).
 
 - **Sventura**: Una penalità narrativa causata dalla spesa di uno o più ⚫, che aggiunge ⚫ extra a **Prove** future in contesti specifici. Può essere risolta con un’azione narrativa o una **Prova**. Non è un Tratto.
 
@@ -33,7 +33,7 @@ date: 2026-12-18
 
 - **Token**: I gettoni bianchi (⚪) e neri (⚫) estratti dal sacchetto per determinare l’esito di una **Prova**. I ⚪ rappresentano il potenziale dell’eroe, i ⚫ gli ostacoli.
 
-- **Uscita di Scena**: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i **⚫ estratti** superano la **Soglia Critica** (es. cattura, svenimento). L’eroe rientra nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo.
+- **Uscita di Scena**: Un evento narrativo drammatico che mette temporaneamente fuori gioco l’eroe quando i **⚫ estratti** superano la **Soglia Critica** (es. cattura, svenimento). Si aggiunge all'esito della prova, senza annullarlo. L’eroe rientra nella scena successiva, spesso con una **Sventura** o un nuovo spunto narrativo.
 
 ---
 

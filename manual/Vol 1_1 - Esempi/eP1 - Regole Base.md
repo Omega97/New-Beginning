@@ -514,12 +514,16 @@ Sconfiggi la tua nemesi in duello per eliminare questa SVENTURA.
     
 3. **Estrai** 3 TOKEN: ⚪⚫⚫.
     
-4. **Esito**: 2⚫ > Soglia Critica 1 → **USCITA DI SCENA** 🚪.
+4. **Esito**: 1⚪ ≥ Difficoltà 1, e nel sacchetto è rimasto un ⚫ → **SUCCESSO PARZIALE** ✅. Però 2⚫ > Soglia Critica 1 → anche **USCITA DI SCENA** 🚪.
+    
+5. **Spendi i TOKEN**: 1⚪ per superare la prova, e 2⚫ per raccontare come esci di scena.
     
 
-Non resti in scena: non si valuta il successo e non spendi ⚪ per superare la prova.
+Riesci a entrare nel maniero, ma ne paghi il prezzo.
 
-> **Narratore**: _«La grondaia si spezza sotto il tuo peso. Cadi nel cortile con un tonfo. Le guardie ti circondano: “Prendetelo!” Ti risvegli in una cella… ma la storia continua nella prossima scena.»_
+> **Narratore**: _«Arrivi in cima, forzi la finestra e salti dentro: nessuno ti ha visto. Ma il pavimento è bagnato: scivoli, batti la testa, e tutto diventa buio. Ti risvegli in una stanza che non conosci… ma la storia continua nella prossima scena.»_
+
+Se avessi estratto ⚫⚫, saresti uscito di scena con un **FALLIMENTO TOTALE**: la grondaia si spezza, cadi nel cortile, e ti risvegli in una cella.
 
 Se avessi estratto, ad esempio, ⚪⚪⚫: 1⚫ ≤ Soglia 1 → resti in scena; 2⚪ ≥ Difficoltà 1 e c'è un ⚫ → **SUCCESSO PARZIALE**.
 

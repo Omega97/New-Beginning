@@ -19,7 +19,7 @@ Poi, costruisci il sacchetto:
 - Se i **⚪ estratti** ≥ **Difficoltà**, e **non** hai estratto **tutti** i ⚫ del sacchetto → **Successo** (Totale se hai estratto solo ⚪, Parziale se c'è almeno 1⚫).
 - Altrimenti → **Fallimento** (Parziale se c'è almeno 1⚪, Totale se solo ⚫).
 
-**Soglia Critica** (opzionale) — Se i **⚫ estratti** superano la Soglia Critica, il personaggio subisce un'**Uscita di Scena**.
+**Soglia Critica** (opzionale) — Se i **⚫ estratti** superano la Soglia Critica, il personaggio subisce anche un'**Uscita di Scena**. L'esito della prova resta valido: puoi riuscire, e poi crollare.
 
 **SPENDERE I TOKEN** — Se hai successo, spendi ⚪ pari alla Difficoltà per superare la prova. I ⚪ avanzati puoi:
 - **Migliorare la Scena** (1⚪ = un risvolto positivo inaspettato).

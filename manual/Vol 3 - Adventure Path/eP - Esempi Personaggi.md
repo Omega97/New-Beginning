@@ -9,43 +9,83 @@ date: 2026-12-20
 
 ---
 
-## Campagna
+## Campagna Fantasy
 
+
+### Pim Mezzamiccia — L'Artificiere dal Cappello Rosso
+
+> _Prima arriva il cappello. Poi, molto più in basso, arriva Pim. Nessuno ha mai visto la sua faccia: solo due occhi che brillano sotto la tesa, e una voce allegra che dice cose come «Tranquilli, è normale che fischi». Gira di città in città con una bisaccia piena di polveri, micce e biscotti, e non sempre ricorda quale tasca contiene cosa._
+
+Pim comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma continua a rimborsare finestre.
+
+#### Scheda Personaggio (Livello 6)
+
+- 🟥 **Archetipo**: _Artificiere Errante_
+  
+- 🟨 **Fondamentale**: _Mani Svelte_
+    - 🟩 **Abilità**: _Esplosivi e Inneschi_
+      
+- 🟨 **Fondamentale**: _Curioso_
+  
+- 🟨 **Fondamentale**: _Simpatico_
+  
+- 🟪 **Lezione**: _Filo Rosso, Filo Blu_
+
+#### I Tratti
+
+| Tratto                    | Descrizione                                                            | Effetto                                                                                       |
+| ------------------------- | ---------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| 🟥 _Artificiere Errante_  | _Costruisce, ripara e fa saltare in aria. Non sempre in quest'ordine._ | +1⚪ quando hai a che fare con congegni, polveri o magie instabili.                            |
+| 🟨 _Mani Svelte_          | _Dita piccole, veloci e stranamente intatte._                          | +1⚪ quando serve destrezza o precisione.                                                      |
+| 🟩 _Esplosivi e Inneschi_ | _Riconosce una miccia dall'odore._                                     | +1⚪ quando prepari, piazzi o disinneschi un esplosivo.                                        |
+| 🟨 _Curioso_              | _Se c'è scritto "non toccare", vuol dire che c'è qualcosa da toccare._ | +1⚪ quando studi qualcosa di sconosciuto.<br>Qualche volta questo tratto ti caccerà nei guai. |
+| 🟨 _Simpatico_            | _È difficile restare arrabbiati con un cappello che chiede scusa._     | +1⚪ quando vuoi farti benvolere, o farti perdonare.                                           |
+
+| Lezione 🟪 | Descrizione | Effetto |
+|---|---|---|
+| _Filo Rosso, Filo Blu_ | _Il suo maestro gli ha insegnato tutto, tranne quale filo tagliare. Quel giorno Pim ha scelto quello giusto al secondo tentativo. Il maestro, al primo._ | Quando disinneschi un esplosivo o una magia esplosiva, e **la tua vita è in gioco**: se superi la **Soglia Critica**, puoi RIMESCOLARE nel sacchetto tutti i TOKEN estratti, e ripetere l'estrazione. Il secondo risultato è definitivo. |
+
+#### Slot Asset
+
+| Slot Asset                       | Cosa rappresenta                                                                      | Tier |
+| -------------------------------- | ------------------------------------------------------------------------------------- | ---- |
+| 🎒 **La Bisaccia delle Polveri** | _Polveri, micce, pinze, e una sezione per i biscotti. Le due cose non vanno confuse._ | I    |
+| 🐭 **Scintilla**                 | _Un topolino meccanico che accende le micce a distanza._                              | I    |
+
+---
+
+#todo altri personaggi
+
+---
 
 ### Pedro del Castillo — Mago Ingegnere Civile della Colonia Costiera
 
 > Pedro vive in una colonia recente affacciata sul mare. La sua magia è pratica: serve a costruire, mantenere e adattare le infrastrutture, non a lanciare fulmini spettacolari. Le “spell” sono indicate nei commenti delle descrizioni come manifestazioni tipiche del tratto (non sono effetti meccanici extra, solo flavor coerente con il sistema).
 
 
-### Skill Tree (Endgame)
+#### Skill Tree (Endgame)
 
 - **🟥 Archetipo**: *Ingegnere Arcano*
-    
+  
 - **🟨 Fondamentale**: *Dominio della Terra*
-    
 	- **🟩 Abilità**: *Magingegneria Civile*
-	    
 	    - **🟦 Specializzazione**: *Costruzione Rapida*
-	
+	      
 - **🟨 Fondamentale**: *Urbanista*
-    
 	- **🟩 Abilità**: *Conoscenza dei Materiali*
-	    
 	    - **🟦 Specializzazione**: *Geologia*
-	
 	- **🟩 Abilità**: *Progettazione Fortificazioni*
-    
+	  
 - **🟨 Fondamentale**: *Istruzione*
-    
 	- **🟩 Abilità**: *Conoscenza Arcana*
-    
+	  
 - **🟨 Fondamentale**: *Telecinesi*
-    
+  
 - **🟪 Lezione**: *Ricostruire dopo il Crollo*
 
 ---
 
-### I Tratti
+#### I Tratti
 
 | **Archetipo 🟥**   | **Descrizione**                                                                                                                                                                                                                   | **Effetto**                                                                                                                                                                          |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
@@ -89,6 +129,3 @@ date: 2026-12-20
 
 ---
 
-#todo altri personaggi
-
----

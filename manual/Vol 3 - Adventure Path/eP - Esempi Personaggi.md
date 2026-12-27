@@ -12,11 +12,11 @@ date: 2026-12-20
 ## Campagna Fantasy
 
 
-### Pim Mezzamiccia — L'Artificiere dal Cappello Rosso
+### Pim Mezzamiccia — L'Artificiere dal Cappello Rosso 💥
 
 > _Prima arriva il cappello. Poi, molto più in basso, arriva Pim. Nessuno ha mai visto la sua faccia: solo due occhi che brillano sotto la tesa, e una voce allegra che dice cose come «Tranquilli, è normale che fischi». Gira di città in città con una bisaccia piena di polveri, micce e biscotti, e non sempre ricorda quale tasca contiene cosa._
 
-Pim comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma continua a rimborsare finestre.
+*Pim* comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma continua a rimborsare finestre.
 
 #### Scheda Personaggio (Livello 6)
 
@@ -26,7 +26,7 @@ Pim comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma c
     - 🟩 **Abilità**: _Esplosivi e Inneschi_
       
 - 🟨 **Fondamentale**: _Curioso_
-  
+    
 - 🟨 **Fondamentale**: _Simpatico_
   
 - 🟪 **Lezione**: _Filo Rosso, Filo Blu_
@@ -54,23 +54,19 @@ Pim comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma c
 
 ---
 
-#todo altri personaggi
-
----
-
-### Pedro del Castillo — Mago Ingegnere Civile della Colonia Costiera
+### Pedro del Castillo — Mago Ingegnere Civile della Colonia Costiera 🧱
 
 > Pedro vive in una colonia recente affacciata sul mare. La sua magia è pratica: serve a costruire, mantenere e adattare le infrastrutture, non a lanciare fulmini spettacolari. Le “spell” sono indicate nei commenti delle descrizioni come manifestazioni tipiche del tratto (non sono effetti meccanici extra, solo flavor coerente con il sistema).
 
 
-#### Skill Tree (Endgame)
+#### Scheda Personaggio (Livello 12, Endgame)
 
 - **🟥 Archetipo**: *Ingegnere Arcano*
   
 - **🟨 Fondamentale**: *Dominio della Terra*
 	- **🟩 Abilità**: *Magingegneria Civile*
 	    - **🟦 Specializzazione**: *Costruzione Rapida*
-	      
+	
 - **🟨 Fondamentale**: *Urbanista*
 	- **🟩 Abilità**: *Conoscenza dei Materiali*
 	    - **🟦 Specializzazione**: *Geologia*
@@ -129,3 +125,56 @@ Pim comincia la campagna con **2 Punti Tesoro (🔹)**. Ne avrebbe di più, ma c
 
 ---
 
+## Ispirati agli Anime
+
+
+### Kaiji — Lo Scommettitore Disperato 💸
+
+> _Nella vita di tutti i giorni, Kaiji è un disastro. Si sveglia tardi, perde i lavori, spende quello che non ha. Poi qualcuno lo fa sedere a un tavolo dove si gioca con la vita, e all'improvviso è l'unico nella stanza a vedere tutto con chiarezza._
+
+*Kaiji* comincia la campagna con **0 Punti Tesoro (🔹)**. Quelli che aveva, li ha scommessi.
+
+#### Scheda Personaggio (Livello 7)
+
+- 🟥 **Archetipo**: _Scommettitore Disperato_
+  
+- 🟨 **Fondamentale**: _Lucido sull'Orlo del Baratro_
+    - 🟩 **Abilità**: _Smascherare i Bari_
+    - 🟩 **Abilità**: _Piani Disperati_
+      
+- 🟨 **Fondamentale**: _Generoso_
+    
+- 🟨 **Fondamentale**: _Duro a Morire_
+  
+- 🟪 **Lezione**: _Ultima Chance_
+
+**⚫ Sventura**: _Debito Impossibile_ (Livello 2)
+
+#### I Tratti
+
+| Tratto                            | Descrizione                                                        | Effetto                                                                                                                     |
+| --------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| 🟥 _Scommettitore Disperato_      | _Ha perso abbastanza da non avere più paura di perdere._           | +1⚪ quando scommetti, o rischi tutto in un colpo solo.<br>Davanti a una scommessa che dovresti rifiutare può diventare +1⚫. |
+| 🟨 _Lucido sull'Orlo del Baratro_ | _Più la situazione è terribile, più pensa in fretta._              | +1⚪ quando è in gioco qualcosa che non puoi permetterti di perdere.                                                         |
+| 🟩 _Smascherare i Bari_           | _Se il gioco sembra onesto, sta guardando nel posto sbagliato._    | +1⚪ quando cerchi un trucco, un inganno o una regola nascosta.                                                              |
+| 🟩 _Piani Disperati_              | _Con uno spago, due monete e un'idea orribile, si può fare molto._ | +1⚪ quando improvvisi un piano con quello che hai.                                                                          |
+| 🟨 _Generoso_                     | _Aiuta gli altri anche quando dovrebbe scappare._                  | +1⚪ quando ti sacrifichi per qualcuno, o ne conquisti la fiducia.<br>Con chi vuole approfittarne può diventare +1⚫.         |
+| 🟨 _Duro a Morire_                | _Piange, trema, implora. E poi si rialza._                         | +1⚪ quando resisti a dolore, fatica o paura.                                                                                |
+
+| Lezione 🟪 | Descrizione | Effetto |
+|---|---|---|
+| _Ultima Chance_ | _Ha imparato che si perde solo quando si smette di pescare._ | Quando rischi di perdere qualcosa che non potrai recuperare, e stai per fallire, puoi estrarre un altro TOKEN. |
+
+| Sventura ⚫ | Descrizione | Effetto |
+|---|---|---|
+| _Debito Impossibile_ | _La cifra è così alta che ormai la chiede solo chi vuole altro._ | +2⚫ quando qualcuno può usare il tuo debito contro di te.<br>(Ripagalo, o distruggi chi lo possiede, per risolvere questa sventura) |
+
+#### Slot Asset
+
+| Slot Asset | Cosa rappresenta | Tier |
+|---|---|---|
+| 🤝 **Chi Gli Deve la Vita** | _Qualche compagno di sventura che ha salvato quando non gli conveniva. Non hanno niente, ma verrebbero._ | I |
+
+----
+
+#todo altri personaggi

@@ -41,9 +41,9 @@ date: 2026-12-20
 | 🟨 _Curioso_              | _Se c'è scritto "non toccare", vuol dire che c'è qualcosa da toccare._ | +1⚪ quando studi qualcosa di sconosciuto.<br>Qualche volta questo tratto ti caccerà nei guai. |
 | 🟨 _Simpatico_            | _È difficile restare arrabbiati con un cappello che chiede scusa._     | +1⚪ quando vuoi farti benvolere, o farti perdonare.                                           |
 
-| Lezione 🟪 | Descrizione | Effetto |
-|---|---|---|
-| _Filo Rosso, Filo Blu_ | _Il suo maestro gli ha insegnato tutto, tranne quale filo tagliare. Quel giorno Pim ha scelto quello giusto al secondo tentativo. Il maestro, al primo._ | Quando disinneschi un esplosivo o una magia esplosiva, e **la tua vita è in gioco**: se superi la **Soglia Critica**, puoi RIMESCOLARE nel sacchetto tutti i TOKEN estratti, e ripetere l'estrazione. Il secondo risultato è definitivo. |
+| Lezione 🟪             | Descrizione                                                                                                                                              | Effetto                                                                                                                                                                                                                                                                       |
+| ---------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Filo Rosso, Filo Blu_ | _Il suo maestro gli ha insegnato tutto, tranne quale filo tagliare. Quel giorno Pim ha scelto quello giusto al secondo tentativo. Il maestro, al primo._ | Quando disinneschi un esplosivo o una magia esplosiva, e **la tua vita è in gioco**: se superi la **Soglia Critica**, puoi RIMESCOLARE nel sacchetto tutti i TOKEN estratti, e ripetere l'estrazione, estraendo lo stesso numero di TOKEN. Il secondo risultato è definitivo. |
 
 #### Slot Asset
 

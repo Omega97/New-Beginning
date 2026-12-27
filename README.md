@@ -49,11 +49,11 @@ Questo manuale ti mostrerà come condurre una campagna...
 - [[eD2 - Il Sistema di Tier]]
 - [[eD3 - Consigli per il Narratore]]
 - [[eI1 - Idee per la Campagna]]
+- [[eP - Esempi Personaggi]]
 
 ### Vol 3 - Adventure Path
 
 - [[AP - Shimanami - Un'Avventura nel Giappone Feudale]]
-- [[eP - Esempi Personaggi]]
 
 ### Vol 4 - DLC
 

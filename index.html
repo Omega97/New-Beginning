@@ -5205,6 +5205,15 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
     return { corpo: 8, righe: aCapo(testo, 8, max, true) };
   };
 
+  // Regola di P1: il Livello è il numero di tratti, Archetipo e Lezioni inclusi (le Sventure non sono tratti)
+  const contaTratti = lista => lista.reduce((n, t) => n + 1 + contaTratti(t.figli), 0);
+  const livello = d => contaTratti([...d.archetipo, ...d.lezioni, ...d.fondamentali]);
+  // "Nome - LV 7"; il livello compare dal primo tratto in poi
+  const titolo = (dati, modifica) => {
+    const lv = livello(dati);
+    return [dati.nome || (modifica ? TIPI.nome.nome : ''), lv ? `LV ${lv}` : ''].filter(Boolean).join(' - ');
+  };
+
   /* Decide dove sta ogni cosa. Riga 0: Archetipo in (0,0), Lezioni da (0,1). Poi l'albero: il primo figlio
      sta sotto al genitore (i+1,j), i fratelli a destra, e ogni ramo riserva le colonne che gli servono.
      In fondo le Sventure. */
@@ -5283,13 +5292,13 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
       y += A + 22;
     }
 
-    segna(misura(dati.nome || TIPI.nome.nome, 28, 700));
+    segna(misura(titolo(dati, modifica), 28, 700));
     return { riquadri, piu, linee, separatori, yNome, larghezza: Math.ceil(destra) + MARGINE * 2, altezza: y + MARGINE - 22, destra };
   };
 
   // Restituisce l'SVG e, per ogni elemento cliccabile, cosa modifica
   const disegna = (dati, modifica) => {
-    const d = disponi(dati, modifica), azioni = [];
+    const d = disponi(dati, modifica), azioni = [], intestazione = titolo(dati, modifica);
     const tasto = (azione, etichetta, dentro) => {
       if (!modifica) return dentro;
       azioni.push(azione);
@@ -5306,9 +5315,9 @@ var BG_IMAGES = ["assets/backgrounds/0.jpg","assets/backgrounds/1.jpg","assets/b
       s += `<path d="M${l.x1} ${l.y1}V${m}H${l.x2}V${l.y2}" fill="none" stroke="${l.chiara ? '#c2c2c2' : '#777'}" stroke-width="2.5"/>`;
     }
 
-    if (modifica || dati.nome) s += tasto({ tipo: 'nome', x: 0, y: d.yNome - 6 }, dati.nome ? `Nome: ${dati.nome}. Modifica` : 'Scrivi il nome del personaggio',
-      `<rect class="zona" x="-8" y="${d.yNome - 8}" width="${misura(dati.nome || TIPI.nome.nome, 28, 700) + 16}" height="46" rx="8" fill="#fff"/>
-       <text x="0" y="${d.yNome + 25}" font-size="28" font-weight="700" fill="${dati.nome ? '#222' : '#767676'}">${esc(dati.nome || TIPI.nome.nome)}</text>`);
+    if (intestazione) s += tasto({ tipo: 'nome', x: 0, y: d.yNome - 6 }, dati.nome ? `Nome: ${dati.nome}. Modifica` : 'Scrivi il nome del personaggio',
+      `<rect class="zona" x="-8" y="${d.yNome - 8}" width="${misura(intestazione, 28, 700) + 16}" height="46" rx="8" fill="#fff"/>
+       <text x="0" y="${d.yNome + 25}" font-size="28" font-weight="700" fill="${dati.nome || !modifica ? '#222' : '#767676'}">${esc(intestazione)}</text>`);
 
     for (const r of d.riquadri) {
       const t = TIPI[r.tipo], { corpo, righe } = adatta(r.nodo.nome);

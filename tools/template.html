@@ -89,7 +89,7 @@ body{
   transition:background .15s ease,border-color .15s ease;
 }
 #widget-bar button:hover{background:var(--accent-soft);border-color:var(--accent)}
-nb-sacchetto{scroll-margin-top:24px}
+nb-sacchetto,nb-scheda{scroll-margin-top:24px}
 #sidebar .brand{
   font-size:1.05rem;
   font-weight:700;
@@ -336,7 +336,7 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
   #sidebar.open{transform:translateX(0)}
   #toggle-menu{display:block}
   #widget-bar{padding:12px 16px 12px 108px} /* spazio per il bottone Menu */
-  nb-sacchetto{scroll-margin-top:60px}
+  nb-sacchetto,nb-scheda{scroll-margin-top:60px}
   .doc{padding:56px 20px 30vh}
 }
 </style>
@@ -352,6 +352,7 @@ body.halo .doc{text-shadow:0 0 5px rgba(0,0,0,.85),0 1px 3px rgba(0,0,0,.85)}
   <nav id="sidebar">
     <div id="widget-bar" role="group" aria-label="Vai ai widget">
       <button type="button" data-widget="nb-sacchetto" title="Vai al simulatore del sacchetto">⚪⚫ Sacchetto</button>
+      <button type="button" data-widget="nb-scheda" title="Vai alla scheda personaggio">📜 Scheda</button>
     </div>
     <div id="sidebar-scroll">
     <div class="sidebar-top">
@@ -582,6 +583,9 @@ var BG_IMAGES = __ASSETS__;
 </script>
 <script>
 __SACCHETTO__
+</script>
+<script>
+__SCHEDA__
 </script>
 </body>
 </html>

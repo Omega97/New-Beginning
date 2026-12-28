@@ -2,7 +2,7 @@
 tags:
   - core
   - regole
-date: 2026-12-23
+date: 2026-12-28
 ---
 # New Beginning
 
@@ -58,6 +58,8 @@ Il numero di tratti che hai (archetipo e lezioni inclusi), va a definire il **Li
 | **2. Tratti iniziali**      | Scegli i **Fondamentali** di partenza (ed eventuali **Abilità** iniziali), chiarendo in quali contesti entrano in gioco.                                                                                                                    |
 | **3. Bilanciamento**        | Il Narratore verifica che i tratti non siano troppo sbilanciati; i Fondamentali devono essere distinti tra loro, e le Abilità devono essere più specifiche. Si annotano eventuali **Sventure** iniziali o possibili svantaggi situazionali. |
 | **4. Punto di Partenza**    | Decidete i **Punti Tesoro** (vedi più avanti) di partenza e cosa contengono gli **Slot Asset** all'inizio.                                                                                                                                  |
+
+<nb-scheda></nb-scheda>
 
 
 > **📌 NOTA**: Occasionalmente, il narratore deciderà che un tuo tratto gioca in tuo sfavore. Per esempio, essere _orgoglioso_ può aiutarti durante un dibattito, ma non se stai cercando di evitare di ferire le emozioni altrui. In questo caso, quel tratto ti darà 1⚫️ invece di 1⚪️.

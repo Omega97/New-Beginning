@@ -125,6 +125,70 @@ date: 2026-12-20
 
 ---
 
+## Per le Campagne
+
+
+### Re Ubaldo III, detto il Magnanimo — Il Tiranno 👑
+
+> _Il soprannome se l'è dato da solo. Riceve i sudditi a tavola, con una coscia di pollo in una mano e un boccale nell'altra, e li ascolta con gli occhi lucidi. Loro tornano a casa commossi, e solo a metà strada si accorgono di aver accettato una tassa in più. Non ha mai lavorato, combattuto o avuto fame un solo giorno in vita sua. È convinto che sia merito suo._
+
+*Ubaldo* è pensato per una campagna _1 vs tutti_, contro 3 ribelli di Livello 5 (vedi [[eI1 - Idee per la Campagna]]). Comincia con **20 Punti Tesoro (🔹)**. Nessuno di questi è suo.
+
+#### Scheda Personaggio (Livello 7)
+
+- 🟥 **Archetipo**: _Sovrano Assoluto_
+  
+- 🟨 **Fondamentale**: _Ammaliante_
+    - 🟩 **Abilità**: _Abbindolare la Folla_
+    - 🟩 **Abilità**: _Seminare Zizzania_
+      
+- 🟨 **Fondamentale**: _Stomaco di Ferro_
+    
+- 🟨 **Fondamentale**: _Sicuro di Sé_
+  
+- 🟪 **Lezione**: _Il Capro Espiatorio_
+
+**⚫ Sventura**: _Il Popolo Ha Fame_ (Livello 1)
+
+#### I Tratti
+
+| Tratto                    | Descrizione                                                        | Effetto                                                                                                                      |
+| ------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------- |
+| 🟥 _Sovrano Assoluto_     | _La legge è quello che dice lui, di solito a bocca piena._         | +1⚪ quando comandi, o fai pesare la corona.<br>Con chi non ha più niente da perdere può diventare +1⚫.                       |
+| 🟨 _Ammaliante_           | _Ti fa sentire la persona più importante della sala. Dopo di lui._ | +1⚪ quando vuoi conquistare la simpatia o la fiducia di qualcuno.                                                            |
+| 🟩 _Abbindolare la Folla_ | _Promette pane a tutti. Non dice quando, né di chi._               | +1⚪ quando parli in pubblico, o fai passare un sopruso per un regalo.                                                        |
+| 🟩 _Seminare Zizzania_    | _Due nemici che litigano non guardano il trono._                   | +1⚪ quando metti le persone l'una contro l'altra.                                                                            |
+| 🟨 _Stomaco di Ferro_     | _Hanno già provato ad avvelenarlo tre volte. Ha chiesto il bis._   | +1⚪ quando resisti a veleni, alcol o malanni.<br>Davanti a un banchetto può diventare +1⚫.                                   |
+| 🟨 _Sicuro di Sé_         | _Non ha mai avuto torto. Chiedilo a chiunque, a corte._            | +1⚪ quando qualcuno prova a intimidirti, ingannarti o farti dubitare.<br>Quando sottovaluti un avversario può diventare +1⚫. |
+
+| Lezione 🟪            | Descrizione                                                             | Effetto                                                                                                                                                                                             |
+| --------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Il Capro Espiatorio_ | _Da bambino ruppe un vaso, e frustarono il servo. Fu molto istruttivo._ | Quando devi rispondere delle tue azioni, e un tuo Fedele è presente, dopo aver verificato l'esito puoi dare la colpa a lui: BRUCIA fino a 2⚫ estratti. Perdi quel Fedele finché non lo riconquisti. |
+
+| Sventura ⚫          | Descrizione                                                               | Effetto                                                                                                                                                 |
+| ------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| _Il Popolo Ha Fame_ | _Il pollo del re, da qualche parte, era il pollo di qualcuno._            | +2⚫ quando hai bisogno dell'aiuto o della fiducia del popolo.<br>(Restituisci una parte importante di ciò che hai preso, per risolvere questa sventura) |
+| *La Ribellione*     | *Girano voci di un gruppo di ribelli che ti vogliono cacciare dal regno.* | +1⚫ quando la stabilità del tuo regno viene messa in discussione per via dei ribelli. (Elimina alcuni ribelli per risolvere questa sventura)            |
+
+#### Slot Asset: il Caveau e i Fedeli
+
+I Fedeli obbediscono finché conviene. Ognuno riceve qualcosa dal re, e ognuno ha un motivo per tradirlo.
+
+| Slot Asset | Legato a | Cosa rappresenta | Perché potrebbe tradirlo | Tier |
+|---|---|---|---|---|
+| 🏦 **Il Caveau Reale** | _Sovrano Assoluto_ | _Monete, gioielli, e i registri che dicono di chi è ogni casa del regno. Cioè sua._ | _I registri bruciano bene._ | II |
+| ✨ **Zefirino Lampadoro**, mago di corte | _Ammaliante_ | _Conosce solo giochi di luce, ma l'aureola del re durante i discorsi è opera sua. In cambio ha una torre tutta per sé._ | _Vorrebbe essere applaudito lui, almeno una volta._ | II |
+| 📿 **Madre Ortensia**, gran sacerdotessa | _Abbindolare la Folla_ | _Giura che la corona è volontà divina. In cambio ha un tempio col tetto d'oro._ | _Ha ricominciato a credere davvero._ | I |
+| 🗝️ **Livia Senzombra**, capo delle spie | _Seminare Zizzania_ | _Sa chi mormora, e contro chi. In cambio, nessuno indaga sul suo passato._ | _Conosce i segreti di tutti, re compreso._ | I |
+| 🍗 **Gaspare**, cuoco e assaggiatore | _Stomaco di Ferro_ | _Cucina per il re, e assaggia per primo. In cambio, la sua famiglia mangia._ | _Ha un fratello tra i ribelli._ | I |
+| ⚔️ **Brunilde Ferrobatti**, capitana della guardia | _Sicuro di Sé_ | _Comanda i soldati, e un palazzo che non potrebbe permettersi._ | _I suoi soldati non vengono pagati da mesi._ | II |
+| 📜 **Ser Crespino Tagliaborse**, esattore | _Il Capro Espiatorio_ | _Raccoglie le tasse, e se ne tiene un decimo. È l'uomo più odiato del regno._ | _Sospetta di essere il prossimo a cui daranno la colpa._ | I |
+
+
+> **📌 NOTA**: I ribelli non devono per forza affrontare il re. Possono togliergli i Fedeli, uno alla volta, finché resta solo un uomo a tavola.
+
+---
+
 ## Ispirati agli Anime
 
 

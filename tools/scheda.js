@@ -1,6 +1,7 @@
 /* Scheda personaggio compilabile: definisce il tag <nb-scheda>.
    build-manual.mjs lo inserisce in index.html; il tag va scritto nel markdown dove serve.
-   La stessa funzione di layout disegna la versione modificabile (con i [+]) e il PNG salvato (senza). */
+   La stessa funzione di layout disegna la versione modificabile (con i [+]) e il PNG salvato (senza).
+   La scheda resta nel browser: un JSON in IndexedDB, riscritto a ogni modifica e riletto all'apertura. */
 (() => {
   const L = 180, A = 50, PASSO = 200;      // riquadro (larghezza, altezza) e distanza tra le colonne
   const STACCO = 20, RIGA = 92;            // spazio extra attorno ai separatori verticali; distanza tra le righe dell'albero
@@ -21,6 +22,62 @@
   const esc = s => s.replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
   // I caratteri di controllo renderebbero l'SVG non valido
   const pulisci = s => s.replace(/[\u0000-\u001f\u007f\ufffe\uffff]/g, ' ').replace(/\s+/g, ' ').trim();
+
+  const VERSIONE = 1;
+  const schedaVuota = () => ({ nome: '', archetipo: [], lezioni: [], fondamentali: [], sventure: [] });
+  const inJson = dati => JSON.stringify({ versione: VERSIONE, dati });
+  // Ricostruisce i dati tenendo solo ciò che il widget sa disegnare; lancia un errore se il JSON non è una scheda
+  const daJson = json => {
+    const { versione, dati } = JSON.parse(json);
+    if (versione !== VERSIONE || !dati || typeof dati !== 'object') throw new Error('Formato della scheda non riconosciuto');
+    const testo = v => typeof v === 'string' ? pulisci(v) : '';
+    const lista = (v, tipo) => (Array.isArray(v) ? v : []).filter(t => testo(t?.nome)).map(t => {
+      const { figlio } = TIPI[tipo];
+      return { nome: testo(t.nome), figli: figlio ? lista(t.figli, figlio) : [] };
+    });
+    return {
+      nome: testo(dati.nome),
+      archetipo: lista(dati.archetipo, 'archetipo').slice(0, 1),
+      lezioni: lista(dati.lezioni, 'lezione'),
+      fondamentali: lista(dati.fondamentali, 'fondamentale'),
+      sventure: lista(dati.sventure, 'sventura'),
+    };
+  };
+
+  // IndexedDB ridotto a leggi/scrivi. La connessione resta aperta, così l'ultima scrittura parte anche mentre la pagina si chiude.
+  const archivio = (() => {
+    let connessione;
+    const connetti = () => connessione ??= new Promise((ok, no) => {
+      setTimeout(() => no(new Error('IndexedDB non risponde')), 3000);
+      const r = indexedDB.open('new-beginning', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('schede');
+      r.onerror = () => no(r.error);
+      r.onsuccess = () => {
+        const db = r.result;
+        db.onclose = () => { connessione = null; };
+        db.onversionchange = () => { db.close(); connessione = null; };
+        ok(db);
+      };
+    });
+    const esegui = async (modo, richiesta) => {
+      const tx = (await connetti()).transaction('schede', modo);
+      return new Promise((ok, no) => {
+        const r = richiesta(tx.objectStore('schede'));
+        tx.oncomplete = () => ok(r.result);
+        tx.onabort = () => no(tx.error);
+        tx.commit?.();
+      });
+    };
+    return {
+      leggi: chiave => esegui('readonly', s => s.get(chiave)),
+      scrivi: (chiave, json) => esegui('readwrite', s => s.put(json, chiave)),
+    };
+  })();
+  const NOTE = {
+    ok: 'La scheda si salva da sola in questo browser.',
+    guasto: '⚠️ Non riesco a salvare la scheda in questo browser: ricaricando la pagina perderai le modifiche.',
+    illeggibile: '⚠️ Non riesco a leggere la scheda salvata: ne ho messo da parte una copia nel browser e sono ripartito da una vuota.',
+  };
 
   const penna = document.createElement('canvas').getContext('2d');
   const misura = (t, corpo, peso) => { penna.font = `${peso} ${corpo}px ${FONT}`; return penna.measureText(t).width; };
@@ -207,27 +264,31 @@
   .ed input{flex:1;min-width:0;height:44px;padding:0 10px;font:600 16px ${FONT};color:#222;background:#fff;border:2px solid #1f6fd6;border-radius:10px;outline:none}
   .ed button{flex:0 0 44px;height:44px;border:0;border-radius:10px;background:#d64541;color:#fff;font-size:1.3em;line-height:1;cursor:pointer}
   button:focus-visible{outline:3px solid var(--link,#7fb6ff);outline-offset:2px}
-  .salva{display:block;width:100%;max-width:420px;min-height:40px;margin:.7rem auto 0;border:0;border-radius:12px;
-    background:var(--accent,#e8b84b);color:#1b1605;font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
-  .salva:hover{filter:brightness(1.08)}
+  .tasti{display:flex;gap:.6rem;max-width:420px;margin:.7rem auto 0}
+  .tasti button{flex:1;min-height:40px;border:1px solid transparent;border-radius:12px;font:inherit;font-weight:700;cursor:pointer;touch-action:manipulation}
+  .scarica{background:var(--accent,#e8b84b);color:#1b1605}
+  .tasti .nuova{background:none;color:inherit;border-color:var(--muted,#9aa3ad)}
+  .tasti button:hover{filter:brightness(1.08)}
   .msg{text-align:center;font-size:.88rem}
   .msg:not(:empty){margin-top:.4rem}
-  .nota{margin-top:.4rem;text-align:center;font-size:.78rem;color:var(--muted,#9aa3ad)}`;
+  .nota{margin-top:.4rem;text-align:center;font-size:.78rem;color:var(--muted,#9aa3ad)}
+  .nota.avviso{color:inherit;font-weight:600}`;
 
   class Scheda extends HTMLElement {
     connectedCallback() {
       if (this.shadowRoot) return;
       // Ogni tratto è { nome, figli }. L'Archetipo è una lista con al più un elemento.
-      this.dati = { nome: '', archetipo: [], lezioni: [], fondamentali: [], sventure: [] };
+      this.dati = schedaVuota();
       const r = this.r = this.attachShadow({ mode: 'open' });
       r.innerHTML = `<style>${CSS}</style>
         <div class="tit">Crea il tuo personaggio</div>
         <div class="scorri"><div class="foglio"><div class="disegno"></div></div></div>
-        <button class="salva" type="button">Salva</button>
+        <div class="tasti"><button class="nuova" type="button">Nuova scheda</button><button class="scarica" type="button">Scarica PNG</button></div>
         <div class="msg" role="status"></div>
-        <div class="nota">Ricordati di salvare: la scheda non resta nel browser quando ricarichi la pagina.</div>`;
+        <div class="nota" role="status"></div>`;
       this.scorri = r.querySelector('.scorri'); this.foglio = r.querySelector('.foglio');
       this.disegno = r.querySelector('.disegno'); this.msg = r.querySelector('.msg');
+      this.nota = r.querySelector('.nota');
 
       // Con un campo aperto, un clic nel widget non deve togliergli il focus: la conferma ridisegna
       // la scheda, e il bersaglio del clic sparirebbe prima di riceverlo.
@@ -237,7 +298,8 @@
         const g = e.target.closest('.az'), azione = g && this.azioni[g.dataset.a];
         this.conferma();
         if (azione) this.apri(azione);
-        else if (e.target.closest('.salva')) this.salva();
+        else if (e.target.closest('.scarica')) this.scarica();
+        else if (e.target.closest('.nuova')) this.nuova();
       });
       this.disegno.addEventListener('keydown', e => {
         const g = e.target.closest('.az');
@@ -247,6 +309,64 @@
       });
       this.mostra();
       new ResizeObserver(() => this.scala()).observe(this.scorri);
+
+      // Se la pagina si chiude o va in secondo piano, il campo ancora aperto non deve andare perso
+      document.addEventListener('visibilitychange', () => { if (document.hidden) this.conferma(); });
+      // Le altre finestre aperte sul manuale avvisano quando salvano: senza, una scheda vecchia sovrascriverebbe la nuova
+      if (window.BroadcastChannel) {
+        this.canale = new BroadcastChannel('nb-scheda');
+        this.canale.onmessage = () => this.carica();
+      }
+      // Bloccata finché non si sa cosa c'è nell'archivio
+      this.inert = true;
+      this.carica().finally(() => { this.inert = false; });
+    }
+
+    annota(stato) {
+      this.nota.textContent = NOTE[stato];
+      this.nota.classList.toggle('avviso', stato !== 'ok');
+    }
+    // Legge la scheda dall'archivio; this.ultimo è l'ultimo JSON letto o scritto
+    async carica() {
+      const prima = this.ultimo;
+      let stato = 'ok';
+      try {
+        const json = await archivio.leggi('corrente');
+        // Se nel frattempo la scheda è stata modificata qui, vale la modifica
+        if (json !== undefined && json !== prima && this.ultimo === prima) {
+          let dati;
+          try { dati = daJson(json); } catch (err) {
+            console.error(err);
+            await archivio.scrivi('illeggibile', json);
+            dati = schedaVuota();
+            stato = 'illeggibile';
+          }
+          this.chiudi();
+          this.dati = dati;
+          this.ultimo = json;
+          this.mostra();
+        }
+        this.attivo = true;
+      } catch (err) {
+        console.error(err);
+        stato = 'guasto';
+      }
+      this.annota(stato);
+    }
+    // Va chiamata dopo ogni modifica a this.dati. Se la prima lettura è fallita non scrive: potrebbe cancellare una scheda esistente
+    async registra() {
+      const json = inJson(this.dati);
+      if (!this.attivo || json === this.ultimo) return;
+      this.ultimo = json;
+      try {
+        await archivio.scrivi('corrente', json);
+        this.canale?.postMessage('salvata');
+        this.annota('ok');
+      } catch (err) {
+        console.error(err);
+        if (this.ultimo === json) this.ultimo = null; // la prossima conferma riprova
+        this.annota('guasto');
+      }
     }
 
     mostra() {
@@ -310,6 +430,7 @@
       else if (testo && nodo) nodo.nome = testo;
       else if (testo) azione.lista.push(nodo = { nome: testo, figli: [] });
       this.mostra();
+      this.registra();
       return { ...azione, nodo };
     }
     rimuovi(azione) {
@@ -318,16 +439,28 @@
       if (nodo.figli.length && !confirm(`Rimuovere "${nodo.nome}" e tutti i tratti collegati?`)) return this.fuoco(azione);
       lista.splice(lista.indexOf(nodo), 1);
       this.mostra();
+      this.registra();
       this.fuoco({ lista });
+    }
+    vuota() {
+      const { nome, ...liste } = this.dati;
+      return !nome && !Object.values(liste).some(l => l.length);
+    }
+    nuova() {
+      this.msg.textContent = '';
+      if (this.vuota() || !confirm('Cancellare la scheda attuale e ricominciare da zero? Non si può annullare.')) return;
+      this.dati = schedaVuota();
+      this.mostra();
+      this.registra();
     }
     fuoco({ tipo, lista, nodo }) {
       const i = this.azioni.findIndex(a => tipo === 'nome' ? a.tipo === 'nome' : a.lista === lista && a.nodo === nodo);
       this.disegno.querySelector(`[data-a="${i}"]`)?.focus({ preventScroll: true });
     }
 
-    async salva() {
-      const { nome, ...liste } = this.dati;
-      if (!nome && !Object.values(liste).some(l => l.length)) {
+    async scarica() {
+      const { nome } = this.dati;
+      if (this.vuota()) {
         this.msg.textContent = 'La scheda è ancora vuota: aggiungi almeno un nome o un tratto.';
         return;
       }

@@ -49,6 +49,8 @@ Il motore del gioco regge bene strutture molto diverse: ciò che cambia davvero 
 
 ## La Creazione dei Personaggi
 
+#todo Consiglio narratore: Il gioco non è Monopoly, né stock market
+
 
 ### Tratti Negativi come Metodo di Bilanciamento
 
@@ -183,6 +185,9 @@ Una buona Sventura, invece, è un piccolo capitolo della storia. Prima di assegn
 Poi parlane con il giocatore. Chiedigli se la Sventura ha senso per il suo personaggio, e se ha un'idea migliore, usala: spesso sarà più crudele della tua. Una Sventura scelta assieme non sembra una punizione, ma una promessa.
 
 Non esagerare: di solito, **una o due** Sventure per personaggio bastano. Di più diventano una lista di problemi da ricordare, e nessuna riesce più a brillare. Se ne arriva una di troppo, trasformala in una Complicazione, oppure lascia che **peggiori una Sventura che c'è già**: la caviglia slogata adesso è rotta.
+
+
+#todo Linee guida su come gestire il divario tra giocatori: chi è in cima (sfide maggiori, fallire senza azzerare); chi è indietro (occasioni); criteri **flavor**; divario grande → conseguenze mondo/sabotaggio; divario standard → leak info; tabella vantaggi–svantaggi; ranking dinamico; tutti competitivi
 
 ---
 

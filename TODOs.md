@@ -1,18 +1,7 @@
 # TODOs Generali
 
-#todo Consiglio narratore: Il gioco non è Monopoly, né stock market
 
 #todo Capitolo/flavor su **sfide nascoste, segreti, easter egg** (stile Shimanami)
-
-#todo Linee guida su come gestire il divario tra giocatori: chi è in cima (sfide maggiori, fallire senza azzerare); chi è indietro (occasioni); criteri **flavor**; divario grande → conseguenze mondo/sabotaggio; divario standard → leak info; tabella vantaggi–svantaggi; ranking dinamico; tutti competitivi
-
----
-
-## Repo / meta (testi e allineamenti)
-
-#todo path e struttura aggiornati in parte (Vol 1–3, Esempi, elenco DLC) — **manca** **Vol 4**, **Glossario/**, **Storia/** — **README.md**
-
-#todo Schede personaggio d’esempio — *da collocare* (es. `Esempi/` o `Schede/`)
 
 ---
 

@@ -73,8 +73,9 @@
       scrivi: (chiave, json) => esegui('readwrite', s => s.put(json, chiave)),
     };
   })();
+  // Nota sotto la scheda
   const NOTE = {
-    ok: 'La scheda si salva da sola in questo browser.',
+    ok: 'La scheda si salva da sola in questo browser, ma cancellando la cronologia o i dati dei siti puoi perderla: scarica il PNG per tenerne una copia.',
     guasto: '⚠️ Non riesco a salvare la scheda in questo browser: ricaricando la pagina perderai le modifiche.',
     illeggibile: '⚠️ Non riesco a leggere la scheda salvata: ne ho messo da parte una copia nel browser e sono ripartito da una vuota.',
   };

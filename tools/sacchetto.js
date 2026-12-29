@@ -42,6 +42,7 @@
   .w{fill:#fff}.b{fill:#1d1d1f}
   .righe{flex:1 1 270px;display:grid;gap:.25rem}
   .riga{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+  .riga:nth-child(-n+3)>span:first-child{font-weight:700}
   .cmd{display:flex;align-items:center;gap:.3rem}
   .cmd output{min-width:2.2ch;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
   button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}

@@ -5,9 +5,7 @@ date: 2026-12-18
 ---
 ## I Personaggi
 
-#todo bilanciamento iniziale: quante qualità e quante abilità 
-
-#todo idea: prova cose particolari che sembrano borderline ma che probabilmente sono bilanciate, tipo una sventura compensa un'abilità in più
+#idea idea: prova cose particolari che sembrano borderline ma che probabilmente sono bilanciate, tipo una sventura compensa un'abilità in più
 
 ### Saori - La Cacciatrice di Voci
 

@@ -48,8 +48,6 @@ I tratti si dividono in cinque tipi:
 
 I **Fondamentali**, le **Abilità** e le **Specializzazioni** formano una struttura ad albero (_skill tree_), dove ogni **Specializzazione** è un *ramo* di un'Abilità, e ogni Abilità è un *ramo* di un Fondamentale (senza _overlap_ tra Fondamentali diversi). **Quando usi un tratto, si attivano anche quelli da cui dipende**: un'Abilità attiva il suo Fondamentale, una Specializzazione attiva tutto il suo ramo. Di solito, userai una sola Specializzazione per prova. Quindi, anche se tutti i tratti danno al più +1⚪️, ogni Abilità è un po' come fosse di livello 2 (ti dà 2⚪️ in totale), mentre ogni specializzazione è come fosse di livello 3 (ti dà 3⚪️ in totale). Ovviamente, se usi due Abilità dello stesso Fondamentale, ricevi +3⚪️, perché stai usando 3 tratti, non 4. L'**Archetipo** e le **Lezioni** restano invece trasversali, svincolati dalla gerarchia a rami.
 
-#todo disegnare schema esplicativo
-
 Il numero di tratti che hai (archetipo e lezioni inclusi), va a definire il **Livello del tuo Personaggio**.
 
 | Fase                        | Cosa fanno Giocatore e Narratore                                                                                                                                                                                                            |
@@ -322,8 +320,6 @@ Segui i seguenti passaggi:
 3) **Effetto**: La **SVENTURA** aggiunge nel sacchetto ⚫ extra pari al suo **livello** nelle **PROVE** inerenti.
     
 4) **Risoluzione**: Elimina la **SVENTURA** con un’azione narrativa o una **PROVA** specifica. Alcune sventure svaniscono col tempo, a discrezione del **NARRATORE**. Stabilisci assieme al **NARRATORE** delle linee guida generali per decidere quando risolvere la **SVENTURA**.
-
-#todo serve esempio?
 
 ---
 

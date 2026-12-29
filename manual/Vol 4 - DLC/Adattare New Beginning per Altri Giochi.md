@@ -4,4 +4,4 @@ tags:
   - DLC
 ---
 
-#todo 
+#todo Volume **adattabile ad altri giochi** (es. integrazione con D&D) come feature ufficiale? parte gestionale come supporto per altri tipi di gioco

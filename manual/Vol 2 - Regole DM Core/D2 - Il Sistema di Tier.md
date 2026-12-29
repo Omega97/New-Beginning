@@ -39,11 +39,9 @@ Non si tratta per forza di vere e proprie *epoche storiche*. Più che altro, son
 Come *Narratore*, decidi in anticipo cosa rappresenta ogni Epoca, e anche quante epoche ci saranno nella campagna. Il capitolo [[eD2 - Il Sistema di Tier]] contiene delle linee guida.
 
 
-#todo Peter: gli asset si possono migliorare, ma i limiti sono dati dal Narratore. Per esempio, un contatto (con una persona) potrebbe non aver senso avere Tier II.
+#todo Peter: gli asset si possono migliorare, ma i limiti sono dati dal Narratore. Per esempio, per un contatto con una persona potrebbe non aver senso avere Tier II. O forse sì? tier up persone? ha senso?  amica -> gf -> wife?
 
 #todo casa tier I = appartamento, II = casa, III = casa grande, IV = villa, impressiona gli ospiti ?
-
-#todo tier up persone? ha senso?  amica -> gf -> wife?
 
 ---
 

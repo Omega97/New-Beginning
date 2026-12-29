@@ -57,18 +57,11 @@ I **Punti Tesoro** (PT, 🔹) sono l'unità con cui il gioco misura la ricchezza
 
 I 🔹 si spendono per ciò che si può comprare o delegare: assumere braccia, pagare un favore, accelerare un lavoro o far salire di Livello un Asset (vedi _Il Sistema di Tier_). Non si tiene conto delle spese *infime*, perché appesantirebbero il gioco. Il focus è sulle spese che danno al tuo personaggio un vantaggio o un tornaconto personale significativo. Se i costi di una sessione superano ciò che il personaggio possiede, il Narratore può trasformare la differenza in un debito o in una complicazione.
 
-#todo trivial expenses, tornaconto personale significativo = PT
-
 Per esempio, se il tuo personaggio è un pescatore, a inizio campagna il Narratore ti farà affrontare una prova per determinare quanti 🔹 guadagnerai a sessione. Potresti ricevere 3-4🔹 con un successo parziale/totale, e 1-2🔹 con un fallimento totale/parziale, nel qual caso, in un'altra sessione, il Narratore ti farà provare di nuovo, quando avrà senso nella storia.
 
 Facciamo un altro esempio. Se sei un contadino, in una campagna dove ogni sessione dura 3 mesi *in-game*. Ogni autunno (quindi una sessione su quattro) arriva il momento del raccolto. Se il narratore vuole farti sentire ogni volta sulle spine, potrebbe decidere di fare una prova ogni volta. In quest'altro caso, potresti ricevere 12-16🔹 con un successo parziale/totale, e 4-8🔹 con un fallimento totale/parziale.
 
 Alla fine di ogni sessione, il Narratore dovrà tenere traccia dei profitti e dei costi di ogni personaggio. In questa versione semplificata, ti basta scorrere su ogni asset/impiego del personaggio, e sommare e sottrarre i relativi costi/guadagni.
-
-
-#todo quanto rende ogni asset? si decide quando lo ottieni, con una prova.
-
-#todo Peter: sborsare soldi per rispondere meglio agli imprevisti (al costo di rallentare la crescita)
 
 ---
 

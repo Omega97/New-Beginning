@@ -62,13 +62,11 @@ Al di là di aggiungere Token al sacchetto, ci sono ben 12 modi di spostare i To
 | **Sacchetto** | —             | Estrarre     | Rimuovere    | Predisporre   |
 | **Estratti**  | Rimescolare   | —            | Bruciare     | Collocare     |
 | **Bruciati**  | Recuperare    | Riprendere   | —            | Incastonare   |
-| **Collocati** | Liberare      | Riscuotere   | Consumare    | —             |
+| **Collocati** | Usare         | Riscuotere   | Consumare    | —             |
 
 ![Muovere i token: schema dei movimenti tra sacchetto, estratti, bruciati e collocati](../../assets/diagrams/Muovere_i_token.png)
 
 Lo schema mostra i movimenti più comuni; per tutti gli altri vedi la tabella.
-
-#todo forse Liberare -> Usare ?
 
 ---
 

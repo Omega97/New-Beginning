@@ -87,7 +87,7 @@ Il mondo delle Lezioni è svariato, ma, in fin dei conti, ogni Lezione sposta de
 
 > **📌 NOTA per il bilanciamento:** Ogni Lezione può essere usata **una volta per sessione**. Puoi comunque usare più Lezioni diverse in una sessione, ma **una sola per prova**.
 
-#todo check bilanciamento
+#nota questa versione è conservativa. usare più lezioni per prova è interessante ma pericoloso – diventa difficile garantire la fairness
 
 > **📌 NOTA**: Collabora con il narratore per creare lezioni che arricchiscano la narrazione, facendo attenzione di **evitare effetti che garantiscono un successo**. Una Lezione nata da un fallimento potrebbe avere un costo (es. un ⚫ extra), mentre una da un successo dovrebbe esaltare il tuo eroe. Usa le Lezioni per dare profondità al tuo personaggio, non solo per vincere.
 
@@ -176,7 +176,7 @@ Il tratto **resta al suo posto nell'albero**: se evolve un Fondamentale, le sue 
 
 > **📌 NOTA:** Un'evoluzione narrativa "in peggio" non trasforma automaticamente il tratto in una **Sventura**: resta un tratto del tuo personaggio che continua a dare **+1⚪** quando è favorevole, ma riflette una sfumatura più spigolosa che il Narratore può chiamare in causa come risvolto negativo (+1⚫) quando la scena lo richiede.
 
-#todo aggiungere effetti speciali tipo lezione?
+#todo Decidere se è OK aggiungere effetti speciali tipo lezione su un tratto evoluto
 
 ---
 

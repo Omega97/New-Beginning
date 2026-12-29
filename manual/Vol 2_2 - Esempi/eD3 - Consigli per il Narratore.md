@@ -29,41 +29,38 @@ Ti è sfuggito un tratto molto utilizzato, e ti sembra che questo non rispecchi 
 
 Si applica praticamente a ogni prova che riguarda convincere una persona. Se il personaggio è _Carismatico_, e sfrutta troppo spesso questo tratto, a tua discrezione, il tratto potrebbe trasformarsi da _Carismatico_ ad _Opportunista_. Viceversa, a un giocatore che comincia come _Opportunista_ potresti concedere di trasformarlo in _Carismatico_, se ha dimostrato che il vecchio tratto non lo rappresenta più.
 
-#todo esempio? "Abituato alla lotta" -> "Violento"
-
 ---
 
-## Tratti Negativi come Metodo di Bilanciamento
+## Le Sventure come Metodo di Bilanciamento
 
-#todo rimuovere? Nic e Peter dicono che è da punire l'uso ripetuto dei tratti, e di non bilanciare in character creation
+Quando un giocatore vuole un tratto molto generico, puoi bilanciarlo affiancandogli una **Sventura** iniziale, di solito di Livello 1. Il tratto resta un punto di forza, e nel frattempo il personaggio ha già qualcosa da risolvere.
 
-Quando un giocatore vorrebbe un tratto molto genericamente applicabile, puoi renderlo più interessante e bilanciato affiancandolo con un tratto negativo. Ricorda però che un Fondamentale è una qualità legittima del personaggio: la sua generalità non lo rende di per sé un tratto scorretto. Il bilanciamento deve emergere dalla caratterizzazione complessiva e dalle situazioni in cui i tratti sono pertinenti.
+Ricorda però che un Fondamentale è una qualità legittima: essere generico non lo rende scorretto. Prima di intervenire, guarda il personaggio nel suo insieme, e quante volte quel tratto entrerà davvero in gioco.
+
+La Sventura migliore non annulla il tratto, ma ne mostra **l'altra faccia**. E poiché si può risolvere, regala al giocatore anche un obiettivo: quando ci riuscirà, si sarà guadagnato quel tratto fino in fondo.
 
 #### Esempio: Intelligente
 
-_Intelligente_ è un Fondamentale legittimo: può rappresentare una predisposizione naturale al ragionamento, alla comprensione e alla risoluzione dei problemi. Non è necessario renderlo più specifico solo perché può essere pertinente in contesti diversi.
+_Intelligente_ può rappresentare una predisposizione naturale al ragionamento e alla risoluzione dei problemi. Non serve renderlo più specifico solo perché torna utile in contesti diversi.
 
-Puoi comunque affiancargli un tratto che introduca una sfumatura o una difficoltà narrativa: per esempio, il personaggio è **Intelligente** ma **Introverso**. La sua intelligenza resta un punto di forza, mentre l'introversione può complicare le situazioni sociali.
+Puoi affiancargli la Sventura _Impacciato con le Persone_: +1⚫ quando deve farsi capire, o piacere, da chi non conosce. Capisce tutto, tranne gli altri. Potrà risolverla trovando qualcuno con cui sentirsi a casa.
 
 #### Esempio: Affidabile
 
-Un buon tratto, ma potrebbe essere abusato in situazioni sociali per convincere le persone. Magari sei affidabile nel senso che cerchi sempre di **Mantenere la Parola**, ma sei **Smemorato**.
+Un buon tratto, ma un giocatore potrebbe usarlo per convincere chiunque di qualunque cosa. Magari è affidabile perché cerca sempre di _Mantenere la Parola_, ma ha la Sventura _Una Promessa Dimenticata_: +1⚫ quando qualcuno mette in dubbio la sua parola. Ha giurato qualcosa a qualcuno, e non ricorda più a chi. Quel qualcuno, invece, se lo ricorda benissimo.
 
 #### Esempio: Volontà Incrollabile
 
-Di nuovo, si applica praticamente ogni volta che potresti volere affrontare una prova.
+Si applica quasi a ogni prova che vale la pena affrontare. Per bilanciarlo, il personaggio potrebbe essere _Determinato_, ma con la Sventura _Schiavo dei Piaceri_: +1⚫ quando il dovere si mette tra lui e ciò che desidera. Ha una volontà di ferro, ma non sempre punta nella direzione giusta.
 
-Per bilanciare questo tratto, il personaggio potrebbe essere **Determinato** ma **Indisciplinato**, nel senso che i suoi obiettivi spesso si allineano più al _piacere_ che al _dovere_.
+#### Esempio: Robusto e Arti Marziali
 
-#### Esempio: Una Sventura come Metodo di Bilanciamento
+Assieme, questi tratti possono spingere il giocatore a risolvere tutto con i pugni. Una Sventura come _Trauma Passato_ lo incoraggia a cercare altre strade: aggiunge 1⚫ a **ogni** prova in cui il trauma è pertinente, non solo quando te ne ricordi. Affrontare quel conflitto interiore può diventare il cuore della sua storia.
 
-Puoi bilanciare tratti simili come _Robusto_ e _Arti Marziali_ in molti modi. Puoi assegnare una **Sventura** al personaggio, per incentivare il giocatore a non costruire il suo _play-style_ esclusivamente attorno a quei punti di forza.
 
-Per esempio, una Sventura come **Trauma Passato** aggiunge 1⚫ a ogni prova in cui il trauma è pertinente: non soltanto occasionalmente o quando il Narratore lo ritiene opportuno. Allo stesso tempo, offre al personaggio un obiettivo narrativo: risolvere il conflitto interno che lo attanaglia.
+> **📌 NOTA**: Se invece collochi un ⚪ o un ⚫ direttamente su un tratto, ricorda lo _skill tree_: un token su un Fondamentale può entrare in gioco anche nelle prove che usano le sue Abilità e Specializzazioni. Per evitare effetti troppo ampi, scegli il tratto più specifico.
 
-Quando il Narratore colloca ⚪ o ⚫ direttamente su un tratto, deve considerare la gerarchia dello _skill tree_: un modificatore applicato a un **Fondamentale** influenza anche le prove che attivano le sue Abilità e Specializzazioni. Per questo motivo, è spesso preferibile applicare modificatori ai tratti più specifici, così da evitare effetti più ampi del previsto.
-
-#todo meglio punire i tratti abusati alzando il rischio (invece che preventivamente)
+#nota abbiamo tolto i tratti negativi come metodo di bilanciamento, nello spirito che “i tratti devono essere generalmente positivi”, o al più neutri
 
 ---
 
